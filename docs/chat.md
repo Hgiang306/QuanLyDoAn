@@ -29,7 +29,7 @@ giữ bản nháp chat AI riêng, giữ tệp khi chặn gửi kèm, Escape, URL
 
 Khởi động lại backend để nạp controller mới, tải lại giao diện bằng Ctrl+F5,
 đăng nhập tài khoản SV/GVHD và mở mục **Tin nhắn GVHD / Tin nhắn sinh viên**
-hoặc `/v3/index.html#chat`. Không cần cài thêm thư viện, dịch vụ hoặc migration.
+hoặc `/index.html#chat`. Không cần cài thêm thư viện, dịch vụ hoặc migration.
 
 Nút **Mở chat toàn màn hình** ở cửa sổ nổi mở `#chat`, ẩn sidebar xanh và thanh
 trên cùng, cho chat chiếm toàn bộ vùng hiển thị của ứng dụng. Nút **Thu về cửa
@@ -85,7 +85,7 @@ hàng, Facebook hoặc các trường nội bộ không áp dụng cho ĐATN.
   cạnh tiêu đề Tin nhắn (chỉ hiện số lượng khi lớn hơn 0), giữ lịch sử;
   **Khôi phục** đưa lại danh sách chính. Có tin mới gửi/nhận thì hội thoại
   tự trở lại danh sách chính. Trạng thái độc lập giữa các thành viên.
-- **Xóa phía tôi** dùng popup xác nhận chung của staticv3 với nút Hủy/Xóa
+- **Xóa phía tôi** dùng popup xác nhận chung của static với nút Hủy/Xóa
   phía tôi, ẩn lịch sử đến mốc tin đã tải khi mở popup.
   Tin mới sau mốc đó vẫn giữ. Không khôi phục phần đã xóa phía mình; không
   thu hồi tin hay xóa dữ liệu của người khác. Có thể chọn lại người/nhóm qua
@@ -196,7 +196,7 @@ Trên điện thoại, nút mũi tên trong hội thoại quay lại danh sách 
 
 Chỉ dùng một khung chat cho cả ba chế độ, giữ người nhận, tin đang tải và
 bản nháp khi chuyển trang/chế độ. Bản nháp chưa gửi không được giữ sau khi
-tải lại trình duyệt. Các thay đổi này nằm hoàn toàn trong staticv3.
+tải lại trình duyệt. Các thay đổi này nằm hoàn toàn trong static.
 
 Giao diện cập nhật mỗi 4 giây khi tab và khung chat hiển thị; thu nhỏ sẽ
 tạm dừng tải lịch sử và không xác nhận đã đọc tin đến lúc cửa sổ ẩn.

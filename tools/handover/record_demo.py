@@ -47,7 +47,7 @@ def main():
             for _ in range(150):
                 if server.poll() is not None: raise RuntimeError('Demo backend exited')
                 try:
-                    if requests.get(os.environ['DATN_BASE_URL']+'/v3/login.html',timeout=1).status_code==200: break
+                    if requests.get(os.environ['DATN_BASE_URL']+'/login.html',timeout=1).status_code==200: break
                 except requests.RequestException: pass
                 time.sleep(.2)
             else: raise RuntimeError('Demo backend startup timeout')

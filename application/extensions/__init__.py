@@ -2,7 +2,6 @@ from .useragent import GatcoUserAgent
 from gatco_auth import Auth
 from gatco_restapi import APIManager
 from gatco_acl.acl import ACL 
-from .jinja import Jinja
 from application.database import db
 from application.server import app
 
@@ -43,7 +42,6 @@ except:
 
 auth = Auth()
 apimanager = APIManager()
-jinja = Jinja()
 racl = ACL()
 
 
@@ -53,7 +51,6 @@ def init_extensions(app):
     #sqlalchemy or motor
     #with scoped_session() as session:
     apimanager.init_app(app, sqlalchemy_db=db)
-    jinja.init_app(app)
     racl.init_app(app)
     
     @racl.user_loader

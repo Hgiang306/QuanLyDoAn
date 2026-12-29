@@ -18,14 +18,12 @@ class Config(object):
 
     DOMAIN = 'http://workspace.mydev.local'
     HOST = DOMAIN
-    STATIC_URL = 'https://static.upgo.vn/crm/'+RELEASE_VERSION
+    STATIC_URL = ''
     WEBSOCKET_URI = 'wss://ws1.upgo.vn/ws'
     IMAGES_STORAGE_URL = 'https://static.upgo.vn/crm/'+RELEASE_VERSION+'/images'
     FILE_STORE_PATH = '/var/www/static/crm/file/'
     FILE_STORAGE_URL = 'https://static.upgo.vn/crm/file/'
-    FS_ROOT_FILE = "static/upload/"
     CONSTANT_ROOT = "application/constant"
-    CONSTANT_STATIC_ROOT = "static/app/constant"    
     NOTIFY_KEYS_FILE = "notify_keys.json"
     NOTIFY_TEMPLATE_FILE = "notify_template.json"
     
@@ -112,7 +110,6 @@ class Config(object):
 
         DOMAIN = 'https://devcrm.upgo.vn'
         HOST = DOMAIN
-        STATIC_URL = 'https://devstatic.upgo.vn/crm/'+RELEASE_VERSION
         WEBSOCKET_URI = 'wss://dws1.upgo.vn/ws'
         IMAGES_STORAGE_URL = 'https://devstatic.upgo.vn/crm/'+RELEASE_VERSION+'/images'
         FILE_STORE_PATH = '/var/www/html/static/crm/file/'
@@ -134,7 +131,6 @@ class Config(object):
         DOMAIN = 'http://workspace.mydev.local'
         # DOMAIN = 'http://account.mydev.local'
         HOST = DOMAIN
-        STATIC_URL = 'static37'        
         ACCOUNT_URL = 'http://account.mydev.local'
         CRM_URL = 'http://crm.mydev.local'
         SQLALCHEMY_DATABASE_URI = os.environ["SQLALCHEMY_DATABASE_URI"]
@@ -155,7 +151,6 @@ class Config(object):
     elif ENVIRONMENT == 'datalake-dev':
         DOMAIN = 'https://dtl-workspace.gonapp.net'
         HOST = DOMAIN
-        STATIC_URL = 'static37'        
         ACCOUNT_URL = 'https://dtl-account.gonapp.net'
         CRM_URL = 'https://dtl-crm.gonapp.net'
         
@@ -176,7 +171,6 @@ class Config(object):
         DOMAIN = 'https://people.gonerp.com'
         # DOMAIN = 'http://account.mydev.local'
         HOST = DOMAIN
-        STATIC_URL = 'static37'        
         ACCOUNT_URL = 'https://account.gonerp.com'
         CRM_URL = 'https://crm.gonerp.com'
 
@@ -200,7 +194,6 @@ class Config(object):
         DOMAIN = 'https://workspace.gonplatform.com'
         # DOMAIN = 'http://account.mydev.local'
         HOST = DOMAIN
-        STATIC_URL = 'static37'        
         ACCOUNT_URL = 'https://account.gonplatform.com'
         CRM_URL = 'https://crm.gonplatform.com'
 

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="same-origin">
+  <title>Xác thực OTP - ĐATN</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/login.css?v=2.3">
+</head>
+<body>
+  <div class="login-scenery" aria-hidden="true"><div class="login-campus"></div><div class="login-landscape"></div></div>
+  <main class="login-container otp-card">
+    <header class="login-header">
+      <div class="brand-icon-lg"><img src="images/logo.png" alt="Đại học Đại Nam"></div>
+      <h1 class="login-title">Xác thực OTP</h1>
+      <p class="login-subtitle">Nhập mã từ ứng dụng Authenticator</p>
+    </header>
+    <div id="alert-banner" class="alert-banner" role="alert"><span id="alert-message"></span></div>
+    <form id="form-otp">
+      <div class="form-group">
+        <label class="form-label" for="input-otp">OTP</label>
+        <input id="input-otp" class="form-input" type="text" maxlength="40" autocomplete="one-time-code" autocapitalize="off" spellcheck="false" placeholder="Nhập mã OTP" aria-describedby="otp-help" required disabled>
+        <p id="otp-help" class="otp-help">Mã gồm 6 số. Bạn cũng có thể dùng mã dự phòng.</p>
+      </div>
+      <button type="submit" class="btn-primary-login" id="btn-submit" disabled>Xác nhận</button>
+    </form>
+    <a id="btn-login-back" class="otp-back" href="login.html">Quay lại đăng nhập</a>
+  </main>
+  <script src="vendors/jquery.min.js"></script>
+  <script src="app/auth/login.js?v=1.4"></script>
+</body>
+</html>

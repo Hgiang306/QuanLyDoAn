@@ -1,6 +1,6 @@
 git+https://github.com/gonrin/gatco.git
 git+https://github.com/gonrin/gatco_auth.git
-git+https://github.com/gonrin/gatco_jinja2.git
+Jinja2
 git+https://github.com/gonrin/gatco_sqlalchemy.git
 git+https://github.com/gonrin/gatco_restapi.git
 git+https://github.com/gonrin/gatco_acl.git

@@ -465,7 +465,7 @@ async def admin_reset_password(request):
     role_label = "Giảng viên hướng dẫn" if ("lecturer" in nick or "gv" in nick) else "Sinh viên thực hiện"
     host = getattr(request, "host", None) or "localhost:9035"
     scheme = getattr(request, "scheme", None) or "http"
-    login_url = f"{scheme}://{host}/v3/login.html"
+    login_url = f"{scheme}://{host}/login.html"
 
     ok, err = await asyncio.get_event_loop().run_in_executor(None, partial(send_account_activation_email,
         name=emp.name or "Thành viên",

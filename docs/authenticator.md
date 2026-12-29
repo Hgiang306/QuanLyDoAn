@@ -15,7 +15,7 @@ cho bất kỳ nhóm nào và không tự liên kết Authenticator cho tài kho
    hiển thị ở lần cấp đó; mỗi mã dùng được một lần thay OTP, vẫn cần mật khẩu.
 
 Sau đó đăng xuất và đăng nhập lại: đúng mật khẩu sẽ chuyển sang trang
-`/v3/otp.html` riêng, chỉ có ô OTP/mã dự phòng và nút xác nhận,
+`/otp.html` riêng, chỉ có ô OTP/mã dự phòng và nút xác nhận,
 chưa được vào hệ thống cho đến khi mã hợp lệ. Mỗi OTP chỉ dùng một lần;
 nếu vừa bật/xác nhận, cần chờ mã mới trong ứng dụng. Cho phép lệch giờ một
 bước 30 giây; đồng bộ giờ tự động trên máy chủ và điện thoại.

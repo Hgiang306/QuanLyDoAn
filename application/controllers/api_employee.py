@@ -247,7 +247,7 @@ async def postprocess_send_activation_email(request=None, result=None, **kw):
 
         host = getattr(request, "host", None) or "localhost:9035"
         scheme = getattr(request, "scheme", None) or "http"
-        login_url = f"{scheme}://{host}/v3/login.html"
+        login_url = f"{scheme}://{host}/login.html"
 
         ok, err = send_account_activation_email(
             name=name,
@@ -1244,7 +1244,7 @@ async def bulk_import_employees(request):
     if send_email_flag and mail_queue:
         host = getattr(request, "host", None) or "localhost:9035"
         scheme = getattr(request, "scheme", None) or "http"
-        login_url = f"{scheme}://{host}/v3/login.html"
+        login_url = f"{scheme}://{host}/login.html"
         for (m_name, m_email, m_no, m_pw) in mail_queue:
             ok, _ = send_account_activation_email(
                 name=m_name,

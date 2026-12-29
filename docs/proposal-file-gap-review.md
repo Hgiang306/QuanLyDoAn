@@ -17,7 +17,7 @@ xem [chi tiết](audit-fixes.md). Các thiếu sót sản phẩm/nghiệm thu kh
 **Cảnh báo Đỏ/Vàng/Xanh chưa tổng hợp trượt mốc cứng G1–G3.**
 
 Mục 5.1 nêu đỏ khi bỏ báo cáo liên tiếp hoặc trượt mốc cứng. Hiện
-`staticv3/app/review/ReviewView.js`, `getProjectMetrics` tính màu từ báo cáo
+`static/app/review/ReviewView.js`, `getProjectMetrics` tính màu từ báo cáo
 tuần, hạn/gia hạn, minh chứng và yêu cầu bổ sung; luồng tải danh sách không
 lấy trạng thái G1–G3. Ví dụ đã nộp đủ tuần nhưng G1 quá hạn chưa được nộp thì
 không có căn cứ để hàm màu này chuyển đỏ do G1. Màn Mốc có trạng thái riêng

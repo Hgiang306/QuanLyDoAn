@@ -1,14 +1,23 @@
-<div class="row bg-title" style="padding: 8px 7.5px 7px; overflow: unset;">
-  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-6  col-12">
-    <h4 class="page-title" id="page_title">Pinboard</h4>
+<!-- Actions -->
+<div class="v3-toolbar">
+  <div class="toolbar-left v3-flex v3-gap-8 v3-align-center">
+    <select class="v3-select v3-hidden" id="posts-filter-audience" title="Lọc theo đối tượng nhận">
+      <option value="all_filter">Tất cả đối tượng</option>
+      <option value="all">Gửi tất cả</option>
+      <option value="lecturer">Chỉ Giảng viên HD</option>
+      <option value="student">Chỉ Sinh viên ĐATN</option>
+      <option value="my_students">Từ GVHD tới SV</option>
+    </select>
+    <span class="v3-badge badge-todo" id="posts-count-badge">0 thông báo</span>
   </div>
-  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
-    <ol class="breadcrumb">
-      <li><a href="#pinboard/posts">Pinboard</a></li>
-      <!-- <li class="active">Pinboard</li> -->
-    </ol>
+  <div class="toolbar-right">
+    <button class="v3-btn v3-btn-primary" id="btn-create-post">
+      <i class="fa-solid fa-plus"></i> Đăng thông báo mới
+    </button>
   </div>
 </div>
-<div class="bootstrap-css" id="pinboard_container">
 
+<!-- Post List Card -->
+<div class="v3-card">
+  <div class="v3-flex-col v3-gap-16" id="posts-list-container"></div>
 </div>

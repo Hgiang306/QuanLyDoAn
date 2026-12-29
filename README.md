@@ -15,7 +15,10 @@ Cập nhật tài liệu ngày 25/12/2026; không coi trạng thái kế hoạch
 ## Công nghệ và chạy local
 
 Python 3.8 · Gatco/Sanic · SQLAlchemy · PostgreSQL · Redis.
-Giao diện GonrinJS/Backbone/jQuery/RequireJS trong `staticv3/`.
+Giao diện GonrinJS/Backbone/jQuery/RequireJS trong `static/` (đổi tên từ
+`staticv3/` ngày 30/12/2026), tiếp tục phục vụ tại `/`.
+Giao diện `static/` cũ đã gỡ trước khi đổi tên; cấu hình trạng thái/thông báo
+backend nằm tại `application/constant/`. Chi tiết: [dọn static](docs/remove-static-2026-12-30.md).
 
 Máy hiện tại dùng WSL và môi trường Python đã cài. Từ PowerShell:
 
@@ -23,7 +26,7 @@ Máy hiện tại dùng WSL và môi trường Python đã cài. Từ PowerShell
 wsl --cd /mnt/d/QuanLyDoAn/repo --exec /mnt/d/QuanLyDoAn/bin/python manage.py run
 ```
 
-Mở `http://localhost:9035/v3/index.html`. PostgreSQL/Redis phải hoạt động;
+Mở `http://localhost:9035/index.html`. PostgreSQL/Redis phải hoạt động;
 không chạy hai backend cùng cổng. Máy mới cần môi trường/requirements và
 bản sao DB được phép; chưa có quy trình dựng/phục hồi máy sạch được nghiệm thu.
 Không dùng hướng dẫn/database CRM hoặc canteen kế thừa cho app ĐATN.

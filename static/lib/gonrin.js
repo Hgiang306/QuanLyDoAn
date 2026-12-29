@@ -2516,7 +2516,13 @@
 				if(str.startsWith('TRANSLATE:')){
 					str = str.slice(10);
 				}
-				return this.lang[str] || str;
+				if (this.lang && this.lang[str]) {
+					return this.lang[str];
+				}
+				if (window.lang && window.lang[str]) {
+					return window.lang[str];
+				}
+				return str;
 			}
 			return "";
 		},

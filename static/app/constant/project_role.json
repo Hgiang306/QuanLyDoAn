@@ -1,6 +1,0 @@
-[
-    { "text": "Guest", "value": 10 },
-    { "text": "Reporter", "value": 20 },
-    { "text": "Developer", "value": 30 },
-    { "text": "Maintainer", "value": 40 }
-]

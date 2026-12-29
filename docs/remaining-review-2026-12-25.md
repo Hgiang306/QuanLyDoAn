@@ -26,7 +26,7 @@ và ô giờ Hội đồng; không sửa ứng dụng hoặc dữ liệu thật 
 
 ### 1. Còn gia hạn báo cáo tuần nhưng danh sách vẫn cảnh báo đỏ
 
-- Vị trí: `staticv3/app/review/ReviewView.js:342`, hàm `getProjectMetrics`.
+- Vị trí: `static/app/review/ReviewView.js:342`, hàm `getProjectMetrics`.
 - Thử một tuần chưa nộp, hạn gốc hôm qua, đã gia hạn đến ngày mai. Hàm vẫn trả
   `trafficLight=red`, `overdueWeeks=[1]`. Cùng View đọc được gia hạn còn hiệu lực
   qua `getWeekExtension` và có nhãn mở gia hạn trong `renderExtensionBar`.
@@ -43,7 +43,7 @@ và ô giờ Hội đồng; không sửa ứng dụng hoặc dữ liệu thật 
   `_build_council_payload_and_slots`; đồng bộ ngày ở `_sync_council_slots_to_records`.
 - Thử ngày 25/12/2026, bắt đầu 23:45, mỗi ca 30 phút, hai đề tài đủ điều kiện.
   Hàm chấp nhận và sinh `23:45–00:15`, `00:15–00:45`, ngày chung vẫn 25/12.
-- `staticv3/app/scheduler/CalendarView.js` cũng lấy ngày chung này cho từng ca.
+- `static/app/scheduler/CalendarView.js` cũng lấy ngày chung này cho từng ca.
   Vì vậy ca sau 0 giờ có thể bị hiển thị sang đầu ngày cũ.
 - Cần chặn lịch vượt ngày hoặc hỗ trợ ngày riêng cho từng ca xuyên ngày.
   Ô `type=time` mới chỉ kiểm tra giờ bắt đầu hợp lệ, chưa giải quyết tổng lịch.
@@ -78,7 +78,7 @@ Ba phát hiện đầu của báo cáo cũ đã sửa, không tính là lỗi đ
 ## Tài liệu, AGENTS và bộ bàn giao
 
 **Cập nhật tài liệu 25/12:** đã thay hướng dẫn `.agents/AGENTS.md` bằng quy
-tắc đúng workspace/staticv3; đồng bộ nghiệp vụ, hướng dẫn và nguồn báo cáo/
+tắc đúng workspace/static; đồng bộ nghiệp vụ, hướng dẫn và nguồn báo cáo/
 slide với MFA/OTP, mốc file/link/nộp lại, `/ai`, SMTP, bảo mật và số đo hiệu
 năng hiện tại. Danh sách bên dưới là phát hiện lúc rà trước cập nhật; các
 điều kiện cần nghiệm thu bằng người thật/máy sạch vẫn còn hiệu lực.
@@ -95,7 +95,7 @@ Mọi tệp được kê checksum, không dùng checksum của bản cũ làm ch
    panel hồ sơ cuối kỳ đã xóa; bổ sung MFA, OTP, /ai và SMTP.
 2. `.agents/business-flows.md` đã bỏ giới hạn 15 phiên bản, cập nhật route,
    MFA, lịch mốc, AI async, quyền và vị trí xem dữ liệu đúng hiện tại.
-3. `.agents/AGENTS.md` đã thay bằng quy tắc đúng workspace/GonrinJS/staticv3;
+3. `.agents/AGENTS.md` đã thay bằng quy tắc đúng workspace/GonrinJS/static;
    bỏ chỉ dẫn giường bệnh/skill không tồn tại và ví dụ link mẫu. Giữ giới hạn
    Git, migration, dữ liệu, kiểm thử và yêu cầu không áp dụng mọi skill cùng lúc.
 4. Nguồn báo cáo/slide/sơ đồ và kịch bản video đã cập nhật; bản xuất/manifest

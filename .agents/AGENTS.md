@@ -34,16 +34,29 @@ các ví dụ CRM/giường bệnh hoặc đường dẫn workspace của dự �
 
 - Backend Python 3.8, Gatco/Sanic, SQLAlchemy, PostgreSQL; Redis giữ session
   và lease điều phối AI. Ứng dụng nằm trong `application/`.
-- Giao diện đang dùng `staticv3/`, GonrinJS/Backbone/jQuery/RequireJS; entry
-  `/v3/index.html`. Không thay framework, sửa vendor hoặc áp dụng mẫu React.
+- Đã gỡ controller dự phòng `old__/`, `svm_api/` và API lương/workflow/chấm
+  công cũ ngày 29/12/2026. Không khôi phục import các module này. Hàm Excel
+  danh mục còn dùng nằm trong `controllers/export_excel.py`; không xóa cả
+  file. Không suy ra bảng DB thừa chỉ vì đã bỏ controller.
+- Đã bỏ giao diện `static/` cũ ngày 30/12/2026, sau đó đổi tên `staticv3/`
+  thành `static/` theo yêu cầu người dùng; thư mục này phục vụ tại `/`.
+  Hai cấu hình `TaskStatus.json`, `notify_template.json`
+  đã chuyển vào `application/constant/`, backend đọc qua `CONSTANT_ROOT`.
+  Không khôi phục `CONSTANT_STATIC_ROOT`, route `static37` hoặc trang `/sales` cũ.
+- Đã gỡ API nghỉ phép (`leave_type`, `leave_request`, `leave_balance`,
+  `/api/v1/leave/summary/data`), đăng ký `staticv2`, template giao diện cũ và
+  adapter `gatco_jinja2` ngày 30/12/2026. Jinja2 vẫn dùng trực tiếp để dựng
+  nội dung email; giữ các model/import còn phục vụ worker và lệnh CLI.
+- Giao diện đang dùng `static/`, GonrinJS/Backbone/jQuery/RequireJS; entry
+  `/index.html`. Không thay framework, sửa vendor hoặc áp dụng mẫu React.
 - Đọc View/template/CSS gần nhất. Giữ lifecycle/binding đang chạy; danh sách
   Gonrin dùng uiControl/collection và envelope API theo mẫu thực tế. Không
-  dựng thêm service/widget tương đương helper có sẵn trong `staticv3/app/app.js`.
+  dựng thêm service/widget tương đương helper có sẵn trong `static/app/app.js`.
 - JS mới dùng const/let. Template HTML, CSS và JS ở file riêng, không thêm
-  style/script nội tuyến. CSS module ở `staticv3/css/`.
+  style/script nội tuyến. CSS module ở `static/css/`.
 - Escape dữ liệu không tin cậy bằng helper hiện có; ưu tiên text/attr thay
   html. Kiểm tra URL trước href/src, giữ tiếng Việt và thao tác bàn phím.
-- Khi sửa JS cần tăng cả hai urlArgs trong `staticv3/index.html`; không đổi
+- Khi sửa JS cần tăng cả hai urlArgs trong `static/index.html`; không đổi
   cache version chỉ vì sửa tài liệu/backend.
 - Tìm cấu trúc bằng code graph nếu có; dùng rg/đọc mã khi tool không có hoặc
   không đủ. Không để thiếu tool graph chặn công việc.

@@ -285,12 +285,9 @@ async def gen_task_notification(request=None, result=None, data=None, Model=None
         with open(methods_file_path, 'r') as outfile:
             methods = json_lib.load(outfile) 
  
-    CONSTANT_STATIC_ROOT = app.config['CONSTANT_STATIC_ROOT']    
     STATUS_FILE = "TaskStatus.json"
     status_file = None
-    if not os.path.exists(CONSTANT_STATIC_ROOT):
-        os.makedirs(CONSTANT_STATIC_ROOT)
-    status_file_path = os.path.join(CONSTANT_STATIC_ROOT, STATUS_FILE)
+    status_file_path = os.path.join(CONSTANT_ROOT, STATUS_FILE)
     with open(status_file_path, 'r') as outfile:
         status_file = json_lib.load(outfile)  
     from application.constant.changed_data import TABLE as table_template

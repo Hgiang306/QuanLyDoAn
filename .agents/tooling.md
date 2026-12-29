@@ -39,7 +39,7 @@ Gợi ý định tuyến:
 - Viết/sửa code: `ponytail`; review: `ponytail-review`; rà soát: `ponytail-audit`.
 - Trình duyệt: `playwright-cli`; kiểm tra web: `webapp-testing`.
 - Word/PDF/slide/Excel: lần lượt `docx`, `pdf`, `pptx`, `xlsx`.
-- Thiết kế: `frontend-design` cho thẩm mỹ, nhưng vẫn dùng GonrinJS/staticv3;
+- Thiết kế: `frontend-design` cho thẩm mỹ, nhưng vẫn dùng GonrinJS/static;
   không chuyển sang React/Tailwind theo ví dụ generic của skill khác.
 - Kiến trúc/call graph: `graphify`, ưu tiên graph đã có; nếu chưa có và chỉ cần
   một tra cứu nhỏ, dùng `rg` và đọc file phù hợp.

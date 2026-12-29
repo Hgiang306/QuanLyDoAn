@@ -137,12 +137,9 @@ async def gen_project_nottification(request=None, result=None, data=None, Model=
         with open(methods_file_path, 'r') as outfile:
             methods = json_lib.load(outfile)     
     
-    CONSTANT_STATIC_ROOT = app.config['CONSTANT_STATIC_ROOT']    
     STATUS_FILE = "TaskStatus.json"
     status_file = None
-    if not os.path.exists(CONSTANT_STATIC_ROOT):
-        os.makedirs(CONSTANT_STATIC_ROOT)
-    status_file_path = os.path.join(CONSTANT_STATIC_ROOT, STATUS_FILE)
+    status_file_path = os.path.join(CONSTANT_ROOT, STATUS_FILE)
     with open(status_file_path, 'r') as outfile:
         status_file = json_lib.load(outfile)  
     from application.constant.changed_data import TABLE as table_template
@@ -1323,7 +1320,7 @@ async def bulk_import_projects(request):
     if send_email_flag and mail_queue:
         host = getattr(request, "host", None) or "localhost:9035"
         scheme = getattr(request, "scheme", None) or "http"
-        login_url = f"{scheme}://{host}/v3/login.html"
+        login_url = f"{scheme}://{host}/login.html"
         for (m_name, m_email, m_role, m_no, m_pw) in mail_queue:
             ok, _ = send_account_activation_email(
                 name=m_name,

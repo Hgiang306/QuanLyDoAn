@@ -129,7 +129,7 @@ def send_mail(to_email, subject, html_content, cc=None):
         return False, str(e)
 
 
-def send_account_activation_email(name, email, role_label, employee_no, plain_password, login_url="http://localhost:9035/v3/login.html", is_reset=False):
+def send_account_activation_email(name, email, role_label, employee_no, plain_password, login_url="http://localhost:9035/login.html", is_reset=False):
     """Send initial account activation or password reset email with random password."""
     action_title = "Cấp lại mật khẩu tài khoản" if is_reset else "Thông tin kích hoạt tài khoản"
     subject = f"[ĐATN] {action_title} - {name}"

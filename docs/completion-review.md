@@ -54,7 +54,7 @@ kết quả đo lại ở thời điểm hiện tại.
 - Hai báo cáo benchmark, `results/similarity_summary.json`,
   `results/latency_summary.json` và CSV độ trễ trong `benchmarks/`.
 - Đối chiếu trực tiếp các controller đăng nhập/phân quyền, đề tài, báo cáo
-  tuần, bảo vệ, chat/Groq và các view/router trong `staticv3`.
+  tuần, bảo vệ, chat/Groq và các view/router trong `static`.
 - `docs/cam_ai_integration.md` là thiết kế Camera/SOP/SLA khác với bốn trụ
   cột trong đề cương ĐATN. Không dùng tài liệu đó để tự thêm yêu cầu Camera
   vào phạm vi nghiệm thu ĐATN này. Các Markdown của thư viện/vendor hoặc
@@ -64,7 +64,7 @@ kết quả đo lại ở thời điểm hiện tại.
 
 | Yêu cầu | Bằng chứng triển khai | Đánh giá |
 | --- | --- | --- |
-| Công nghệ Python/Sanic/Gatco, PostgreSQL/Redis, GonrinJS/RequireJS | `application/server.py`, model/controller, `staticv3/app` | Có, phù hợp đề cương |
+| Công nghệ Python/Sanic/Gatco, PostgreSQL/Redis, GonrinJS/RequireJS | `application/server.py`, model/controller, `static/app` | Có, phù hợp đề cương |
 | Bốn nhóm người dùng và phân quyền | `access_control.py`, `api_auth.py`, vai trò động PB/HĐ trong `api_defense.py`, router | Có triển khai; 3 bài kiểm tra được chạy lại, chưa phải nghiệm thu toàn bộ phân quyền |
 | Đợt, SV/GV, đăng ký/phân công, import/export | `api_auth.py`, `api_employee.py`, `api_registration.py`, `api_project.py`, Settings/Members/Projects | Có phân hệ; chưa chạy lại mọi ca import/export trong đợt rà soát này |
 | Chống trùng tiếng Việt TF-IDF/Cosine | `api_similarity.py`, Projects/Approval, bộ benchmark | Có thuật toán/API/UI; mục tiêu cảnh báo >=90% chưa được chứng minh đầy đủ, xem R3 |

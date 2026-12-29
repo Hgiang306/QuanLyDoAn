@@ -82,7 +82,7 @@ def main():
                     if server.poll() is not None:
                         raise RuntimeError('Isolated backend exited before becoming ready')
                     try:
-                        if requests.get(os.environ['DATN_BASE_URL'] + '/v3/login.html', timeout=1).status_code == 200:
+                        if requests.get(os.environ['DATN_BASE_URL'] + '/login.html', timeout=1).status_code == 200:
                             break
                     except requests.RequestException:
                         pass

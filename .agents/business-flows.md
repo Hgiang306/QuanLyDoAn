@@ -24,7 +24,7 @@
 > lọc theo mẫu ở [Groq](../docs/groq.md). Worker email cũ dùng chung `mail_helper`
 > và biến `EMAIL_*`, không còn credential SMTP hoặc CC gắn cứng trong source.
 
-> Tài liệu đặc tả chi tiết **toàn bộ kiến trúc phân quyền (RBAC)** và **10 luồng nghiệp vụ khép kín** của Hệ thống Hỗ trợ Quản lý, Hướng dẫn và Theo dõi Tiến độ Đồ án Tốt nghiệp (Khoa CNTT — Trường Đại học Đại Nam, lộ trình K17), được đối chiếu trực tiếp từ mã nguồn thực tế (`application/controllers/`, `staticv3/app/`) và bộ Cẩm nang triển khai Đề tài #356.
+> Tài liệu đặc tả chi tiết **toàn bộ kiến trúc phân quyền (RBAC)** và **10 luồng nghiệp vụ khép kín** của Hệ thống Hỗ trợ Quản lý, Hướng dẫn và Theo dõi Tiến độ Đồ án Tốt nghiệp (Khoa CNTT — Trường Đại học Đại Nam, lộ trình K17), được đối chiếu trực tiếp từ mã nguồn thực tế (`application/controllers/`, `static/app/`) và bộ Cẩm nang triển khai Đề tài #356.
 
 ---
 
@@ -35,7 +35,7 @@
 | :--- | :--- | :--- |
 | **Backend API** | `Python 3.8`, `Sanic` / `Gatco`, `SQLAlchemy` | Xử lý REST API nghiệp vụ, phân quyền RBAC, sinh Excel/PDF, gửi mail |
 | **CSDL & Phiên** | `PostgreSQL` (bảng chuẩn + JSONB `tags`) & `Redis` (`RedisSessionInterface`) | Lưu dữ liệu giao dịch bền vững & quản lý session cookie đăng nhập |
-| **Frontend SPA** | `GonrinJS` (`Backbone`, `Underscore`, `jQuery`, `RequireJS`), HTML5/CSS3 (`staticv3`) | Giao diện SPA đa vai trò, biểu đồ Chart.js, FullCalendar, cache-busting `urlArgs` |
+| **Frontend SPA** | `GonrinJS` (`Backbone`, `Underscore`, `jQuery`, `RequireJS`), HTML5/CSS3 (`static`) | Giao diện SPA đa vai trò, biểu đồ Chart.js, FullCalendar, cache-busting `urlArgs` |
 | **Kiểm tra trùng đề tài** | `TF-IDF (1–2 gram) + Cosine Similarity` ([`api_similarity.py`](../application/controllers/api_similarity.py)) | Chuẩn hóa tiếng Việt + từ đồng nghĩa, cảnh báo sớm trùng lặp tên & mô tả đề tài |
 | **Xuất tài liệu & Email** | `XlsxWriter`, `fpdf2` (font Unicode tiếng Việt), `smtplib` ([`mail_helper.py`](../application/controllers/mail_helper.py)) | Xuất tiến độ Excel/PDF, Bảng điểm Excel, Biên bản Bảo vệ PDF & email thông báo |
 
@@ -83,7 +83,7 @@ Các nghiệp vụ mở rộng được lưu an toàn trên bảng `post` với 
 
 ### 2.2. Bảo vệ 3 tầng (Defense-in-Depth)
 
-#### Tầng A — Guard Route & UI trên Frontend ([`router.js`](../staticv3/app/router.js), [`nav.js`](../staticv3/app/base/nav/nav.js))
+#### Tầng A — Guard Route & UI trên Frontend ([`router.js`](../static/app/router.js), [`nav.js`](../static/app/base/nav/nav.js))
 1. **Ép đổi mật khẩu lần đầu**: Nếu `backendUser.require_change_passwd === true`, mọi điều hướng (trừ `change_password`) bị chặn và chuyển thẳng về `#change_password?require_change_passwd=true`.
 2. **Whitelist route của `student`**: Chỉ được mở `['weekly', 'milestones', 'calendar', 'defense', 'projects', 'lecturers', 'members', 'pinboard', 'tickets', 'chat', 'change_password']`. Mọi route khác (`dashboard`, `report`, `review`, `students`, `settings`, `project-approval`, `catalog`, `activity-log`, `tasks`) tự điều hướng về `#projects` kèm toast cảnh báo.
 3. **Chặn route của `lecturer`**:
@@ -160,7 +160,7 @@ Các nghiệp vụ mở rộng được lưu an toàn trên bảng `post` với 
 
 ### Luồng 2 — Thiết lập Đợt ĐATN, Cơ cấu Khoa–Ngành, Quy định & Rubric OBE (`#settings`, `#catalog`)
 - **Backend**: [`api_auth.py`](../application/controllers/api_auth.py) (`/api/v1/system_settings`, `/api/v1/datn/terms`, `/<term_id>`), [`api_academic_catalog.py`](../application/controllers/api_academic_catalog.py) (`/api/v1/catalog/*`), [`api_defense.py`](../application/controllers/api_defense.py) (`/api/v1/datn/defense/config`), [`api_registration.py`](../application/controllers/api_registration.py) (`/lecturer-quotas`, `/lecturer/status`).
-- **Frontend**: [`SettingsView.js`](../staticv3/app/settings/SettingsView.js), [`CatalogView.js`](../staticv3/app/catalog/CatalogView.js).
+- **Frontend**: [`SettingsView.js`](../static/app/settings/SettingsView.js), [`CatalogView.js`](../static/app/catalog/CatalogView.js).
 - **Quy trình**:
   1. **Cơ cấu Khoa–Ngành (`#catalog`)**: Admin quản lý Khoa (`faculties`), Bộ môn (`departments`), Ngành (`majors`) và điều kiện học vụ được làm ĐATN (`eligibility`: GPA tối thiểu, số tín chỉ tích lũy, trạng thái `STUDYING`).
   2. **Quản lý Đợt ĐATN (`#settings` — Card 1)**: Admin tạo Đợt (`academic_year`, `cohort`, `batch`, `start_date`, `end_date`). Backend tự sinh **12 tuần** (`compute_term_weeks`: `week`, `start_date`, `end_date`, `label`, `short_label`). Chuyển Đợt ở thanh bên (`datn_selected_term_id`) sẽ lọc đồng bộ toàn bộ 9 màn hình còn lại.
@@ -172,7 +172,7 @@ Các nghiệp vụ mở rộng được lưu an toàn trên bảng `post` với 
 
 ### Luồng 3 — Quản lý Hồ sơ Thành viên, Import Excel & Cấp Tài khoản (`#students`, `#lecturers`)
 - **Backend**: [`api_employee.py`](../application/controllers/api_employee.py) (`/api/v1/employee`, `/import_template`, `/import`, `/bulk_delete`).
-- **Frontend**: [`MembersView.js`](../staticv3/app/members/MembersView.js).
+- **Frontend**: [`MembersView.js`](../static/app/members/MembersView.js).
 - **Quy trình**:
   1. **Tạo tài khoản đơn lẻ**: Admin tạo SV/GV mới. Nếu có email và không nhập mật khẩu riêng, hệ thống tự sinh **mật khẩu ngẫu nhiên 8 ký tự** (`must_change_password = True`) và gửi email kích hoạt qua `postprocess_send_activation_email`. Nếu tạo không có email (chỉ MSSV/Mã GV) thì đặt mật khẩu mặc định `123456` (`must_change_password = True`).
   2. **Import Excel hàng loạt**: Admin tải file mẫu theo vai trò (`import_template?role=student|lecturer`), điền danh sách (MSSV/Mã GV, họ tên, lớp/đơn vị, Khoa–Ngành, GPA, tín chỉ, email...) → `/import` kiểm tra trùng lặp Email/MSSV/CCCD, tạo hàng loạt, gắn Đợt hiện tại (`datn_term_id`) và tùy chọn gửi email kích hoạt hàng loạt.
@@ -183,7 +183,7 @@ Các nghiệp vụ mở rộng được lưu an toàn trên bảng `post` với 
 
 ### Luồng 4 — Đề xuất Đề tài, Kiểm tra Trùng lặp Tiếng Việt (TF-IDF + Cosine) & Duyệt Đề tài (`#projects`, `#project-approval`)
 - **Backend**: [`api_project.py`](../application/controllers/api_project.py), [`api_similarity.py`](../application/controllers/api_similarity.py).
-- **Frontend**: [`ProjectsView.js`](../staticv3/app/project/ProjectsView.js).
+- **Frontend**: [`ProjectsView.js`](../static/app/project/ProjectsView.js).
 - **Vòng đời `Project.status`**: `0` (*Chờ Admin duyệt*) → `1` (*Đang mở / Thực hiện*) → `2`/`3` (*Hoàn thành / Bảo vệ đạt*) hoặc `4` (*Từ chối*).
 - **Quy trình Kiểm tra Trùng lặp Đề tài Tiếng Việt (`api_similarity.py`)**:
   1. **Tiền xử lý (`preprocess_vi_tokens`)**: Chuẩn hóa Unicode NFC, chữ thường, quy đổi **từ đồng nghĩa chuyên ngành** (ví dụ: `trí tuệ nhân tạo tại biên` ↔ `edge_ai`, `trí tuệ nhân tạo` / `ai` ↔ `tri_tue_nhan_tao`, `học máy` / `machine learning` ↔ `hoc_may`, `học sâu` / `deep learning` ↔ `hoc_sau`, `thị giác máy tính` / `computer vision` ↔ `thi_giac_may_tinh`, `xử lý ngôn ngữ tự nhiên` / `nlp` ↔ `xu_ly_ngon_ngu`, `internet vạn vật` / `iot` ↔ `internet_van_vat`, `cơ sở dữ liệu` / `csdl` ↔ `co_so_du_lieu`...), loại bỏ cụm học thuật rỗng (*"xây dựng hệ thống"*, *"nghiên cứu và phát triển"*...) và danh sách `_STOPWORDS`.
@@ -219,7 +219,7 @@ Các nghiệp vụ mở rộng được lưu an toàn trên bảng `post` với 
 
 ### Luồng 6 — Thực hiện Công việc & Báo cáo Tiến độ 12 Tuần kèm Khóa cổng cứng + Gia hạn (`#weekly`, `#review`, `#tasks`)
 - **Backend**: [`api_weekly_report.py`](../application/controllers/api_weekly_report.py), [`api_task.py`](../application/controllers/api_task.py).
-- **Frontend**: [`WeeklyView.js`](../staticv3/app/weekly/WeeklyView.js), [`ReviewView.js`](../staticv3/app/review/ReviewView.js), [`TasksWorkspaceView.js`](../staticv3/app/task/TasksWorkspaceView.js).
+- **Frontend**: [`WeeklyView.js`](../static/app/weekly/WeeklyView.js), [`ReviewView.js`](../static/app/review/ReviewView.js), [`TasksWorkspaceView.js`](../static/app/task/TasksWorkspaceView.js).
 - **Luồng 6A — Sinh viên nộp Báo cáo Tuần & Khóa cổng cứng (`#weekly`)**:
   - **Minh chứng bắt buộc**: Mỗi lần nộp/nộp lại cần ít nhất một link Git, Tài liệu hoặc Video hợp lệ. Mọi ô link đã điền đều phải là URL HTTP/HTTPS đầy đủ, tối đa 2.048 ký tự, không chứa khoảng trắng hay thông tin đăng nhập. Giao diện và API cùng kiểm tra; API trả `400 EVIDENCE_REQUIRED` hoặc `400 INVALID_EVIDENCE_URL` kèm tên trường, không cập nhật báo cáo khi dữ liệu sai. Báo cáo cũ thiếu/sai minh chứng vẫn xem được và có thể yêu cầu bổ sung, nhưng không được duyệt `passed`/`excellent`. Kiểm tra định dạng không xác nhận quyền truy cập hay nội dung thực tế của link; SV cần cấp quyền xem cho GVHD.
   1. SV chọn Tuần `1..12` khớp lịch Đợt, nhập: *Mục tiêu* (`goal`), *Kết quả* (`result`), *Khó khăn* (`issues`), *Link Git* (`github`), *Link Tài liệu* (`docs`), và *Link Video demo 60–90s* (`video`).
@@ -241,7 +241,7 @@ Các nghiệp vụ mở rộng được lưu an toàn trên bảng `post` với 
 
 ### Luồng 7 — Thống kê Tuần hiện tại, Dashboard, Báo cáo Giai đoạn, Nhắc Trễ hạn & Xuất File (`#dashboard`, `#report`)
 - **Backend**: [`api_weekly_report.py`](../application/controllers/api_weekly_report.py) (`/export-progress`, `/export-progress-pdf`, `/overdue-students`, `/reminders`), [`api_registration.py`](../application/controllers/api_registration.py) (`/overview`).
-- **Frontend**: [`DashboardView.js`](../staticv3/app/dashboard/DashboardView.js), [`ReportView.js`](../staticv3/app/report/ReportView.js).
+- **Frontend**: [`DashboardView.js`](../static/app/dashboard/DashboardView.js), [`ReportView.js`](../static/app/report/ReportView.js).
 - **Quy trình**:
   1. **Thống kê nhanh Tuần hiện tại** (trên cả `#dashboard` và `#report`): tự xác định tuần hiện tại của Đợt đang chọn, chia tỷ lệ `% Đã nộp` (chia rõ *Đã duyệt*, *Chờ duyệt*, *Cần sửa*) vs `% Chưa nộp`, cho phép đổi nhanh tuần `1..12` và nhảy thẳng sang `#review` đúng tuần đó.
   2. **Dashboard (`#dashboard`)**: 6 KPI tổng hợp + các biểu đồ tải hướng dẫn GVHD so với quota, phân bố theo Khoa/Khóa/Giai đoạn.
@@ -254,7 +254,7 @@ Các nghiệp vụ mở rộng được lưu an toàn trên bảng `post` với 
 
 ### Luồng 8 — Lịch Biểu, Họp Định Kỳ (24h), RSVP & Biên Bản Họp (`#calendar`)
 - **Backend**: [`api_meeting.py`](../application/controllers/api_meeting.py) (`/api/v1/datn/meetings`, `/<id>`, `/rsvp`, `/minutes`).
-- **Frontend**: [`CalendarView.js`](../staticv3/app/scheduler/CalendarView.js).
+- **Frontend**: [`CalendarView.js`](../static/app/scheduler/CalendarView.js).
 - **Quy trình**:
   1. Hiển thị hợp nhất 3 lớp trên cùng lịch FullCalendar: **Mốc hạn 12 tuần & 6 giai đoạn**, **Lịch họp GVHD/Admin (`DATN_MEETING`)**, và **Ca Bảo vệ Hội đồng (`DATN_COUNCIL`)**.
   2. GVHD/Admin đặt lịch đơn lẻ hoặc lặp định kỳ (hàng tuần / 2 tuần, chuẩn hóa nhập giờ 24h `00:00–23:59` để tránh lỗi nhập `AM/PM`), cho 1 đề tài hoặc tất cả SV hướng dẫn → bắn chuông `#calendar` và gửi email (`send_meeting_scheduled_email`).
@@ -276,7 +276,7 @@ trạng thái đã có, không sinh duyệt mốc hồi tố. Hồ sơ cuối k�
 Không khôi phục được bản cũ
 đã mất. Test 06/07 và bộ bàn giao `handover/` ghi phạm vi đã xác minh.
 - **Backend**: [`api_defense.py`](../application/controllers/api_defense.py).
-- **Frontend**: [`DefenseView.js`](../staticv3/app/defense/DefenseView.js) + bảng cấu hình Rubric trong [`SettingsView.js`](../staticv3/app/settings/SettingsView.js).
+- **Frontend**: [`DefenseView.js`](../static/app/defense/DefenseView.js) + bảng cấu hình Rubric trong [`SettingsView.js`](../static/app/settings/SettingsView.js).
 - **Chặng 1 — Nộp Hồ sơ Cuối kỳ & Xét Điều kiện Bảo vệ**:
   1. SV tải trực tiếp PDF/Word Khóa luận & Slide (tối đa `25MB`/tệp qua `/upload`, phục vụ an toàn qua `/file/<project_id>/<filename>`) hoặc dán link báo cáo/GitHub/Demo → gửi `POST /submission`.
   2. GVHD của đề tài (hoặc Admin) nhận thông báo & email → duyệt `POST /eligibility`: **`Đủ điều kiện bảo vệ`** (`eligible`), `Yêu cầu bổ sung` (`needs_revision`), hoặc `Không đủ điều kiện` (`not_eligible`) kèm lý do & email phản hồi tới SV.
@@ -315,7 +315,7 @@ Không khôi phục được bản cũ
 | :--- | :--- | :--- |
 | **Kiểm tra trùng đề tài tiếng Việt (TF-IDF + Cosine, Trang 2, 5, 6)** | [`api_similarity.py`](../application/controllers/api_similarity.py) (`/check-similarity`, `/batch-similarity`), `#projects`, `#project-approval` | Tiền xử lý NFC + chuẩn hóa từ đồng nghĩa (`Edge AI` ↔ `trí tuệ nhân tạo tại biên`...) + `1–2 gram` theo từ (word unigram+bigram), không dùng char-ngram; trọng số title `×2`; đã benchmark đạt `p95 ~ 138.56 ms` trên `418` đề tài |
 | **Lưu vết phiên bản nộp bài & nhận xét (Audit Trail, Trang 6)** | [`api_weekly_report.py`](../application/controllers/api_weekly_report.py) (`revisions[]`), `#weekly`, `#review` | Lưu đủ từng phiên bản `goal/result/issues/github/docs/video/evalStatus/evalFeedback`, đối chiếu diff 2 phiên bản ngay trên `#review` |
-| **Phân luồng ngoại lệ Đỏ–Vàng–Xanh (Trang 2, 6, 9)** | [`ReviewView.js`](../staticv3/app/review/ReviewView.js) (`getProjectMetrics`, `#review-status-filter`) | Tự động gắn nhãn Đỏ (quá hạn chưa nộp) / Vàng (muộn, `needs_work`, thiếu minh chứng) / Xanh (đúng hạn đủ minh chứng) |
+| **Phân luồng ngoại lệ Đỏ–Vàng–Xanh (Trang 2, 6, 9)** | [`ReviewView.js`](../static/app/review/ReviewView.js) (`getProjectMetrics`, `#review-status-filter`) | Tự động gắn nhãn Đỏ (quá hạn chưa nộp) / Vàng (muộn, `needs_work`, thiếu minh chứng) / Xanh (đúng hạn đủ minh chứng) |
 | **Khóa cổng theo hạn tuần & Gia hạn có lưu vết (Câu hỏi #2 Trang 20, Tiêu chí 4 Trang 12)** | [`api_weekly_report.py`](../application/controllers/api_weekly_report.py) (`/weekly-reports`, `/extend`), `#settings`, `#weekly`, `#review` | Khóa bằng giờ máy chủ GMT+7 (`403 DEADLINE_LOCKED`), không nhận `submitted_at` client; GVHD/Admin gia hạn bắt buộc lý do, lưu `extension_history[]` & `ActivityLog` (`WeeklyReportExtension`) |
 | **Phân công Phản biện, Hội đồng & Rubric OBE (Trang 4, 6, 12)** | [`api_defense.py`](../application/controllers/api_defense.py), `#settings` (Card 4), `#defense` | Chặn GVPB trùng GVHD, Blind Grading ẩn điểm chéo trước công bố, cảnh báo lệch điểm `>= 2.0`, công thức tổng kết giữ nguyên bản lịch sử từng đề tài đã khóa (`scores_locked`) |
 | **Kịch bản Demo 60s & Xuất PDF Biên bản (Trang 5, Câu hỏi #3 Trang 20)** | `#projects` (TF-IDF) → `#review` (lọc Đỏ & gia hạn) → `#defense` Tab 3 (`/export-pdf`, `/export-scores`) | Tải thẳng Bảng điểm Excel và Biên bản / Phiếu điểm Bảo vệ PDF tiếng Việt không cần qua hộp thoại in |

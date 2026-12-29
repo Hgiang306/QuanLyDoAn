@@ -36,7 +36,7 @@ const captions = [];
     await context.clearCookies();
     const response=await context.request.post(state.base+'/api/v1/auth/login',{data:{email:state.users[role].email,password:state.password}});
     if(response.status()!==200) throw Error('Login '+role);
-    await page.goto(state.base+'/v3/index.html#'+route);
+    await page.goto(state.base+'/index.html#'+route);
     if(route==='milestones') await page.waitForSelector('.v3-ms-card',{timeout:30000});
     else if(route==='settings') await page.waitForSelector('#settings-milestone-form',{state:'attached',timeout:30000});
     else await page.waitForSelector('#defense-page',{timeout:30000});

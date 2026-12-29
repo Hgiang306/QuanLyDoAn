@@ -1,41 +1,19 @@
+from gatco.response import json
 import os
 from application.models.model_category import *
 from application.models.model_manage import *
 from application.models.models import *
-# from gatco_apimanager.views.sqlalchemy.helpers import to_dict
-from gatco_restapi.helpers import to_dict
 from application.extensions import apimanager
-# from application.controllers.helpers.helper_common import (current_user, default_uuid, current_uid, postprocess_gen_stt)
 from application.controllers.helpers.helper_common import (deny_request,data_validation,
         gen_name_for_search,add_tenant_id,postprocess_gen_stt,
         cookie_current_uid,filter_tenant_id,cookie_tenant_id)
-from application.controllers.export_excel  import category_export_excel
 from application.controllers.api_common import (auth_func,auth_func_admin,pogetm_excel_export,
         gen_nottification)
-# from application.controllers.api_manager import gen_nottification
-# import gitlab
-from slugify import slugify
-# from application.controllers.log import post_to_log
-from gatco.response import json, text, html
 from application.server import app
 import time
 from math import floor
 from application.database import redisdb, db
 import json as json_lib
-from gatco.response import json, text, html
-
-# def auth_func(request = None, **kw):  
-#     login_user_id = cookie_current_uid(request)
-#     if login_user_id is None:
-#         return json({"error_code": "PERMISSION_DENY", "error_message":"Permission deny"}, status=520)
-    
-# def auth_func_admin(request=None, **kw):
-#     pass
-
-# ### generate nottification (NotifyUser-notify_user) 
-# async def gen_nottification(request=None, result=None, data=None, Model=None, instance_id=None, **kw):
-#     print("gen_nottification==================================================================")
-
 
 ### ProjectType
 apimanager.create_api(collection_name='project_type', model=ProjectType,
@@ -191,64 +169,6 @@ async def create_project_process_step_by_process_template(request, user_id = Non
     response_val = create_project_process_step_by_project_id_and_project_process_template_id(project_id,
         project_process_template_id)
     return response_val
-
-### LeaveType
-apimanager.create_api(collection_name='leave_type', model=LeaveType,
-        methods=['GET', 'POST', 'DELETE', 'PUT'],
-        url_prefix='/api/v1',
-        preprocess=dict(GET_SINGLE=[auth_func], GET_MANY=[auth_func,filter_tenant_id], 
-                POST=[auth_func, gen_name_for_search,add_tenant_id,gen_nottification],
-                PUT_SINGLE=[auth_func, gen_name_for_search,add_tenant_id,gen_nottification], PUT_MANY=[deny_request],          
-                DELETE_MANY=[deny_request], DELETE_SINGLE=[auth_func,gen_nottification]),
-        postprocess=dict(GET_SINGLE=[], GET_MANY=[postprocess_gen_stt], POST=[], 
-                PUT_SINGLE=[],  DELETE_SINGLE=[], DELETE_MANY=[]),)
-
-
-### LeaveRequest
-apimanager.create_api(collection_name='leave_request', model=LeaveRequest,
-        methods=['GET', 'POST', 'DELETE', 'PUT'],
-        url_prefix='/api/v1',
-        preprocess=dict(GET_SINGLE=[auth_func], GET_MANY=[auth_func,filter_tenant_id], 
-                POST=[auth_func, gen_name_for_search,add_tenant_id,gen_nottification],
-                PUT_SINGLE=[auth_func, gen_name_for_search,add_tenant_id,gen_nottification], PUT_MANY=[deny_request], 
-                DELETE_MANY=[deny_request], DELETE_SINGLE=[auth_func,gen_nottification]),
-        postprocess=dict(GET_SINGLE=[], GET_MANY=[postprocess_gen_stt], POST=[], 
-                PUT_SINGLE=[],  DELETE_SINGLE=[], DELETE_MANY=[]),)
-
-### LeaveBalance
-apimanager.create_api(collection_name='leave_balance', model=LeaveBalance,
-    methods=['GET', 'POST', 'DELETE', 'PUT'],
-    url_prefix='/api/v1',
-    preprocess=dict(GET_SINGLE=[auth_func], GET_MANY=[auth_func,filter_tenant_id], 
-            POST=[auth_func, gen_name_for_search,add_tenant_id],
-            PUT_SINGLE=[auth_func, gen_name_for_search,add_tenant_id], PUT_MANY=[deny_request], 
-            DELETE_MANY=[deny_request], DELETE_SINGLE=[auth_func]),
-    postprocess=dict(GET_SINGLE=[], GET_MANY=[pogetm_excel_export,postprocess_gen_stt], POST=[], 
-            PUT_SINGLE=[],  DELETE_SINGLE=[], DELETE_MANY=[]),)
-
-# leave/summary/data
-@app.route('/api/v1/leave/summary/data', methods=["GET"])
-async def leave_summary_data(request, user_id = None):
-    print('leave_summary_data=========================')
-    # uid = current_uid(request)
-    # if uid is None:
-    #     return json({"error_code": "SESSION_EXPIRED", "error_msg": "Hết phiên làm việc, vui lòng đăng nhập lại!"}, status=520)
-    # if not check_role_or(uid,['admin','system_admin']):
-    #     return json({"error_code": "ERROR_PERMISSION", "error_message":"Permission deny!"}, status=520)
-    # project_id = request.args.get('project_id',None)
-    ret_val = []
-    tenant_id = cookie_tenant_id(request)
-    login_user_id = cookie_current_uid(request)
-    if login_user_id is not None:
-        employee = db.session.query(Employee).filter(Employee.login_user_id==login_user_id).first()
-        if employee is None: 
-            return json(ret_val, status=520)
-        for data in db.session.query(LeaveRequest).filter(LeaveRequest.employee_id==employee.id).\
-            filter(LeaveRequest.tenant_id==tenant_id).all():
-            obj = to_dict(data)
-            obj["booked"] = len(data.leave_details)
-            ret_val.append(obj)
-    return json(ret_val, status=200)
 
 def filter_collection_project_id(request=None, search_params=None, Model=None, **kw):
     project_id = request.args.get('project_id',None)
@@ -472,17 +392,14 @@ def gen_notify_keys_function():
     file_json = {}
 
     CONSTANT_ROOT = app.config['CONSTANT_ROOT']
-    CONSTANT_STATIC_ROOT = app.config['CONSTANT_STATIC_ROOT']
     
     NOTIFY_KEYS_FILE = app.config['NOTIFY_KEYS_FILE']
     NOTIFY_TEMPLATE_FILE = app.config['NOTIFY_TEMPLATE_FILE']
 
     if not os.path.exists(CONSTANT_ROOT):
         os.makedirs(CONSTANT_ROOT)
-    if not os.path.exists(CONSTANT_STATIC_ROOT):
-        os.makedirs(CONSTANT_STATIC_ROOT)
     file_path = os.path.join(CONSTANT_ROOT, NOTIFY_KEYS_FILE)
-    static_file_path = os.path.join(CONSTANT_STATIC_ROOT, NOTIFY_TEMPLATE_FILE)
+    static_file_path = os.path.join(CONSTANT_ROOT, NOTIFY_TEMPLATE_FILE)
 
     if os.path.exists(static_file_path):
         with open(static_file_path, 'r') as outfile:
