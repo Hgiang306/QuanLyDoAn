@@ -1,0 +1,22 @@
+.v3-mfa-overlay { position:fixed; inset:0; z-index:2400; display:flex; align-items:center; justify-content:center; padding:20px; background:#0f172a88; }
+.v3-mfa-dialog { box-sizing:border-box; width:min(560px,100%); max-height:90vh; overflow:auto; padding:26px; border:1px solid var(--border-color,#dce3ee); border-radius:18px; background:var(--bg-card,#fff); color:var(--text-main,#172033); box-shadow:0 24px 70px #0f172a44; }
+.v3-mfa-dialog [hidden] { display:none !important; }
+.v3-mfa-dialog header { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.v3-mfa-eyebrow { color:var(--text-muted,#64748b); font-size:10px; letter-spacing:.08em; }
+.v3-mfa-dialog h2 { margin:6px 0; font-size:21px; }
+.v3-mfa-dialog p { font-size:13px; line-height:1.65; color:var(--text-muted,#64748b); }
+.v3-mfa-dialog button { padding:10px 14px; border:1px solid var(--border-color,#dce3ee); border-radius:9px; background:var(--bg-card,#fff); color:var(--text-main,#172033); font:inherit; font-size:13px; cursor:pointer; }
+.v3-mfa-dialog button:disabled { opacity:.55; cursor:wait; }
+.v3-mfa-dialog button:focus-visible,.v3-mfa-dialog input:focus-visible { outline:2px solid #226bda; outline-offset:2px; }
+.v3-mfa-dialog label { display:block; margin:16px 0 7px; font-size:13px; font-weight:600; }
+.v3-mfa-dialog input { width:100%; box-sizing:border-box; padding:12px; border:1px solid var(--border-color,#dce3ee); border-radius:9px; background:var(--bg-page,#f6f8fc); color:inherit; font:inherit; }
+.v3-mfa-state { display:inline-block; padding:4px 10px; background:var(--bg-page,#f6f8fc); border-radius:6px; }
+.v3-mfa-state.is-enabled { color:#047857; background:#ecfdf5; }
+.v3-mfa-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+#mfa-start,#mfa-enable,#mfa-download { color:white; background:#226bda; border-color:#226bda; }
+.v3-mfa-dialog .v3-mfa-danger { color:#b91c1c; }
+#mfa-qr { display:block; width:220px; max-width:100%; margin:10px auto; border:1px solid #e2e8f0; }
+#mfa-secret { display:block; padding:12px; overflow-wrap:anywhere; }
+#mfa-recovery-codes { padding:16px; border:1px solid var(--border-color,#dce3ee); border-radius:10px; background:var(--bg-page,#f6f8fc); overflow:auto; font-size:13px; line-height:1.8; }
+#mfa-message { color:var(--text-main,#172033); }
+@media(max-width:480px) { .v3-mfa-overlay { padding:12px; } .v3-mfa-dialog { padding:20px; } }

@@ -1,0 +1,66 @@
+<!-- Actions -->
+<div class="v3-toolbar">
+  <div class="toolbar-right">
+    <select class="v3-select" id="report-project-select">
+      <option value="__all__">Tất cả đồ án (0)</option>
+    </select>
+    <button type="button" class="v3-btn v3-btn-outline" id="btn-report-export-excel">
+      <i class="fa-solid fa-file-excel v3-text-success"></i> Xuất Excel
+    </button>
+    <button type="button" class="v3-btn v3-btn-primary" id="btn-report-export-pdf">
+      <i class="fa-solid fa-file-pdf"></i> Xuất PDF
+    </button>
+  </div>
+</div>
+
+<!-- Quick Current-Week Submission Stats -->
+<div id="report-week-quick-slot"></div>
+
+<!-- Detail Progress Section -->
+<div class="v3-grid-1-2">
+  <div class="v3-card v3-flex-center-col">
+    <div class="v3-card-title v3-mb-16">Tỷ lệ Hoàn thành Tổng thể</div>
+    <div class="v3-chart-h-report">
+      <canvas id="reportRateDonut"></canvas>
+      <div class="v3-donut-overlay">
+        <span class="v3-donut-pct-text" id="report-rate-text">0%</span>
+        <span class="v3-text-11 v3-text-muted">Hoàn thành</span>
+      </div>
+    </div>
+    <div class="v3-text-12 v3-text-muted" id="report-source-note">Dữ liệu thời gian thực từ PostgreSQL</div>
+  </div>
+
+  <div class="v3-card">
+    <div class="v3-card-header">
+      <div class="v3-card-title"><i class="fa-regular fa-calendar-check v3-text-primary"></i> Lộ trình 6 Giai đoạn Đồ án
+      </div>
+      <a href="#timeline" class="v3-btn v3-btn-outline v3-btn-sm">Xem Gantt Chart →</a>
+    </div>
+
+    <div class="v3-milestones-list" id="report-milestones-container"></div>
+  </div>
+</div>
+
+<!-- Overdue Students Warning & Reminders -->
+<div class="v3-card v3-mt-20" id="report-overdue-card">
+  <div class="v3-card-header">
+    <div class="v3-flex v3-align-center v3-gap-8">
+      <div class="v3-card-title">
+        <i class="fa-solid fa-bell v3-text-danger"></i> Cảnh báo Sinh viên Trễ hạn / Chưa nộp
+      </div>
+      <span class="v3-badge v3-badge-danger" id="report-overdue-count">0 đề tài trễ hạn</span>
+    </div>
+    <div class="toolbar-right">
+      <select class="v3-select" id="report-overdue-min">
+        <option value="1">Trễ từ 1 tuần</option>
+        <option value="2">Trễ từ 2 tuần</option>
+        <option value="3">Trễ từ 3 tuần</option>
+      </select>
+      <button type="button" class="v3-btn v3-btn-danger v3-btn-sm" id="btn-report-remind-selected" disabled>
+        <i class="fa-solid fa-paper-plane"></i> Gửi nhắc nhở (0)
+      </button>
+    </div>
+  </div>
+
+  <div id="report-overdue-container"></div>
+</div>

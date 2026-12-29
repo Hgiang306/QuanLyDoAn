@@ -1,0 +1,51 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "project_id": {
+        "type": "string"
+    },
+    "name": {
+        "type": "string",
+        "required": true,
+        "length": 255
+    },
+    "name_for_search": {
+        "type": "string",
+        "required": true,
+        "length": 255
+    },
+    "description": {
+        "type": "string",
+        "length": 255
+    },
+    "start_time": {
+        "type": "number"
+    },
+    "end_time": {
+        "type": "number"
+    },
+    "processing_time": {
+        "type": "number"
+    },
+    "complete_time": {
+        "type": "number"
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

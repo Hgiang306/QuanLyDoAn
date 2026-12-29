@@ -1,0 +1,42 @@
+[
+    {
+        "path":  "repo/application/controllers/api_chat.py",
+        "sha256":  "6184cd3c145d7a78ada23147cdc1fec0b680b1fb792da63d92c79122dc4690cb"
+    },
+    {
+        "path":  "repo/application/controllers/chat_assistant.py",
+        "sha256":  "b1219f7726cd6f641a41bd055151b4c5e241d3ccd15b2976ef45b9855093b93c"
+    },
+    {
+        "path":  "repo/application/controllers/api_registration.py",
+        "sha256":  "24ce2bd6ae7aa99ae39d3bff8def3d7fb39c21541437157f4e1a72509402b1e7"
+    },
+    {
+        "path":  "repo/tests/test_rbac_deadlines_rubric.py",
+        "sha256":  "cd25b4d1598c184601837d27997d4b66a1596b621c53c2b9b9c0e572ae165196"
+    },
+    {
+        "path":  ".agent-tools/performance-fix/performance_case.py",
+        "sha256":  "e6631f82848941229682160769c3b57f2bcfca81424d1a8db53d1780e75931ea"
+    },
+    {
+        "path":  ".agent-tools/performance-fix/runner.py",
+        "sha256":  "f6312564e4dcd8a206c46c99feb8747d1a6710d668f5f5e65c6e773a7f5d1ed5"
+    },
+    {
+        "path":  ".agent-tools/inline-ai-check/inline_case.py",
+        "sha256":  "4b8bd88eda952134aa93fbf8b84d57f6ec41a92dfa9cfee0d40ae37797cbd514"
+    },
+    {
+        "path":  ".agent-tools/performance-fix/verify-provider.py",
+        "sha256":  "e0423e64854817b6a5c6d9bd9af7df83e97a42b7c665faae999d7e682a0b7411"
+    },
+    {
+        "path":  ".agent-tools/performance-fix/compare-overview.py",
+        "sha256":  "18376498c2a4bbf99abf63177140b5fdef6647e025ea2392add393a6ec0050ef"
+    },
+    {
+        "path":  ".agent-tools/audit-20261225/verify-privacy-smtp.py",
+        "sha256":  "e0a5fcb7779a42793d5a999dfe7ebc67dcbe9d52b7870b017b12f47a6d56e420"
+    }
+]

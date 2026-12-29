@@ -1,0 +1,35 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "name": {
+        "type": "string",
+        "length": 255
+    },
+    "name_for_search": {
+        "type": "string"
+    },
+    "description": {
+        "type": "string"
+    },
+    "parent_id": {
+        "type": "string"
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

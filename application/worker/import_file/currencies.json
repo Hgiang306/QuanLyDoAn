@@ -1,0 +1,797 @@
+[
+    {
+        "code": "AED",
+        "name": "Arabic Dirham",
+        "name_old": "Arabic dirham"
+    },
+    {
+        "code": "AFN",
+        "name": "Afghani",
+        "name_old": "afghani"
+    },
+    {
+        "code": "ALL",
+        "name": "Lek",
+        "name_old": "lek"
+    },
+    {
+        "code": "AMD",
+        "name": "Dram",
+        "name_old": "dram"
+    },
+    {
+        "code": "ANG",
+        "name": "Netherlands Antillean Guilder",
+        "name_old": "Netherlands Antillean guilder"
+    },
+    {
+        "code": "AOA",
+        "name": "Kwanza",
+        "name_old": "kwanza"
+    },
+    {
+        "code": "ARS",
+        "name": "Argentine Peso",
+        "name_old": "Argentine peso"
+    },
+    {
+        "code": "AUD",
+        "name": "Australian Dollar",
+        "name_old": "Australian dollar"
+    },
+    {
+        "code": "AWG",
+        "name": "Guilder",
+        "name_old": "guilder"
+    },
+    {
+        "code": "AZN",
+        "name": "Manat",
+        "name_old": "manat"
+    },
+    {
+        "code": "BAM",
+        "name": "Convertible Mark",
+        "name_old": "Convertible mark"
+    },
+    {
+        "code": "BBD",
+        "name": "Barbadian Dollar",
+        "name_old": "Barbadian dollar"
+    },
+    {
+        "code": "BDT",
+        "name": "Taka",
+        "name_old": "taka"
+    },
+    {
+        "code": "BGN",
+        "name": "Bulgarian Lev",
+        "name_old": "Bulgarian lev"
+    },
+    {
+        "code": "BHD",
+        "name": "Bahrain Dinar",
+        "name_old": "Bahrain dinar"
+    },
+    {
+        "code": "BIF",
+        "name": "Burundi Franc",
+        "name_old": "Burundi franc"
+    },
+    {
+        "code": "BMD",
+        "name": "Bermudian Dollar",
+        "name_old": "Bermudian dollar"
+    },
+    {
+        "code": "BND",
+        "name": "Brunei Dollar",
+        "name_old": "Brunei dollar"
+    },
+    {
+        "code": "BOB",
+        "name": "Boliviano",
+        "name_old": "boliviano"
+    },
+    {
+        "code": "BRL",
+        "name": "Brazilian Real",
+        "name_old": "Brazilian real"
+    },
+    {
+        "code": "BSD",
+        "name": "Bahamian Dollar",
+        "name_old": "Bahamian dollar"
+    },
+    {
+        "code": "BTN",
+        "name": "Ngultrum",
+        "name_old": "ngultrum"
+    },
+    {
+        "code": "BWP",
+        "name": "Pula",
+        "name_old": "pula"
+    },
+    {
+        "code": "BYR",
+        "name": "Belarus Rubel",
+        "name_old": "Belarus rubel"
+    },
+    {
+        "code": "BZD",
+        "name": "Belize Dollar",
+        "name_old": "Belize dollar"
+    },
+    {
+        "code": "CAD",
+        "name": "Canadian Dollar",
+        "name_old": "Canadian dollar"
+    },
+    {
+        "code": "CDF",
+        "name": "Congolais Franc",
+        "name_old": "Congolais franc"
+    },
+    {
+        "code": "CHF",
+        "name": "Swiss Franc",
+        "name_old": "Swiss franc"
+    },
+    {
+        "code": "CKD",
+        "name": "Cook Dollar",
+        "name_old": "Cook dollar"
+    },
+    {
+        "code": "CLP",
+        "name": "Chilean Peso",
+        "name_old": "Chilean peso"
+    },
+    {
+        "code": "CNY",
+        "name": "Renminbi Yuan",
+        "name_old": "Renminbi yuan"
+    },
+    {
+        "code": "COP",
+        "name": "Colombian Peso",
+        "name_old": "Colombian peso"
+    },
+    {
+        "code": "CRC",
+        "name": "Colón",
+        "name_old": "colón"
+    },
+    {
+        "code": "CUP",
+        "name": "Cuban Peso",
+        "name_old": "Cuban peso"
+    },
+    {
+        "code": "CVE",
+        "name": "Cape Verdean Escudo",
+        "name_old": "Cape Verdean escudo"
+    },
+    {
+        "code": "CZK",
+        "name": "Czech Krone",
+        "name_old": "Czech krone"
+    },
+    {
+        "code": "DJF",
+        "name": "Djibouti Franc",
+        "name_old": "Djibouti franc"
+    },
+    {
+        "code": "DKK",
+        "name": "Danish Krone",
+        "name_old": "Danish krone"
+    },
+    {
+        "code": "DOP",
+        "name": "Dominican Peso",
+        "name_old": "Dominican peso"
+    },
+    {
+        "code": "DZD",
+        "name": "Algerian Dinar",
+        "name_old": "Algerian dinar"
+    },
+    {
+        "code": "EGP",
+        "name": "Egypt Pound",
+        "name_old": "Egypt pound"
+    },
+    {
+        "code": "ERN",
+        "name": "Nakfa",
+        "name_old": "nakfa"
+    },
+    {
+        "code": "ETB",
+        "name": "Birr",
+        "name_old": "birr"
+    },
+    {
+        "code": "FJD",
+        "name": "Fiji Dollar",
+        "name_old": "Fiji dollar"
+    },
+    {
+        "code": "FKP",
+        "name": "Falklands Pound",
+        "name_old": "Falklands pound"
+    },
+    {
+        "code": "FOK",
+        "name": "Faroese Krona",
+        "name_old": "Faroese krona"
+    },
+    {
+        "code": "GBP",
+        "name": "Sterling Pound",
+        "name_old": "Sterling pound"
+    },
+    {
+        "code": "GEL",
+        "name": "Georgian Lari",
+        "name_old": "Georgian lari"
+    },
+    {
+        "code": "GGP",
+        "name": "Guernsey Pound",
+        "name_old": "Guernsey pound"
+    },
+    {
+        "code": "GHS",
+        "name": "Ghana Cedi",
+        "name_old": "Ghana cedi"
+    },
+    {
+        "code": "GIP",
+        "name": "Gibraltar Pound",
+        "name_old": "Gibraltar pound"
+    },
+    {
+        "code": "GMD",
+        "name": "Dalasi",
+        "name_old": "dalasi"
+    },
+    {
+        "code": "GNF",
+        "name": "Guinea Franc",
+        "name_old": "Guinea franc"
+    },
+    {
+        "code": "GTQ",
+        "name": "Quetzal",
+        "name_old": "quetzal"
+    },
+    {
+        "code": "GYD",
+        "name": "Guyana Dollar",
+        "name_old": "Guyana dollar"
+    },
+    {
+        "code": "HKD",
+        "name": "Hong Kong Dollar",
+        "name_old": "Hong Kong dollar"
+    },
+    {
+        "code": "HNL",
+        "name": "Lempira",
+        "name_old": "lempira"
+    },
+    {
+        "code": "HTG",
+        "name": "Gourde",
+        "name_old": "gourde"
+    },
+    {
+        "code": "HUF",
+        "name": "Hungarian Forint",
+        "name_old": "Hungarian forint"
+    },
+    {
+        "code": "IDR",
+        "name": "Indonesian Rupiah",
+        "name_old": "Indonesian rupiah"
+    },
+    {
+        "code": "ILS",
+        "name": "New Israeli Sheqel",
+        "name_old": "New Israeli sheqel"
+    },
+    {
+        "code": "IMP",
+        "name": "Manx Pound",
+        "name_old": "Manx pound"
+    },
+    {
+        "code": "INR",
+        "name": "Indian Rupee",
+        "name_old": "Indian rupee"
+    },
+    {
+        "code": "IQD",
+        "name": "Iraqi Dinar",
+        "name_old": "Iraqi dinar"
+    },
+    {
+        "code": "IRR",
+        "name": "Iranian Rial",
+        "name_old": "Iranian rial"
+    },
+    {
+        "code": "ISK",
+        "name": "Icelandic Krone",
+        "name_old": "Icelandic krone"
+    },
+    {
+        "code": "JEP",
+        "name": "Jersey Sterling Pound",
+        "name_old": "Jersey Sterling pound"
+    },
+    {
+        "code": "JMD",
+        "name": "Jamaica Dollar",
+        "name_old": "Jamaica dollar"
+    },
+    {
+        "code": "JOD",
+        "name": "Jordanian Dinar",
+        "name_old": "Jordanian dinar"
+    },
+    {
+        "code": "JPY",
+        "name": "Japanese Yen",
+        "name_old": "Japanese yen"
+    },
+    {
+        "code": "KES",
+        "name": "Kenian Schilling",
+        "name_old": "Kenian schilling"
+    },
+    {
+        "code": "KGS",
+        "name": "Som",
+        "name_old": "som"
+    },
+    {
+        "code": "KHR",
+        "name": "Cambodian Riel",
+        "name_old": "Cambodian riel"
+    },
+    {
+        "code": "KID",
+        "name": "Kiribati Dollar",
+        "name_old": "Kiribati dollar"
+    },
+    {
+        "code": "KMF",
+        "name": "Comorian Franc",
+        "name_old": "Comorian franc"
+    },
+    {
+        "code": "KPW",
+        "name": "North Korean Won",
+        "name_old": "North Korean won"
+    },
+    {
+        "code": "KRW",
+        "name": "South Korean Won",
+        "name_old": "South Korean won"
+    },
+    {
+        "code": "KWD",
+        "name": "Kuwaiti Dinar",
+        "name_old": "Kuwaiti dinar"
+    },
+    {
+        "code": "KYD",
+        "name": "Cayman Dollar",
+        "name_old": "Cayman dollar"
+    },
+    {
+        "code": "KZT",
+        "name": "Tenge",
+        "name_old": "tenge"
+    },
+    {
+        "code": "LAK",
+        "name": "Kip",
+        "name_old": "kip"
+    },
+    {
+        "code": "LBP",
+        "name": "Lebanese Pound",
+        "name_old": "Lebanese pound"
+    },
+    {
+        "code": "LKR",
+        "name": "Sri Lanka Rupee",
+        "name_old": "Sri Lanka rupee"
+    },
+    {
+        "code": "LRD",
+        "name": "Liberian Dollar",
+        "name_old": "Liberian dollar"
+    },
+    {
+        "code": "LSL",
+        "name": "Lesotho Loti",
+        "name_old": "Lesotho loti"
+    },
+    {
+        "code": "LYD",
+        "name": "Libyan Dinar",
+        "name_old": "Libyan dinar"
+    },
+    {
+        "code": "MAD",
+        "name": "Moroccan Dirham",
+        "name_old": "Moroccan dirham"
+    },
+    {
+        "code": "MDL",
+        "name": "Moldovan Leu",
+        "name_old": "Moldovan leu"
+    },
+    {
+        "code": "MGA",
+        "name": "Malagasy Ariary",
+        "name_old": "Malagasy ariary"
+    },
+    {
+        "code": "MKD",
+        "name": "Denar",
+        "name_old": "denar"
+    },
+    {
+        "code": "MMK",
+        "name": "Kyat",
+        "name_old": "kyat"
+    },
+    {
+        "code": "MNT",
+        "name": "Tugrik",
+        "name_old": "tugrik"
+    },
+    {
+        "code": "MOP",
+        "name": "Macanese Pataca",
+        "name_old": "Macanese pataca"
+    },
+    {
+        "code": "MRO",
+        "name": "Mauritanian Ouguiya",
+        "name_old": "Mauritanian ouguiya"
+    },
+    {
+        "code": "MUR",
+        "name": "Mauritian Rupee",
+        "name_old": "Mauritian rupee"
+    },
+    {
+        "code": "MVR",
+        "name": "Maldivian Rufiyaa",
+        "name_old": "Maldivian rufiyaa"
+    },
+    {
+        "code": "MWK",
+        "name": "Malawian Kwacha",
+        "name_old": "Malawian kwacha"
+    },
+    {
+        "code": "MXN",
+        "name": "Mexican Peso",
+        "name_old": "Mexican peso"
+    },
+    {
+        "code": "MYR",
+        "name": "Ringgit",
+        "name_old": "ringgit"
+    },
+    {
+        "code": "MZN",
+        "name": "Metical",
+        "name_old": "metical"
+    },
+    {
+        "code": "NAD",
+        "name": "Namibian Dollar",
+        "name_old": "Namibian dollar"
+    },
+    {
+        "code": "NGN",
+        "name": "Naira",
+        "name_old": "naira"
+    },
+    {
+        "code": "NIO",
+        "name": "Córdoba Oro",
+        "name_old": "Córdoba oro"
+    },
+    {
+        "code": "NOK",
+        "name": "Norwegian Krone",
+        "name_old": "Norwegian krone"
+    },
+    {
+        "code": "NPR",
+        "name": "Nepalese Rupee",
+        "name_old": "Nepalese rupee"
+    },
+    {
+        "code": "NZD",
+        "name": "New Zealand Dollar",
+        "name_old": "New Zealand dollar"
+    },
+    {
+        "code": "OMR",
+        "name": "Omani Rial",
+        "name_old": "Omani rial"
+    },
+    {
+        "code": "PAB",
+        "name": "Panamanian Balboa",
+        "name_old": "Panamanian balboa"
+    },
+    {
+        "code": "PEN",
+        "name": "Nuevo Sol",
+        "name_old": "Nuevo sol"
+    },
+    {
+        "code": "PGK",
+        "name": "Kina",
+        "name_old": "kina"
+    },
+    {
+        "code": "PHP",
+        "name": "Philippine Peso",
+        "name_old": "Philippine peso"
+    },
+    {
+        "code": "PKR",
+        "name": "Pakistanian Rupee",
+        "name_old": "Pakistanian rupee"
+    },
+    {
+        "code": "PLN",
+        "name": "Zloty",
+        "name_old": "zloty"
+    },
+    {
+        "code": "PYG",
+        "name": "Guaraní",
+        "name_old": "guaraní"
+    },
+    {
+        "code": "QAR",
+        "name": "Qatari Rial",
+        "name_old": "Qatari rial"
+    },
+    {
+        "code": "RON",
+        "name": "Romanian Leu",
+        "name_old": "Romanian leu"
+    },
+    {
+        "code": "RSD",
+        "name": "Serbian Dinar",
+        "name_old": "Serbian dinar"
+    },
+    {
+        "code": "RUB",
+        "name": "Russian Rubel",
+        "name_old": "Russian rubel"
+    },
+    {
+        "code": "RWF",
+        "name": "Rwandan Franc",
+        "name_old": "Rwandan franc"
+    },
+    {
+        "code": "SAR",
+        "name": "Saudi Rial",
+        "name_old": "Saudi rial"
+    },
+    {
+        "code": "SBD",
+        "name": "Salomon Dollar",
+        "name_old": "Salomon dollar"
+    },
+    {
+        "code": "SCR",
+        "name": "Seychelles Rupee",
+        "name_old": "Seychelles rupee"
+    },
+    {
+        "code": "SDG",
+        "name": "Sudanese Pound",
+        "name_old": "Sudanese pound"
+    },
+    {
+        "code": "SEK",
+        "name": "Swedish Krone",
+        "name_old": "Swedish krone"
+    },
+    {
+        "code": "SGD",
+        "name": "Singapore Dollar",
+        "name_old": "Singapore dollar"
+    },
+    {
+        "code": "SHP",
+        "name": "St.-Helena Pound",
+        "name_old": "St.-Helena pound"
+    },
+    {
+        "code": "SLL",
+        "name": "Leone",
+        "name_old": "leone"
+    },
+    {
+        "code": "SOS",
+        "name": "Somalian Shilling",
+        "name_old": "Somalian shilling"
+    },
+    {
+        "code": "SRD",
+        "name": "Surinam Dollar",
+        "name_old": "Surinam dollar"
+    },
+    {
+        "code": "SSP",
+        "name": "South Sudanese Pound",
+        "name_old": "South Sudanese pound"
+    },
+    {
+        "code": "STD",
+        "name": "Dobra",
+        "name_old": "dobra"
+    },
+    {
+        "code": "SYP",
+        "name": "Syrian Pound",
+        "name_old": "Syrian pound"
+    },
+    {
+        "code": "SZL",
+        "name": "Swazi Lilangeni",
+        "name_old": "Swazi lilangeni"
+    },
+    {
+        "code": "THB",
+        "name": "Thai Baht",
+        "name_old": "Thai baht"
+    },
+    {
+        "code": "TJS",
+        "name": "Somoni",
+        "name_old": "somoni"
+    },
+    {
+        "code": "TMT",
+        "name": "Turkmen Manat",
+        "name_old": "Turkmen manat"
+    },
+    {
+        "code": "TND",
+        "name": "Tunesian Dinar",
+        "name_old": "Tunesian dinar"
+    },
+    {
+        "code": "TOP",
+        "name": "Pa'anga",
+        "name_old": "pa'anga"
+    },
+    {
+        "code": "TRY",
+        "name": "Turkish Lira",
+        "name_old": "Turkish lira"
+    },
+    {
+        "code": "TTD",
+        "name": "Trinidad And Tobago Dollar",
+        "name_old": "Trinidad and Tobago dollar"
+    },
+    {
+        "code": "TVD",
+        "name": "Tuvaluan Dollar",
+        "name_old": "Tuvaluan dollar"
+    },
+    {
+        "code": "TWD",
+        "name": "New Taiwan Dollar",
+        "name_old": "New Taiwan dollar"
+    },
+    {
+        "code": "TZS",
+        "name": "Tansanian Shilling",
+        "name_old": "Tansanian shilling"
+    },
+    {
+        "code": "UAH",
+        "name": "Hrywnja",
+        "name_old": "hrywnja"
+    },
+    {
+        "code": "UGX",
+        "name": "Ugandan Schilling",
+        "name_old": "Ugandan schilling"
+    },
+    {
+        "code": "USD",
+        "name": "Us Dollar",
+        "name_old": "US dollar"
+    },
+    {
+        "code": "UYU",
+        "name": "Uruguay Peso",
+        "name_old": "Uruguay peso"
+    },
+    {
+        "code": "UZS",
+        "name": "Uzbekistan Sum",
+        "name_old": "Uzbekistan sum"
+    },
+    {
+        "code": "VND",
+        "name": "Dong",
+        "name_old": "dong"
+    },
+    {
+        "code": "VUV",
+        "name": "Vatu",
+        "name_old": "vatu"
+    },
+    {
+        "code": "WST",
+        "name": "Tala",
+        "name_old": "tala"
+    },
+    {
+        "code": "XAF",
+        "name": "Central African Franc",
+        "name_old": "Central African franc"
+    },
+    {
+        "code": "XCD",
+        "name": "East Caribbean Dollar",
+        "name_old": "East Caribbean dollar"
+    },
+    {
+        "code": "XOF",
+        "name": "West African Franc",
+        "name_old": "West African franc"
+    },
+    {
+        "code": "XPF",
+        "name": "Pacific Franc",
+        "name_old": "Pacific franc"
+    },
+    {
+        "code": "YER",
+        "name": "Jemen Rial",
+        "name_old": "Jemen rial"
+    },
+    {
+        "code": "ZAR",
+        "name": "South African Rand",
+        "name_old": "South African rand"
+    },
+    {
+        "code": "ZMW",
+        "name": "Zambian Kwacha",
+        "name_old": "Zambian kwacha"
+    },
+    {
+        "code": "ZWL",
+        "name": "Zimbabwe Dollar",
+        "name_old": "Zimbabwe dollar"
+    }
+]

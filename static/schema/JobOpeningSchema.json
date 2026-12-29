@@ -1,0 +1,19 @@
+{
+  "id": {
+    "type": "string",
+    "primary": true
+  },
+  "created_at": {
+    "type": "number"
+  },
+  "updated_at": {
+    "type": "number"
+  },
+  "deleted": {
+    "type": "boolean",
+    "default": false
+  },
+  "deleted_at": {
+    "type": "number"
+  }
+}

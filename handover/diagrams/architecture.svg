@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#376692"/></marker></defs>
+<rect width="1600" height="930" fill="#f5f8fd"/>
+<g font-family="Arial,DejaVu Sans,sans-serif">
+<text x="65" y="55" font-size="30" font-weight="700" fill="#10365b">Kiến trúc ứng dụng ĐATN</text>
+<text x="65" y="88" font-size="19" fill="#536b83">SPA staticv3 · Backend có phân quyền · Lưu trữ giao dịch và phiên tách biệt</text>
+<path d="M425 250 L565 250" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="455" y="230" font-size="17" fill="#334e68">Web</text>
+<path d="M785 350 L785 470" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="805" y="414" font-size="17" fill="#334e68">API + cookie</text>
+<path d="M1005 510 L1080 510 L1080 230 L1160 230" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="1090" y="210" font-size="17" fill="#334e68">ORM</text>
+<path d="M1005 565 L1110 565 L1110 465 L1160 465" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="1070" y="451" font-size="17" fill="#334e68">Session</text>
+<path d="M1005 650 L1160 695" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="1060" y="653" font-size="17" fill="#334e68">Tệp</text>
+<path d="M565 605 L425 605" fill="none" stroke="#376692" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="465" y="590" font-size="17" fill="#334e68">HTTPS</text>
+<rect x="55" y="160" width="370" height="190" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="55" y="160" width="370" height="47" rx="12" fill="#123f69"/>
+<text x="73" y="191" fill="white" font-size="22" font-weight="700">Người dùng</text>
+<text x="73" y="240" fill="#243e56" font-size="19">Admin · GVHD/GVPB</text>
+<text x="73" y="269" fill="#243e56" font-size="19">Hội đồng · Sinh viên</text>
+<text x="73" y="298" fill="#243e56" font-size="19">Trình duyệt Web</text>
+<rect x="565" y="160" width="440" height="190" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="565" y="160" width="440" height="47" rx="12" fill="#123f69"/>
+<text x="583" y="191" fill="white" font-size="22" font-weight="700">Frontend /v3/</text>
+<text x="583" y="240" fill="#243e56" font-size="19">GonrinJS · Backbone · RequireJS</text>
+<text x="583" y="269" fill="#243e56" font-size="19">View / HTML template / CSS</text>
+<text x="583" y="298" fill="#243e56" font-size="19">Cookie phiên, không có key Groq</text>
+<rect x="565" y="470" width="440" height="260" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="565" y="470" width="440" height="47" rx="12" fill="#123f69"/>
+<text x="583" y="501" fill="white" font-size="22" font-weight="700">Backend API</text>
+<text x="583" y="550" fill="#243e56" font-size="19">Python · Gatco/Sanic · SQLAlchemy</text>
+<text x="583" y="579" fill="#243e56" font-size="19">Middleware + quyền theo đề tài</text>
+<text x="583" y="608" fill="#243e56" font-size="19">Khóa giao dịch · revision</text>
+<text x="583" y="637" fill="#243e56" font-size="19">Nghiệp vụ G1–G3 và Hội đồng</text>
+<text x="583" y="666" fill="#243e56" font-size="19">Local knowledge / Groq adapter</text>
+<rect x="1160" y="140" width="385" height="175" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="1160" y="140" width="385" height="47" rx="12" fill="#123f69"/>
+<text x="1178" y="171" fill="white" font-size="22" font-weight="700">PostgreSQL</text>
+<text x="1178" y="220" fill="#243e56" font-size="19">Dữ liệu nghiệp vụ và JSONB</text>
+<text x="1178" y="249" fill="#243e56" font-size="19">Phiên bản · phiếu · snapshot</text>
+<text x="1178" y="278" fill="#243e56" font-size="19">Nguồn dữ liệu bền vững</text>
+<rect x="1160" y="390" width="385" height="145" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="1160" y="390" width="385" height="47" rx="12" fill="#123f69"/>
+<text x="1178" y="421" fill="white" font-size="22" font-weight="700">Redis</text>
+<text x="1178" y="470" fill="#243e56" font-size="19">Session và lease lượt AI</text>
+<text x="1178" y="499" fill="#243e56" font-size="19">Không thay thế bản sao DB</text>
+<rect x="1160" y="615" width="385" height="175" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="1160" y="615" width="385" height="47" rx="12" fill="#123f69"/>
+<text x="1178" y="646" fill="white" font-size="22" font-weight="700">Tệp hồ sơ</text>
+<text x="1178" y="695" fill="#243e56" font-size="19">uploads/datn_defense/</text>
+<text x="1178" y="724" fill="#243e56" font-size="19">Tải qua API kiểm tra quyền</text>
+<text x="1178" y="753" fill="#243e56" font-size="19">Sao lưu cùng metadata</text>
+<rect x="55" y="520" width="370" height="170" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="55" y="520" width="370" height="47" rx="12" fill="#123f69"/>
+<text x="73" y="551" fill="white" font-size="22" font-weight="700">Groq (tùy chọn)</text>
+<text x="73" y="600" fill="#243e56" font-size="19">HTTPS từ backend</text>
+<text x="73" y="629" fill="#243e56" font-size="19">Key trong biến môi trường</text>
+<text x="73" y="658" fill="#243e56" font-size="19">Giới hạn dữ liệu gửi ngoài</text>
+</g></svg>

@@ -1,0 +1,38 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "user_id": {
+        "type": "string",
+        "required": true
+    },
+    "group_id": {
+        "type": "string",
+        "required": true
+    },
+    "role": {
+        "type": "string",
+        "length": 50
+    },
+    "status": {
+        "type": "string",
+        "length": 30
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

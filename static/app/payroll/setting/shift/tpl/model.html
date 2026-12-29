@@ -1,0 +1,135 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title" data-translate="Shift_Details">Shift Details</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#shift/collection"><span data-translate="Add"></span> <span data-translate="Shift"></span></a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="top-sticky-container">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+      <div class="bg- text-left">
+        <div block-bind="toolbar"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bootstrap-css">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="white-box form-horizontal form-material">
+        <h4 class="box-title"></h4>
+        <div class="row">
+          <div class="col-lg-10 col-md-10 col-sm-10 col-xs-12 mx-auto">
+            <div class="row mb-2">
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Department">Department</span><span class="text-danger">
+                    *</span></div>
+                <input type="text" class="form-control form-control-line" id="department_id" />
+              </div>
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Designation">Designation</span><span class="text-danger">
+                    *</span></div>
+                <input type="text" class="form-control form-control-line" id="designation_id" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Code">Code</span><span class="text-danger"> *</span></div>
+                <input type="text" class="form-control form-control-line" data-bind="value:code" />
+              </div>
+              <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Name">Name</span><span class="text-danger"> *</span> </div>
+                <input type="text" class="form-control form-control-line" data-bind="value:name" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="In time">In time</span><span class="text-danger"> *</span>
+                </div>
+                <input type="text" class="form-control form-control-line" id="in_time" />
+                <i class="fas fa-calendar-alt datetime-icon"></i>
+              </div>
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Out time">Out time</span><span class="text-danger">
+                    *</span> </div>
+                <input type="text" class="form-control form-control-line" id="out_time" />
+                <i class="fas fa-calendar-alt datetime-icon"></i>
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Latest in time">Latest in time</span>
+                  <span class="text-danger"> *</span>
+                </div>
+                <input type="text" class="form-control form-control-line" id="latest_in_time" />
+                <i class="fas fa-calendar-alt datetime-icon"></i>
+              </div>
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Earliest out time">Earliest out time</span>
+                  <span class="text-danger"> *</span>
+                </div>
+                <input type="text" class="form-control form-control-line" id="earliest_out_time" />
+                <i class="fas fa-calendar-alt datetime-icon"></i>
+              </div>
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Unit labor">Unit labor</span><span class="text-danger">
+                    *</span></div>
+                <input type="number" class="form-control form-control-line" id="unit_labor" step="0.1"
+                  data-bind="value:unit_labor" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Days of weeks">Days of weeks</span>
+                  <span id="days_of_weeks_add_work_day" class="hover-pointer ms-5">
+                    (<i class="fas fa-plus mx-1"></i><span data-translate="Workday">Workday</span>)</span>
+                  <span id="days_of_weeks_add_weekend" class="hover-pointer">
+                    (<i class="fas fa-exchange-alt mx-1"></i><span data-translate="Weekend">Weekend</span>)</span>
+                </div>
+                <input type="text" class="form-control form-control-line" id="days_of_weeks" />
+              </div>
+              <div class="row mb-2">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray"><span data-translate="Description">Description</span></div>
+                  <textarea data-bind="value:description" cols="30" rows="3"></textarea>
+                </div>
+              </div>
+              <div class="row mb-2">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray"><span data-translate="Note">Note</span></div>
+                  <textarea data-bind="value:note" cols="30" rows="3"></textarea>
+                </div>
+              </div>
+              <div class="row  mb-2">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <label class="title"><span data-translate="Night shift">Night shift</span>:</label>
+                  <label class="switch small float-right">
+                    <input type="checkbox" class="form-control form-control-line" id="is_night_shift">
+                    <span class="slider round">
+                      <span class="on">YES</span>
+                      <span class="off">NO</span>
+                    </span>
+                  </label>
+                </div>
+              </div>
+              <div class="row mb-2">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray"><span data-translate="Status">Status</span></div>
+                  <input type="text" class="form-control form-control-line" data-bind="value:active" id="active" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

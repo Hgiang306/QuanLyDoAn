@@ -1,0 +1,70 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "user_id": {
+        "type": "string"
+    },
+    "user_phone": {
+        "type": "string"
+    },
+    "user_email": {
+        "type": "string"
+    },
+    "notify_id": {
+        "type": "string"
+    },
+    "notify_no": {
+        "type": "string"
+    },
+    "notify_type": {
+        "type": "string"
+    },
+    "title": {
+        "type": "string"
+    },
+    "title_for_search": {
+        "type": "string"
+    },
+    "content": {
+        "type": "string"
+    },
+    "prev_data": {
+        "type": "json"
+    },
+    "curr_data": {
+        "type": "json"
+    },
+    "plan_send_at": {
+        "type": "number"
+    },
+    "send_at": {
+        "type": "number"
+    },
+    "expired_at": {
+        "type": "number"
+    },
+    "read_at": {
+        "type": "number"
+    },
+    "state": {
+        "type": "string"
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

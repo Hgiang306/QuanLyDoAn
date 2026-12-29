@@ -1,0 +1,111 @@
+<header class="v3-chat-window-bar">
+  <div class="v3-chat-brand"><span class="v3-chat-brand-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span><div><strong>Trao đổi đồ án</strong><span>Kết nối sinh viên và GVHD</span></div></div>
+  <div class="v3-chat-window-actions">
+    <button id="chat-window-toggle" class="v3-chat-icon-button" type="button" title="Mở cửa sổ nổi" aria-label="Mở cửa sổ nổi"><i class="fa-regular fa-window-restore" aria-hidden="true"></i></button>
+    <button id="chat-minimize" class="v3-chat-icon-button" type="button" title="Thu nhỏ" aria-label="Thu nhỏ chat"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+    <button id="chat-close" class="v3-chat-icon-button" type="button" title="Đóng cuộc trò chuyện" aria-label="Đóng cuộc trò chuyện"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+  </div>
+</header>
+<section class="v3-chat" aria-label="Tin nhắn sinh viên và giảng viên hướng dẫn">
+  <aside class="v3-chat-sidebar" aria-label="Danh bạ hướng dẫn">
+    <div class="v3-chat-sidebar-header">
+      <div class="v3-chat-list-title">
+        <h2 id="chat-list-title">Tin nhắn</h2>
+        <div class="v3-chat-list-tools">
+          <div class="v3-chat-options">
+            <button id="chat-options-toggle" class="v3-chat-icon-button" type="button" title="Tùy chọn tin nhắn" aria-label="Tùy chọn tin nhắn" aria-expanded="false" aria-controls="chat-options"><i class="fa-solid fa-ellipsis" aria-hidden="true"></i></button>
+            <div id="chat-options" class="v3-chat-options-menu v3-hidden" role="group" aria-label="Tùy chọn tin nhắn">
+              <button id="chat-new-message" type="button" aria-pressed="false"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i><span>Tin nhắn mới</span></button>
+              <button id="chat-new-group" type="button" aria-expanded="false"><i class="fa-solid fa-users" aria-hidden="true"></i><span>Tạo nhóm</span></button>
+              <button id="chat-show-archived" type="button" aria-pressed="false"><i class="fa-solid fa-box-archive" aria-hidden="true"></i><span id="chat-archive-label">Lưu trữ</span><span id="chat-archive-count" class="v3-chat-options-count v3-hidden" aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <label for="chat-search" class="v3-chat-sr-only">Tìm người, nhóm hoặc đề tài</label>
+      <div class="v3-chat-search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="chat-search" type="search" placeholder="Tìm tên, mã số hoặc đề tài…" autocomplete="off"></div>
+    </div>
+    <p id="chat-contacts-status" class="v3-chat-hint" role="status">Đang tải danh bạ…</p>
+    <div id="chat-contacts" class="v3-chat-contacts"></div>
+    <form id="chat-group-form" class="v3-chat-group-form v3-hidden" aria-label="Tạo nhóm nhắn tin">
+      <label for="chat-group-name">Tên nhóm</label>
+      <input id="chat-group-name" maxlength="100" required placeholder="Ví dụ: Nhóm đồ án K17" autocomplete="off">
+      <label for="chat-group-supervisor">Giảng viên hướng dẫn</label>
+      <select id="chat-group-supervisor" required></select>
+      <p class="v3-chat-hint">Bạn và GVHD tự động tham gia. Chọn thêm các SV cùng người hướng dẫn (tổng 3–50 người).</p>
+      <div id="chat-group-candidates" class="v3-chat-group-candidates"></div>
+      <p id="chat-group-status" class="v3-chat-hint" role="status" aria-live="polite"></p>
+      <div class="v3-chat-group-actions"><button id="chat-group-cancel" type="button" class="v3-chat-group-button">Hủy</button><button id="chat-group-create" type="submit" class="v3-chat-group-button">Tạo nhóm</button></div>
+    </form>
+  </aside>
+  <div class="v3-chat-conversation">
+    <header class="v3-chat-heading">
+      <button id="chat-back-contacts" class="v3-chat-icon-button" type="button" title="Danh sách trò chuyện" aria-label="Quay lại danh sách trò chuyện"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+      <span id="chat-peer-avatar" class="v3-chat-avatar"><i class="fa-regular fa-message" aria-hidden="true"></i></span>
+      <div class="v3-chat-heading-copy"><button id="chat-conversation-toggle" class="v3-chat-name-button" type="button" aria-label="Tùy chọn cuộc trò chuyện" aria-haspopup="menu" aria-controls="chat-conversation-menu" aria-expanded="false"><span id="chat-peer-name">Không gian trao đổi của bạn</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button><p id="chat-peer-project">Đồng hành cùng tiến độ đồ án</p></div>
+      <button id="chat-show-members" class="v3-chat-icon-button v3-hidden" type="button" title="Xem thành viên" aria-label="Xem thành viên nhóm" aria-expanded="false" aria-controls="chat-member-list"><i class="fa-solid fa-users" aria-hidden="true"></i></button>
+      <button id="chat-add-members" class="v3-chat-icon-button v3-hidden" type="button" title="Thêm thành viên" aria-label="Thêm thành viên nhóm"><i class="fa-solid fa-user-plus" aria-hidden="true"></i></button>
+      <button id="chat-find-toggle" class="v3-chat-icon-button" type="button" title="Tìm tin nhắn" aria-label="Tìm kiếm trong cuộc trò chuyện" aria-expanded="false" disabled><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      <button id="chat-info-toggle" class="v3-chat-icon-button" type="button" title="Thông tin và quản lý hội thoại" aria-label="Thông tin và quản lý hội thoại" aria-expanded="false" aria-controls="chat-info" disabled><i class="fa-solid fa-circle-info" aria-hidden="true"></i></button>
+    </header>
+    <section id="chat-pinned-banner" class="v3-chat-pinned-banner v3-hidden" aria-label="Tin nhắn đã ghim">
+      <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
+      <button id="chat-pinned-preview" class="v3-chat-pinned-preview" type="button"><strong>Tin nhắn đã ghim</strong><span id="chat-pinned-text"></span></button>
+      <button id="chat-pinned-more" class="v3-chat-icon-button" type="button" title="Tùy chọn tin nhắn ghim" aria-label="Tùy chọn tin nhắn ghim" aria-haspopup="menu" aria-expanded="false"><i class="fa-solid fa-ellipsis" aria-hidden="true"></i></button>
+    </section>
+    <p id="chat-member-list" class="v3-chat-member-list v3-hidden"></p>
+    <section id="chat-info" class="v3-chat-info v3-hidden" aria-label="Thông tin cuộc trò chuyện">
+      <div class="v3-chat-info-heading"><h3 id="chat-info-title">Thông tin cuộc trò chuyện</h3><button id="chat-info-close" class="v3-chat-icon-button" type="button" title="Đóng thông tin" aria-label="Đóng thông tin cuộc trò chuyện"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+      <div id="chat-info-main">
+      <p id="chat-info-status" role="status" aria-live="polite"></p>
+      <dl id="chat-info-details"></dl>
+      <div class="v3-chat-info-actions"><button id="chat-archive" class="v3-chat-group-button" type="button" disabled>Lưu trữ</button><a id="chat-export" class="v3-chat-group-button" aria-disabled="true">Tải lịch sử TXT</a><button id="chat-delete" class="v3-chat-group-button v3-chat-danger" type="button" disabled>Xóa phía tôi</button></div>
+      <p class="v3-chat-info-note">Lưu trữ giữ nguyên lịch sử; có tin mới sẽ trở lại danh sách chính. Xóa chỉ áp dụng phía bạn, không thu hồi tin đã gửi cho người khác.</p>
+      <h3 class="v3-chat-media-title">Ảnh và tệp đã chia sẻ</h3>
+      <p id="chat-media-status" class="v3-chat-hint" role="status"></p>
+      <div id="chat-shared-images" class="v3-chat-shared-images"></div>
+      <div id="chat-shared-files" class="v3-chat-shared-files"></div>
+      <button id="chat-media-more" type="button" class="v3-chat-group-button v3-hidden">Xem thêm ảnh / tệp</button>
+      </div>
+      <section id="chat-find-panel" class="v3-hidden" aria-label="Tìm tin nhắn">
+        <form id="chat-find-form" class="v3-chat-search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><label for="chat-find-query" class="v3-chat-sr-only">Nội dung hoặc tên tệp</label><input id="chat-find-query" type="search" maxlength="200" placeholder="Nội dung hoặc tên tệp…" autocomplete="off"></form>
+        <p id="chat-find-status" class="v3-chat-hint" role="status" aria-live="polite"></p>
+        <div id="chat-find-results"></div><button id="chat-find-more" type="button" class="v3-chat-group-button v3-hidden">Kết quả cũ hơn</button>
+      </section>
+    </section>
+    <p id="chat-status" class="v3-chat-status" role="status" aria-live="polite"></p>
+    <div id="chat-history" class="v3-chat-history is-empty" tabindex="0" aria-label="Lịch sử tin nhắn">
+      <button id="chat-older" class="v3-chat-older v3-hidden" type="button"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i> Xem tin nhắn cũ hơn</button>
+      <div id="chat-empty" class="v3-chat-empty"><span class="v3-chat-empty-icon"><i class="fa-regular fa-comments" aria-hidden="true"></i></span><strong>Cùng trao đổi, cùng tiến bộ</strong><p id="chat-empty-text">Chọn một cuộc trò chuyện để trao đổi về đồ án.</p><div id="chat-ai-starters" class="v3-chat-ai-actions"></div><span class="v3-chat-private"><i class="fa-solid fa-lock" aria-hidden="true"></i> Chỉ những người trong cuộc trò chuyện có thể xem</span></div>
+      <div id="chat-messages" role="log" aria-label="Tin nhắn" aria-live="polite" aria-relevant="additions"></div>
+    </div>
+    <div id="chat-selection" class="v3-hidden" role="group" aria-label="Thao tác với tin nhắn đã chọn"><span id="chat-selection-count" role="status" aria-live="polite"></span><button id="chat-selection-copy" type="button" class="v3-chat-group-button">Sao chép</button><button id="chat-selection-delete" type="button" class="v3-chat-group-button v3-chat-danger">Xóa phía tôi</button><button id="chat-selection-cancel" type="button" class="v3-chat-group-button">Hủy chọn</button></div>
+    <form id="chat-form" class="v3-chat-composer">
+      <div id="chat-slash-menu" class="v3-chat-slash-menu v3-hidden" role="group" aria-label="Lệnh trong chat">
+        <button id="chat-slash-ai" type="button"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i><span><strong>Trợ lý AI ĐATN <kbd>/ai</kbd></strong><small>Hỏi AI ngay trong cuộc trò chuyện này</small></span></button>
+      </div>
+      <div class="v3-chat-compose-tools" role="toolbar" aria-label="Công cụ gửi tin nhắn">
+        <button id="chat-emoji-toggle" class="v3-chat-icon-button" type="button" title="Biểu tượng cảm xúc" aria-label="Chọn biểu tượng cảm xúc" aria-expanded="false" disabled><i class="fa-regular fa-face-smile" aria-hidden="true"></i></button>
+        <button id="chat-attach-image" class="v3-chat-icon-button" type="button" title="Gửi ảnh" aria-label="Chọn ảnh để gửi" disabled><i class="fa-regular fa-image" aria-hidden="true"></i></button>
+        <button id="chat-attach-file" class="v3-chat-icon-button" type="button" title="Đính kèm tệp" aria-label="Chọn tệp để gửi" disabled><i class="fa-solid fa-paperclip" aria-hidden="true"></i></button>
+        <button id="chat-insert-link" class="v3-chat-icon-button" type="button" title="Gửi liên kết" aria-label="Chèn liên kết" disabled><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+        <input id="chat-image-input" class="v3-hidden" type="file" multiple accept="image/jpeg,image/png,image/gif,image/webp">
+        <input id="chat-file-input" class="v3-hidden" type="file" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,.zip,.rar,.jpg,.jpeg,.png,.gif,.webp">
+      </div>
+      <div id="chat-emoji-picker" class="v3-chat-emoji-picker v3-hidden" role="group" aria-label="Biểu tượng cảm xúc"></div>
+      <div id="chat-pending-files" class="v3-chat-pending-files" aria-live="polite"></div>
+      <div id="chat-reply-preview" class="v3-chat-reply-preview v3-hidden" role="group" aria-label="Tin nhắn đang trả lời">
+        <div class="v3-chat-reply-copy"><strong><i class="fa-solid fa-quote-right" aria-hidden="true"></i> <span id="chat-reply-sender"></span></strong><p id="chat-reply-text"></p></div>
+        <button id="chat-reply-cancel" class="v3-chat-icon-button" type="button" title="Hủy trả lời" aria-label="Hủy trả lời"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <label for="chat-content" class="v3-chat-sr-only">Nội dung tin nhắn</label>
+      <div class="v3-chat-input-wrap"><textarea id="chat-content" rows="2" maxlength="4096" placeholder="Viết tin nhắn của bạn…" disabled></textarea><button id="chat-send" class="v3-chat-send" type="submit" title="Gửi tin nhắn" aria-label="Gửi tin nhắn" disabled><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button></div>
+    </form>
+  </div>
+</section>
+<div id="chat-dialog" class="v3-chat-dialog-overlay v3-hidden" role="dialog" aria-modal="true" aria-labelledby="chat-dialog-title">
+  <div class="v3-chat-dialog">
+    <div class="v3-chat-info-heading"><h3 id="chat-dialog-title"></h3><button class="v3-chat-icon-button" type="button" data-chat-dialog-close title="Đóng" aria-label="Đóng hộp thoại"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+    <form id="chat-dialog-form"><div id="chat-dialog-body"></div><p id="chat-dialog-status" class="v3-chat-hint" role="status"></p><div class="v3-chat-dialog-actions"><button type="button" class="v3-chat-group-button" data-chat-dialog-close>Đóng</button><button id="chat-dialog-save" class="v3-chat-group-button" type="submit">Lưu</button></div></form>
+  </div>
+</div>

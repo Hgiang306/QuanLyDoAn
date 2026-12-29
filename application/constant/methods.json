@@ -1,0 +1,5 @@
+{
+    "POST": "create",
+    "PUT": "edit",
+    "DELETE": "delete"
+}

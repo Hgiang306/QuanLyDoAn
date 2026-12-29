@@ -1,0 +1,32 @@
+<div class="row" id="task_work_log">
+    <div class="col-md-12 text-primary text-bold text-center">COMPLETE PROJECT SPRINT</div>
+    <br>
+    <br>
+    <br>
+    <div class="col-md-12">
+        Project: <small class="text-info" id="project_name"></small>
+    </div>
+    <div class="col-md-12">
+        <div class="form-group">
+            Complete <span class="text-info" sprint-bind="text:name"></span></div>
+    </div>
+    <div id="count_issues"></div>
+    <div class="col-md-12">
+        <div class="form-group">
+            <label class="col-form-label" for="sprint_id">
+                Move open issues to
+            </label>
+            <input type="text" class="form-control" id="sprint_id">
+        </div>
+    </div>
+</div>
+<div class="row mt-2">
+    <div class="col-xs-12 mb-12 center-item-div">
+        <button type="button" data-dialog="project_sprint" data-id="btn_close"
+            class="btn btn-default btn-sm waves-effect waves-light">
+            <i class="fas fa-chevron-left mr-1"></i>Close</button>
+        <button type="button" data-dialog="project_sprint" data-id="btn_complete"
+            class="btn btn-success btn-sm waves-effect waves-light">
+            <i class="far fa-save mr-1"></i>Complete</button>
+    </div>
+</div>

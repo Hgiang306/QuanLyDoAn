@@ -1,0 +1,47 @@
+[
+    {
+        "field_name": "Recipient Name",
+        "field_key": "recipient_name",
+        "field_mapping_key": "{{ recipient_name }}"
+    },
+    {
+        "field_name": "Recipient Phone",
+        "field_key": "recipient_phone",
+        "field_mapping_key": "{{ recipient_phone }}"
+    },
+    {
+        "field_name": "Recipient Email",
+        "field_key": "recipient_email",
+        "field_mapping_key": "{{ recipient_email }}"
+    },
+    {
+        "field_name": "Project Name",
+        "field_key": "project_name",
+        "field_mapping_key": "{{ project_name }}"
+    },
+    {
+        "field_name": "Name",
+        "field_key": "name",
+        "field_mapping_key": "{{ name }}"
+    },
+    {
+        "field_name": "Date",
+        "field_key": "date",
+        "field_mapping_key": "{{ date }}"
+    },
+    {
+        "field_name": "Time",
+        "field_key": "time",
+        "field_mapping_key": "{{ time }}"
+    },
+    {
+        "field_name": "Link Detail",
+        "field_key": "link_detail",
+        "field_mapping_key": "{{ link_detail }}"
+    },
+    {
+        "field_name": "Changed Data",
+        "field_key": "changed_data",
+        "field_mapping_key": "{{ changed_data }}"
+    }
+]

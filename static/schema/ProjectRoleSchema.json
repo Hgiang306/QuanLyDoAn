@@ -1,0 +1,41 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "code": {
+        "type": "string",
+        "required": true
+    },
+    "name": {
+        "type": "string",
+        "required": true
+    },
+    "name_for_search": {
+        "type": "string",
+        "required": true
+    },
+    "note": {
+        "type": "string"
+    },
+    "is_active": {
+        "type": "number",
+        "default": 1
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

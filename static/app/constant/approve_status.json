@@ -1,0 +1,20 @@
+[
+    {
+        "text": "Pending",
+        "value": "pending",
+        "en": "Pending",
+        "vi": "Chờ"
+    },
+    {
+        "text": "Approved",
+        "value": "approved",
+        "en": "Approved",
+        "vi": "Chấp thuận"
+    },
+    {
+        "text": "Cancel",
+        "value": "cancel",
+        "en": "Cancel",
+        "vi": "Hủy"
+    }
+]

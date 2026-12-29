@@ -1,0 +1,197 @@
+[
+    {
+        "text": "Vai trò Người dùng",
+        "object": "UserRole"
+    },
+    {
+        "text": "Vai trò",
+        "object": "Role"
+    },
+    {
+        "text": "Thông tin Người dùng",
+        "object": "User"
+    },
+    {
+        "text": "Người dùng công cộng",
+        "object": "PublicUser"
+    },
+    {
+        "text": "Quyền truy cập",
+        "object": "AccessRights"
+    },
+    {
+        "text": "Quyền của vai trò",
+        "object": "RolePermissions"
+    },
+    {
+        "text": "Nhân viên",
+        "object": "Employee"
+    },
+    {
+        "text": "Vấn đề",
+        "object": "Task"
+    },
+    {
+        "text": "TasksEmployees",
+        "object": "TasksEmployees"
+    },
+    {
+        "text": "Thông báo",
+        "object": "Notify"
+    },
+    {
+        "text": "Thông báo Người dùng",
+        "object": "notification_user"
+    },
+    {
+        "text": "NotifyTaskLog",
+        "object": "NotifyTaskLog"
+    },
+    {
+        "text": "TaskComment",
+        "object": "TaskComment"
+    },
+    {
+        "text": "TaskCommentLike",
+        "object": "TaskCommentLike"
+    },
+    {
+        "text": "Log",
+        "object": "Log"
+    },
+    {
+        "text": "Phiên bản",
+        "object": "Release"
+    },
+    {
+        "text": "Ngôn ngữ Lập trình",
+        "object": "LanguageProgramming"
+    },
+    {
+        "text": "Cài đặt server thông báo",
+        "object": "Setting"
+    },
+    {
+        "text": "BackupRestore",
+        "object": "BackupRestore"
+    },
+    {
+        "text": "Topic",
+        "object": "Topic"
+    },
+    {
+        "text": "Loại Tài liệu",
+        "object": "DocumentType"
+    },
+    {
+        "text": "FilePdf",
+        "object": "FilePdf"
+    },
+    {
+        "text": "ProductionFile",
+        "object": "ProductionFile"
+    },
+    {
+        "text": "DownloadLog",
+        "object": "DownloadLog"
+    },
+    {
+        "text": "PermissionJenkin",
+        "object": "PermissionJenkin"
+    },
+    {
+        "text": "OpenAPIShare",
+        "object": "OpenAPIShare"
+    },
+    {
+        "text": "Ward",
+        "object": "Ward"
+    },
+    {
+        "text": "District",
+        "object": "District"
+    },
+    {
+        "text": "Province",
+        "object": "Province"
+    },
+    {
+        "text": "Chủ đầu tư",
+        "object": "Organization"
+    },
+    {
+        "text": "Nhà thầu",
+        "object": "Contractor"
+    },
+    
+    {
+        "text": "Dự án",
+        "object": "Project"
+    },
+    {
+        "text": "Quy trình dự án",
+        "object": "ProjectProcess"
+    },
+    {
+        "text": "Bước quy trình dự án",
+        "object": "ProjectProcessStep"
+    },
+    {
+        "text": "Bước quy trình dự án - thành viên",
+        "object": "ProjectProcessStepsEmployees"
+    },
+    {
+        "text": "Dự án - Thành viên",
+        "object": "ProjectEmployee"
+    },
+    {
+        "text": "ProjectGitTag",
+        "object": "ProjectGitTag"
+    },
+    {
+        "text": "ProjectGitBranch",
+        "object": "ProjectGitBranch"
+    },
+    {
+        "text": "Tài liệu",
+        "object": "Document"
+    },
+    
+    {
+        "text": "Media",
+        "object": "Media"
+    },
+    {
+        "text": "Image",
+        "object": "Image"
+    },
+    {
+        "text": "DocumentPdf",
+        "object": "DocumentPdf"
+    },
+    {
+        "text": "Bình luận - Tài liệu",
+        "object": "DocumentComment"
+    },
+    {
+        "text": "DocumentCommentLike",
+        "object": "DocumentCommentLike"
+    },
+    {
+        "text": "Tài liệu - Bước quy trình",
+        "object": "DocumentProjectProcessStep"
+    },
+    
+    {
+        "text": "Bình luận",
+        "object": "PublicComment"
+    },
+    {
+        "text": "Lượt thích - Bình luận",
+        "object": "PublicCommentLike"
+    },
+    {
+        "text": "Đánh giá sản phẩm",
+        "object": "PublicProjectRating"
+    }
+]

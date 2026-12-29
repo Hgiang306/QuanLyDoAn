@@ -1,0 +1,25 @@
+{
+  "generic_post_weekly_read": {
+    "read_http": 200,
+    "private_goal_visible": true,
+    "write_http": 403,
+    "evaluation_changed": false
+  },
+  "unrelated_student_upload": {
+    "http": 200,
+    "persisted": true,
+    "external_storage_mocked": true
+  },
+  "forced_password_change": {
+    "login_http": 200,
+    "change_required": true,
+    "protected_data_http": 200
+  },
+  "groq_synthetic_only": {
+    "external_http_calls": 0,
+    "heartbeat_delay_ms": 253.5,
+    "simulated_provider_delay_ms": 250,
+    "phone_sent_unchanged": true,
+    "student_number_sent_unchanged": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "project_id": {
+        "type": "string",
+        "required": true
+    },
+    "stored_map": {
+        "type": "json"
+    },
+    "version": {
+        "type": "number",
+        "default": 1
+    },
+    "steps_in_diagram": {
+        "type": "json"
+    },
+    "active": {
+        "type": "number",
+        "default": 1
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

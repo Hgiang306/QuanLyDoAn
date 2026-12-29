@@ -1,0 +1,24 @@
+[
+    {
+        "value":1,
+        "text":"Cao nhất",
+        "elem":"Highest"
+        
+    },{
+        "value":2,
+        "text":"Cao",
+        "elem":"High"
+    },{
+        "value":3,
+        "text":"Bình thường",
+        "elem":"Medium"
+    },{
+        "value":4,
+        "text":"Thấp",
+        "elem":"Low"
+    },{
+        "value":5,
+        "text":"Thấp nhất",
+        "elem":"Lowest"
+    }
+]

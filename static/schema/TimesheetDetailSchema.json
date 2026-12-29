@@ -1,0 +1,187 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "timesheet_id": {
+        "type": "string",
+        "required": true
+    },
+    "department_id": {
+        "type": "string"
+    },
+    "employee_id": {
+        "type": "string"
+    },
+    "working_date": {
+        "type": "number"
+    },
+    "shift1_in_time": {
+        "type": "number"
+    },
+    "shift1_out_time": {
+        "type": "number"
+    },
+    "shift1_overtime_sec": {
+        "type": "number"
+    },
+    "shift1_late_in_sec": {
+        "type": "number"
+    },
+    "shift1_early_out_sec": {
+        "type": "number"
+    },
+    "shift1_unit_labor": {
+        "type": "number",
+        "default": 1
+    },
+    "shift1_coefficient": {
+        "type": "number",
+        "default": 1
+    },
+    "shift2_in_time": {
+        "type": "number"
+    },
+    "shift2_out_time": {
+        "type": "number"
+    },
+    "shift2_overtime_sec": {
+        "type": "number"
+    },
+    "shift2_late_in_sec": {
+        "type": "number"
+    },
+    "shift2_early_out_sec": {
+        "type": "number"
+    },
+    "shift2_unit_labor": {
+        "type": "number",
+        "default": 1
+    },
+    "shift2_coefficient": {
+        "type": "number",
+        "default": 1
+    },
+    "shift3_in_time": {
+        "type": "number"
+    },
+    "shift3_out_time": {
+        "type": "number"
+    },
+    "shift3_overtime_sec": {
+        "type": "number"
+    },
+    "shift3_late_in_sec": {
+        "type": "number"
+    },
+    "shift3_early_out_sec": {
+        "type": "number"
+    },
+    "shift3_unit_labor": {
+        "type": "number",
+        "default": 1
+    },
+    "shift3_coefficient": {
+        "type": "number",
+        "default": 1
+    },
+    "shift4_in_time": {
+        "type": "number"
+    },
+    "shift4_out_time": {
+        "type": "number"
+    },
+    "shift4_overtime_sec": {
+        "type": "number"
+    },
+    "shift4_late_in_sec": {
+        "type": "number"
+    },
+    "shift4_early_out_sec": {
+        "type": "number"
+    },
+    "shift4_unit_labor": {
+        "type": "number",
+        "default": 1
+    },
+    "shift4_coefficient": {
+        "type": "number",
+        "default": 1
+    },
+    "regular_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "overtime_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "paid_leave_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "unpaid_leave_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "sick_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "vacation_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "weekend_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "holiday_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "others_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "total_seconds": {
+        "type": "number",
+        "default": 0
+    },
+    "workdays": {
+        "type": "number",
+        "default": 0
+    },
+    "paid_leave_days": {
+        "type": "number",
+        "default": 0
+    },
+    "unpaid_leave_days": {
+        "type": "number",
+        "default": 0
+    },
+    "total_workdays": {
+        "type": "number",
+        "default": 0
+    },
+    "standard_workdays": {
+        "type": "number",
+        "default": 0
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

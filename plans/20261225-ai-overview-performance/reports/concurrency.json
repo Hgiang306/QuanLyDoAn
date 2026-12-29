@@ -1,0 +1,34 @@
+{
+  "measurements": [
+    {
+      "action": "human_message_during_AI",
+      "ms": 35.63
+    },
+    {
+      "action": "overview_during_AI",
+      "ms": 112.53
+    },
+    {
+      "action": "overview_during_AI",
+      "ms": 162.99
+    },
+    {
+      "action": "overview_during_AI",
+      "ms": 93.27
+    },
+    {
+      "action": "overview_during_AI",
+      "ms": 104.87
+    },
+    {
+      "action": "overview_during_AI",
+      "ms": 108.44
+    }
+  ],
+  "duplicate_provider_calls": 1,
+  "connection_held_while_waiting": false,
+  "password_rechecked": true,
+  "outage_pair_not_saved": true,
+  "group_membership_rechecked": true,
+  "passed": true
+}

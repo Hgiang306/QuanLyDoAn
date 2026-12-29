@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ĐATN - Hệ thống Quản lý Đồ án Tốt nghiệp</title>
+  <link rel="icon" type="image/png" href="images/logo.png?v=5.86">
+  <link rel="shortcut icon" type="image/png" href="images/logo.png?v=5.86">
+
+  <!-- Google Fonts: Inter & Roboto (Exact Edu Engine SIS Typography) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap">
+
+  <!-- FontAwesome 6 -->
+  <link rel="stylesheet" href="vendors/fontawesome-free-6.6.0-web/css/all.min.css">
+
+  <!-- FullCalendar 5.7 CSS -->
+  <link rel="stylesheet" href="vendors/fullcalendar-5.7.0/lib/main.min.css">
+
+  <!-- Chart.js 2.9 CSS -->
+  <link rel="stylesheet" href="vendors/chart-v2.9.3/Chart.min.css">
+
+  <!-- GonrinUI Grid & Pagination CSS -->
+  <link rel="stylesheet" href="vendors/GonrinUI/css/gonrin.grid.css">
+  <link rel="stylesheet" href="vendors/GonrinUI/css/gonrin.pagination.css">
+
+  <!-- Modern Design System Style (White Sidebar, Coral Orange Accents, 0 Inline Styles) -->
+  <link rel="stylesheet" href="css/style.css?v=5.98">
+  <link rel="stylesheet" href="css/chat.css?v=22">
+  <link rel="stylesheet" href="css/milestones.css?v=17">
+  <link rel="stylesheet" href="css/mfa.css?v=1">
+
+  <!-- Vendor JS Libraries for GonrinJS -->
+  <script src="vendors/jquery.min.js"></script>
+  <script src="vendors/moment/moment-with-locales.min.js"></script>
+  <script src="vendors/chart-v2.9.3/Chart.bundle.min.js"></script>
+  <script src="vendors/fullcalendar-5.7.0/lib/main.min.js"></script>
+  <script src="vendors/fullcalendar-5.7.0/lib/locales/vi.js"></script>
+
+  <!-- GonrinUI Component Suite -->
+  <script src="vendors/GonrinUI/js/gonrin.core.js"></script>
+  <script src="vendors/GonrinUI/js/gonrin.textbox.js"></script>
+  <script src="vendors/GonrinUI/js/gonrin.checkbox.js"></script>
+  <script src="vendors/GonrinUI/js/gonrin.radio.js"></script>
+  <script src="vendors/GonrinUI/js/gonrin.numeric.js"></script>
+  <script src="vendors/GonrinUIBoostrap4/js/gonrin.grid.js"></script>
+  <script src="vendors/GonrinUIBoostrap4/js/gonrin.dialog.js"></script>
+  <script src="vendors/GonrinUIBoostrap4/js/gonrin.pagination.js"></script>
+  <script src="vendors/GonrinUIBoostrap4/js/gonrin.combobox.js"></script>
+  <script src="vendors/GonrinUIBoostrap4/js/gonrin.ref.js"></script>
+
+  <!-- Global GonrinJS Environment Configuration -->
+  <script>
+    const mode = null;
+    let title = "ĐATN - Hệ thống Quản lý Đồ án Tốt nghiệp";
+    const release_version = "3.7";
+    const host = window.location.origin;
+    const static_url = "/v3";
+    const account_url = host;
+    const wifi_url = "";
+    const chatbot_url = "";
+    const pos_url = "";
+    const websocket_url = "";
+
+    var require = {
+      urlArgs: "v=6.35"
+    }  </script>
+</head>
+
+<body>
+  <!-- GonrinJS Application Root Mount Point -->
+  <div id="wrapper"></div>
+
+  <!-- RequireJS Module Loader executing staticv3/app/app.js -->
+  <script src="/v3/app/require.js"></script>
+  <script>
+    require.config({
+      urlArgs: "v=6.35"
+    });
+    require(["/v3/app/app.js"])  </script>
+</body>
+
+</html>

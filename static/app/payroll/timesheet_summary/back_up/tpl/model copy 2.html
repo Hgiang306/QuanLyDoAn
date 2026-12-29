@@ -1,0 +1,139 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Timesheet Summary</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#timesheet_summary/collection">Add Timesheet Summary</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="bootstrap-css model-view-body">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="white-box form-horizontal form-material">
+        <div class="row">
+          <div class="col-12 text-left">
+            <div class="form-check form-switch form-switch-lg">
+              <label class="form-check-label fw-semibold small" for="infomation">Infomation</label>
+              <input class="form-check-input me-0" id="infomation" type="checkbox" checked
+                data-controlcontainer="infomation_container">
+            </div>
+          </div>
+        </div>
+        <div class="row pb-1 mb-1" data-container="infomation_container">
+          <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 mx-auto">
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"> Department <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" id="departments" />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Code">Code</span> <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" data-bind="value:code" />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Name">Name</span> <span  class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" data-bind="value:name" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray">Year</div>
+                <input type="number" class="form-control form-control-line" data-bind="value:sheet_year"
+                  id="sheet_year" />
+              </div>
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray">Month</div>
+                <input type="number" class="form-control form-control-line" data-bind="value:sheet_month"
+                  id="sheet_month" />
+              </div>
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray">Day</div>
+                <input type="number" class="form-control form-control-line" data-bind="value:sheet_day" id="sheet_day"
+                  min="1" max="31" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray">Start time</div>
+                <input type="text" class="form-control form-control-line" id="start_time" />
+              </div>
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray">End time</div>
+                <input type="text" class="form-control form-control-line" id="end_time" />
+              </div>
+            </div>
+
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Note">Note</span></div>
+                <textarea name="note" id="note" cols="30" rows="3" data-bind="value:note"></textarea>
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Status</div>
+                <input type="text" class="form-control form-control-line" data-bind="value:active" id="active" />
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 text-left">
+            <div class="form-check form-switch form-switch-lg">
+              <label class="form-check-label fw-semibold small" for="timesheet">Timesheet</label>
+              <input class="form-check-input me-0" id="timesheet" type="checkbox"
+                data-controlcontainer="timesheet_container">
+            </div>
+          </div>
+        </div>
+        <div class="row pb-1 mb-1 expandable_selectize_cont" data-container="timesheet_container"
+          style="display: none; padding-bottom: 15rem;">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-12 mx-auto mt-2" style="overflow-x: auto;"
+            id="dependent-detail-container">
+            <table class="table table-mobile table-price-list">
+              <thead>
+                <tr class="grid-header">
+                  <th class="th-common" style="width: 30px;">
+                    <div class="text-center">STT</div>
+                  </th>
+                  <th class="th-common" style="width: 50px;">Mã Hàng hóa</th>
+                  <th class="th-common" style="width: 500px;">Hàng hóa</th>
+                  <th class="th-common" style="width: 150px;">Đơn vị tính</th>
+                  <th class="th-common" style="width: 200px;">Số lượng</th>
+                  <th class="th-common" style="width: 50px;">
+                    <div class="text-center">#</div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="grid-data">
+                <tr>
+                  
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bottom-sticky-container">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+      <div class="bg-white text-center">
+        <div block-bind="toolbar"></div>
+      </div>
+    </div>
+  </div>
+</div>

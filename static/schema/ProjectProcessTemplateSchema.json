@@ -1,0 +1,66 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "ord": {
+        "type": "number",
+        "default": 1
+    },
+    "code": {
+        "type": "string",
+        "required": true,
+        "length": 32
+    },
+    "name": {
+        "type": "string",
+        "required": true,
+        "length": 255
+    },
+    "name_for_search": {
+        "type": "string",
+        "length": 255
+    },
+    "project_type_id": {
+        "type": "string"
+    },
+    "project_category_id": {
+        "type": "string"
+    },
+    "priority": {
+        "type": "number",
+        "default": 1000
+    },
+    "description": {
+        "type": "string"
+    },
+    "active": {
+        "type": "number",
+        "default": 1
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "project_type": {
+        "type": "dict"
+    },
+    "project_category": {
+        "type": "dict"
+    },
+    "process_steps": {
+        "type": "list"
+    }
+}

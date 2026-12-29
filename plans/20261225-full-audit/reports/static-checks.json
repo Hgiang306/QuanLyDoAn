@@ -1,0 +1,37 @@
+{
+  "python_syntax": {
+    "files": 131,
+    "errors": []
+  },
+  "handover_manifest": {
+    "entries": 30,
+    "mismatches": []
+  },
+  "markdown": {
+    "files": 20,
+    "missing_local_links": [
+      {
+        "doc": ".agents/AGENTS.md",
+        "target": "./{subtopic-1}.md"
+      },
+      {
+        "doc": ".agents/AGENTS.md",
+        "target": "./{subtopic-2}.md"
+      },
+      {
+        "doc": ".agents/AGENTS.md",
+        "target": "./path.md"
+      }
+    ]
+  },
+  "proposal": {
+    "paragraphs": 147,
+    "tables": 3,
+    "zip_valid": true
+  },
+  "handover": {
+    "paragraphs": 221,
+    "tables": 7,
+    "zip_valid": true
+  }
+}

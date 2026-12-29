@@ -1,0 +1,164 @@
+<!-- VIEW 1: STUDENT DIRECTORY -->
+<div id="review-directory-view">
+  <div class="v3-toolbar v3-review-proj-toolbar" id="review-project-toolbar">
+    <div class="v3-review-dir-heading">
+      <div class="v3-card-title">Danh sách Báo cáo Sinh viên</div>
+      <span class="v3-badge v3-badge-orange v3-hidden" id="review-pending-total-badge">0 báo cáo chờ duyệt</span>
+    </div>
+    <div class="toolbar-right v3-review-toolbar-right">
+      <select class="v3-select v3-review-filter-select" id="review-status-filter">
+        <option value="all">Tất cả (0)</option>
+        <option value="pending">Chờ duyệt (0)</option>
+        <option value="submitted">Đã nộp (0)</option>
+        <option value="late">Nộp muộn / Quá hạn (0)</option>
+        <option value="red">🔴 Đỏ • Cần can thiệp ngay (0)</option>
+        <option value="yellow">🟡 Vàng • Trễ nhẹ / Thiếu minh chứng (0)</option>
+        <option value="green">🟢 Xanh • Đúng hạn đủ minh chứng (0)</option>
+      </select>
+      <button type="button" class="v3-btn v3-btn-outline v3-btn-sm v3-hidden" id="btn-review-remind-late">
+        <i class="fa-solid fa-bell v3-text-danger"></i> Nhắc SV trễ hạn
+      </button>
+      <button type="button" class="v3-btn v3-btn-outline" id="btn-review-export-excel">
+        <i class="fa-solid fa-file-excel v3-text-success"></i> Xuất Excel
+      </button>
+    </div>
+  </div>
+
+  <div class="v3-card v3-review-table-card" id="review-students-list"></div>
+</div>
+
+<!-- VIEW 2: STUDENT WEEKS & REPORT DETAIL -->
+<div id="review-detail-view" class="v3-hidden">
+  <div class="v3-review-detail-topbar">
+    <div class="v3-review-detail-topbar-left">
+      <button type="button" class="v3-btn v3-btn-outline v3-review-back-btn" id="btn-review-back-students">
+        <i class="fa-solid fa-arrow-left"></i> Danh sách sinh viên
+      </button>
+      <div class="v3-review-active-pill" id="review-active-student-strip"></div>
+    </div>
+    <div class="v3-review-detail-topbar-right">
+      <div id="review-active-student-stats" class="v3-flex v3-gap-6 v3-align-center v3-flex-wrap"></div>
+      <div class="v3-review-nav-arrows">
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-review-prev-stu" title="Sinh viên trước">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-review-next-stu" title="Sinh viên tiếp theo">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="v3-grid-sidebar-layout">
+    <!-- Left: 12 Weeks List -->
+    <div class="v3-card v3-p-16">
+      <div class="v3-flex-between v3-mb-12">
+        <div class="v3-card-title">Danh sách Tuần Đồ án</div>
+        <span class="v3-badge v3-badge-code" id="review-project-badge">ĐATN</span>
+      </div>
+      <div class="v3-weeks-list" id="review-weeks-list"></div>
+    </div>
+
+    <!-- Right: Review Form & Diff View -->
+    <div class="v3-card v3-review-detail-card">
+      <div class="v3-card-header">
+      <div>
+        <div class="v3-card-title" id="review-header-title">Nội dung Báo cáo & Phê duyệt Tuần 1</div>
+        <div class="v3-card-sub" id="review-header-sub">Giai đoạn 1: Khảo sát & Đề cương chi tiết</div>
+      </div>
+      <span class="v3-badge v3-badge-orange" id="review-status-badge">Chưa nộp</span>
+    </div>
+
+    <!-- Weekly Deadline Lock & Extension Bar -->
+    <div id="review-extension-bar" class="v3-ext-bar">
+      <div class="v3-ext-bar-top">
+        <div class="v3-ext-status-text" id="review-ext-status-text">
+          <i class="fa-regular fa-clock"></i> Đang kiểm tra hạn nộp tuần...
+        </div>
+        <div class="v3-flex v3-gap-8 v3-align-center">
+          <button type="button" class="v3-btn v3-btn-sm v3-btn-outline v3-hidden" id="btn-revoke-week-extension">
+            <i class="fa-solid fa-lock"></i> Thu hồi gia hạn
+          </button>
+          <button type="button" class="v3-btn v3-btn-sm v3-btn-outline" id="btn-toggle-extend-panel">
+            <i class="fa-solid fa-unlock-keyhole"></i> Gia hạn nộp bài
+          </button>
+        </div>
+      </div>
+      <div id="review-extend-panel" class="v3-ext-panel v3-hidden">
+        <div class="v3-ext-form-row">
+          <div class="v3-ext-field">
+            <label for="review-extend-date">Gia hạn đến ngày *</label>
+            <input type="date" id="review-extend-date" class="v3-input">
+          </div>
+          <div class="v3-ext-field v3-ext-field-hour">
+            <label for="review-extend-time">Mốc giờ (GMT+7)</label>
+            <select id="review-extend-time" class="v3-select">
+              <option value="23:59">23:59 (Cuối ngày)</option>
+              <option value="21:00">21:00</option>
+              <option value="17:00">17:00</option>
+              <option value="12:00">12:00</option>
+            </select>
+          </div>
+          <div class="v3-ext-field v3-ext-field-reason">
+            <label for="review-extend-reason">Lý do gia hạn (lưu vết kiểm toán) *</label>
+            <input type="text" id="review-extend-reason" class="v3-input" placeholder="VD: Sinh viên ốm có xác nhận / Cần bổ sung số liệu thực nghiệm...">
+          </div>
+          <div class="v3-ext-form-actions">
+            <button type="button" class="v3-btn v3-btn-primary v3-btn-sm" id="btn-save-week-extension">
+              <i class="fa-solid fa-check"></i> Lưu gia hạn
+            </button>
+            <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-cancel-week-extension">Hủy</button>
+          </div>
+        </div>
+        <div id="review-extension-history" class="v3-ext-history v3-hidden"></div>
+      </div>
+    </div>
+
+    <!-- Student Submission Preview -->
+    <div class="v3-weekly-section v3-mb-20">
+      <div class="v3-flex-between v3-mb-12 v3-weekly-section-head">
+        <div class="v3-section-subtitle">
+          <i class="fa-solid fa-file-invoice v3-text-primary"></i> 1. Nội dung sinh viên đã nộp trong tuần
+        </div>
+        <div id="review-revision-tabs" class="v3-rev-tabs v3-hidden"></div>
+      </div>
+      <div id="review-submission-content"></div>
+    </div>
+
+    <!-- Lecturer Evaluation & Feedback -->
+    <div class="v3-weekly-section" id="review-eval-section">
+      <div class="v3-flex-between v3-mb-12 v3-weekly-section-head">
+        <div class="v3-section-subtitle">
+          <i class="fa-solid fa-stamp v3-text-success"></i> 2. Nhận xét & Chỉ đạo của Giảng viên hướng dẫn
+        </div>
+        <span class="v3-badge v3-badge-gray" id="review-eval-pill">Chờ duyệt</span>
+      </div>
+
+      <div class="v3-flex-col v3-gap-16">
+        <div>
+          <label class="v3-journal-label" for="review-feedback-input">Lời nhận xét, góp ý & chỉ đạo chuyên môn:</label>
+          <textarea class="v3-textarea" rows="3" id="review-feedback-input" placeholder="Nhập nhận xét chi tiết về tiến độ, chất lượng code, cấu trúc đề tài..."></textarea>
+        </div>
+
+        <div class="v3-review-eval-actions">
+          <div class="v3-flex v3-gap-8">
+            <button type="button" class="v3-btn v3-btn-outline v3-btn-danger" id="btn-request-revise">
+              <i class="fa-solid fa-rotate-left"></i> Yêu cầu báo cáo lại
+            </button>
+          </div>
+          <div class="v3-flex v3-gap-8 v3-flex-wrap">
+            <button type="button" class="v3-btn v3-btn-success" id="btn-approve-report">
+              <i class="fa-solid fa-circle-check"></i> Phê duyệt Đạt yêu cầu
+            </button>
+            <button type="button" class="v3-btn v3-btn-primary" id="btn-approve-excellent">
+              <i class="fa-solid fa-star"></i> Đánh giá Xuất sắc
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+

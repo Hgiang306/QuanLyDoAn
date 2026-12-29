@@ -1,0 +1,60 @@
+<!-- Underline Switch Tabs (Individual vs Group) + View Switcher & Actions -->
+<div class="v3-underline-tabs-bar">
+  <div class="v3-underline-tabs" id="projects-type-tabs">
+    <button class="v3-underline-tab active" data-type="individual" type="button">
+      <span>Cá nhân</span>
+      <span class="v3-underline-tab-count" id="type-count-individual">0</span>
+    </button>
+    <button class="v3-underline-tab" data-type="group" type="button">
+      <span>Theo nhóm</span>
+      <span class="v3-underline-tab-count" id="type-count-group">0</span>
+    </button>
+  </div>
+  <div class="v3-underline-tabs v3-hidden" id="projects-approval-tabs">
+    <button class="v3-underline-tab active" id="tab-projects-pending" data-type="pending" type="button">
+      <i class="fa-regular fa-clock"></i>
+      <span>Chờ duyệt</span>
+      <span class="v3-underline-tab-count" id="type-count-pending">0</span>
+    </button>
+    <button class="v3-underline-tab" id="tab-projects-rejected" data-type="rejected" type="button">
+      <i class="fa-solid fa-ban"></i>
+      <span>Đã từ chối</span>
+      <span class="v3-underline-tab-count" id="type-count-rejected">0</span>
+    </button>
+  </div>
+
+  <div class="toolbar-action-group">
+    <div class="v3-view-switcher" id="projects-view-switcher">
+      <button class="v3-view-btn active" data-view="kanban" type="button" title="Xem dạng bảng Kanban">
+        <i class="fa-solid fa-table-columns"></i>
+      </button>
+      <button class="v3-view-btn" data-view="grid" type="button" title="Xem dạng thẻ lưới">
+        <i class="fa-solid fa-table-cells-large"></i>
+      </button>
+      <button class="v3-view-btn" data-view="list" type="button" title="Xem dạng Danh sách chi tiết">
+        <i class="fa-solid fa-list-ul"></i>
+      </button>
+      <button class="v3-view-btn" data-view="graph" type="button" title="Xem dạng Biểu đồ phân tích">
+        <i class="fa-solid fa-chart-column"></i>
+      </button>
+    </div>
+    <button type="button" class="v3-btn v3-btn-success v3-hidden" id="btn-bulk-approve-projects" title="Phê duyệt các đề tài chờ duyệt đã đánh dấu">
+      <i class="fa-solid fa-check"></i> Duyệt đã chọn (<span id="proj-selected-pending-count">0</span>)
+    </button>
+    <button type="button" class="v3-btn v3-btn-outline-danger v3-hidden" id="btn-bulk-delete-projects" title="Xóa các đề tài đã đánh dấu">
+      <i class="fa-regular fa-trash-can"></i> Xóa đã chọn (<span id="proj-selected-count">0</span>)
+    </button>
+    <button type="button" class="v3-btn v3-btn-outline" id="btn-import-projects">
+      <i class="fa-solid fa-file-import"></i> Nhập Excel
+    </button>
+    <button class="v3-btn v3-btn-primary" id="btn-create-project">
+      <i class="fa-solid fa-plus"></i> Tạo Đề tài mới
+    </button>
+  </div>
+</div>
+
+<!-- Pending Student Registration Requests Banner (Visible for GVHD when students request approval) -->
+<div id="projects-pending-requests-banner"></div>
+
+<!-- Projects Dynamic Content Area -->
+<div id="projects-content-area"></div>

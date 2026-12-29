@@ -1,0 +1,116 @@
+[
+    {
+        "code": "+",
+        "name_vi": "Có mặt (đi làm)",
+        "name_en": "Present (Full day)",
+        "day_factor": 1
+    },
+    {
+        "code": "PR",
+        "name_vi": "Có mặt (đi làm)",
+        "name_en": "Present (Full day)",
+        "day_factor": 1
+    },
+    {
+        "code": "PR/2",
+        "name_vi": "Có mặt nửa ngày",
+        "name_en": "Half-day Present",
+        "day_factor": 0.5
+    },
+    {
+        "code": "AL",
+        "name_vi": "Nghỉ phép năm (hưởng lương)",
+        "name_en": "Annual Leave (Paid Leave)",
+        "day_factor": 1
+    },
+    {
+        "code": "AL/2",
+        "name_vi": "Nghỉ phép nửa ngày",
+        "name_en": "Half-day Annual Leave",
+        "day_factor": 0.5
+    },
+    {
+        "code": "UL",
+        "name_vi": "Nghỉ không lương",
+        "name_en": "Unpaid Leave",
+        "day_factor": 1
+    },
+    {
+        "code": "UL/2",
+        "name_vi": "Nghỉ không lương nửa ngày",
+        "name_en": "Half-day Unpaid Leave",
+        "day_factor": 0.5
+    },
+    {
+        "code": "SL",
+        "name_vi": "Nghỉ ốm",
+        "name_en": "Sick Leave",
+        "day_factor": 1
+    },
+    {
+        "code": "SL/2",
+        "name_vi": "Nghỉ ốm nửa ngày",
+        "name_en": "Half-day Sick Leave",
+        "day_factor": 0.5
+    },
+    {
+        "code": "ML",
+        "name_vi": "Nghỉ thai sản",
+        "name_en": "Maternity Leave",
+        "day_factor": 1
+    },
+    {
+        "code": "ML/2",
+        "name_vi": "Nghỉ thai sản nửa ngày",
+        "name_en": "Half-day Maternity Leave",
+        "day_factor": 0.5
+    },
+    {
+        "code": "CL",
+        "name_vi": "Nghỉ bù",
+        "name_en": "Compensatory Leave",
+        "day_factor": 1
+    },
+    {
+        "code": "OT",
+        "name_vi": "Tăng ca",
+        "name_en": "Overtime",
+        "day_factor": 0
+    },
+    {
+        "code": "HO",
+        "name_vi": "Nghỉ lễ, nghỉ Tết",
+        "name_en": "Public Holiday",
+        "day_factor": 1
+    },
+    {
+        "code": "L",
+        "name_vi": "Đi trễ",
+        "name_en": "Late",
+        "day_factor": 0
+    },
+    {
+        "code": "EL",
+        "name_vi": "Về sớm",
+        "name_en": "Early Leave",
+        "day_factor": 0
+    },
+    {
+        "code": "TR",
+        "name_vi": "Đi công tác",
+        "name_en": "Business Trip",
+        "day_factor": 1
+    },
+    {
+        "code": "TR/2",
+        "name_vi": "Công tác nửa ngày",
+        "name_en": "Half-day Business Trip",
+        "day_factor": 0.5
+    },
+    {
+        "code": "WF",
+        "name_vi": "Làm việc từ xa",
+        "name_en": "Work from Home (WFH)",
+        "day_factor": 1
+    }
+]

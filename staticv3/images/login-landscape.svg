@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="blue" x1="180" y1="740" x2="1340" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#174886"/><stop offset="1" stop-color="#347fd4"/></linearGradient>
+    <linearGradient id="orange"><stop stop-color="#ff9f38"/><stop offset="1" stop-color="#ff6c13"/></linearGradient>
+  </defs>
+  <path d="M0 184C132 128 173 205 370 0H0Z" fill="#fff" opacity=".24"/>
+  <path d="M0 174C126 143 220 111 365 0" stroke="#fff" stroke-width="2" opacity=".8"/>
+  <path d="M0 118C127 160 201 58 291 0" stroke="#fff" opacity=".3"/>
+  <g opacity=".35" stroke="#6da4ec" stroke-width="5" stroke-linejoin="round">
+    <path d="m1142 601 193-32 52 23-190 40-55-14q-10-8 0-17Z" fill="#d8eaff"/>
+    <path d="M1145 620v22l51 16 185-42v-21" fill="#e4f0ff"/>
+    <path d="m1160 567 171-30 55 22-177 37-49-14q-8-6 0-15Z" fill="#c9e0ff"/>
+    <path d="M1160 580v24l48 15 176-39v-20" fill="#e4f0ff"/>
+    <path d="m1189 505 116-45 107 40-113 46Z" fill="#5493e6" stroke-width="2"/>
+    <path d="m1231 523 1 36q62 25 111-4v-29" fill="#90baf1" stroke-width="2"/>
+    <path d="m1310 503 79 17v45" stroke="#fff" stroke-width="2"/>
+    <path d="m1389 563-5 18h11Z" fill="#6da4ec"/>
+    <path d="M1402 566q11-50 22-89" stroke-width="3"/>
+    <path d="M1414 530q-35-13-20-29 22 6 20 29Zm4-16q29-7 21-23-21 1-21 23Zm4-24q-20-17-8-29 17 8 8 29Zm-16 59q25 5 29-13-19-8-29 13Z" fill="#8ab8f3" stroke-width="1"/>
+  </g>
+  <path d="M0 663C286 743 357 863 715 817S1195 639 1440 605V900H0Z" fill="#bddbff" opacity=".55"/>
+  <path d="M0 715C285 784 347 889 714 834S1199 657 1440 630" stroke="#fff" stroke-width="2" opacity=".8"/>
+  <path d="M0 778C140 790 210 858 372 885L0 900Z" fill="url(#orange)"/>
+  <path d="M0 811C246 815 324 922 674 890S1202 765 1440 717V900H0Z" fill="url(#blue)"/>
+  <path d="M0 811C246 815 324 922 674 890S1202 765 1440 717" stroke="#fff" stroke-width="2"/>
+  <path d="M903 900C1126 840 1289 780 1440 771V900Z" fill="#2160ac" opacity=".25"/>
+</svg>

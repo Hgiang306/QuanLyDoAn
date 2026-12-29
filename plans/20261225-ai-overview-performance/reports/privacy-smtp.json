@@ -1,0 +1,178 @@
+{
+  "checks": [
+    {
+      "name": "phone plain",
+      "passed": true
+    },
+    {
+      "name": "phone separated",
+      "passed": true
+    },
+    {
+      "name": "student numeric",
+      "passed": true
+    },
+    {
+      "name": "student alphanumeric",
+      "passed": true
+    },
+    {
+      "name": "citizen ID",
+      "passed": true
+    },
+    {
+      "name": "bank ID long",
+      "passed": true
+    },
+    {
+      "name": "email",
+      "passed": true
+    },
+    {
+      "name": "uuid",
+      "passed": true
+    },
+    {
+      "name": "name label",
+      "passed": true
+    },
+    {
+      "name": "name sentence",
+      "passed": true
+    },
+    {
+      "name": "name reverse sentence",
+      "passed": true
+    },
+    {
+      "name": "unknown capitalized Vietnamese name",
+      "passed": true
+    },
+    {
+      "name": "generic token",
+      "passed": true
+    },
+    {
+      "name": "password sentence",
+      "passed": true
+    },
+    {
+      "name": "address label",
+      "passed": true
+    },
+    {
+      "name": "birth label",
+      "passed": true
+    },
+    {
+      "name": "password",
+      "passed": true
+    },
+    {
+      "name": "json secret",
+      "passed": true
+    },
+    {
+      "name": "otp",
+      "passed": true
+    },
+    {
+      "name": "bearer",
+      "passed": true
+    },
+    {
+      "name": "groq key",
+      "passed": true
+    },
+    {
+      "name": "openai key",
+      "passed": true
+    },
+    {
+      "name": "github key",
+      "passed": true
+    },
+    {
+      "name": "aws key",
+      "passed": true
+    },
+    {
+      "name": "jwt",
+      "passed": true
+    },
+    {
+      "name": "url token",
+      "passed": true
+    },
+    {
+      "name": "database URI",
+      "passed": true
+    },
+    {
+      "name": "private key",
+      "passed": true
+    },
+    {
+      "name": "zero width phone",
+      "passed": true
+    },
+    {
+      "name": "unicode digits",
+      "passed": true
+    },
+    {
+      "name": "ordinary technical question preserved",
+      "passed": true
+    },
+    {
+      "name": "private payload and history sanitized",
+      "passed": true
+    },
+    {
+      "name": "shared payload sanitized without history",
+      "passed": true
+    },
+    {
+      "name": "automatic project title sanitized",
+      "passed": true
+    },
+    {
+      "name": "configured secret and spaced known name masked",
+      "passed": true
+    },
+    {
+      "name": "no provider key stays local",
+      "passed": true
+    },
+    {
+      "name": "live personal data stays local",
+      "passed": true
+    },
+    {
+      "name": "legacy worker configured SMTP port 465",
+      "passed": true
+    },
+    {
+      "name": "legacy worker configured SMTP port 587",
+      "passed": true
+    },
+    {
+      "name": "missing SMTP configuration does not connect or silently succeed",
+      "passed": true
+    },
+    {
+      "name": "invalid mail recipient rejected without connection",
+      "passed": true
+    },
+    {
+      "name": "legacy worker propagates mail failure without raw provider error",
+      "passed": true
+    },
+    {
+      "name": "mail source contains no SMTP literal login or old password comments",
+      "passed": true
+    }
+  ],
+  "network_calls": 0,
+  "database_writes": 0
+}

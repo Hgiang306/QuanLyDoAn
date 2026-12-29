@@ -1,0 +1,63 @@
+{
+  "measured_at": "2026-12-17T14:27:56+07:00",
+  "policy": {
+    "version": "tfidf-v1-review-only-35-60",
+    "yellow_min_pct": 35,
+    "red_min_pct": 60,
+    "calibration_status": "provisional",
+    "score_kind": "text_similarity_not_probability"
+  },
+  "label_status": "provisional_not_independently_adjudicated",
+  "labels_have_severity": false,
+  "real_corpus_size": 424,
+  "augmented_corpus_size": 427,
+  "total_positive_queries": 24,
+  "total_negative_queries": 5,
+  "hits_top1": 19,
+  "hits_top3": 23,
+  "hits_top5": 23,
+  "top1_accuracy_pct": 79.17,
+  "recall_at_3_pct": 95.83,
+  "recall_at_5_pct": 95.83,
+  "mrr": 0.8542,
+  "negative_passed": 5,
+  "negative_pass_rate_pct": 100.0,
+  "avg_query_ms": 3.65,
+  "csv_path": "/mnt/d/QuanLyDoAn/repo/benchmarks/results/similarity_eval.csv",
+  "dataset_fingerprint": "176cded7ae634e6a483f3e9b38a2bd112ac9bd207fa35ee748c24a7cebed7415",
+  "classification": {
+    "yellow": {
+      "threshold_pct": 35,
+      "tp": 19,
+      "fp": 0,
+      "fn": 5,
+      "tn": 5,
+      "precision_pct": 100.0,
+      "recall_pct": 79.17,
+      "f1_pct": 88.37,
+      "false_positive_rate_pct": 0.0,
+      "target_warning_at_3_count": 17,
+      "target_warning_at_3_pct": 70.83
+    },
+    "red": {
+      "threshold_pct": 60,
+      "tp": 9,
+      "fp": 0,
+      "fn": 15,
+      "tn": 5,
+      "precision_pct": 100.0,
+      "recall_pct": 37.5,
+      "f1_pct": 54.55,
+      "false_positive_rate_pct": 0.0,
+      "target_warning_at_3_count": 8,
+      "target_warning_at_3_pct": 33.33
+    }
+  },
+  "positive_green_count": 5,
+  "threshold_decision": "retain_policy_pending_independent_labels",
+  "threshold_report_path": "/mnt/d/QuanLyDoAn/repo/benchmarks/SIMILARITY_THRESHOLD_REPORT.md",
+  "threshold_sweep_path": "/mnt/d/QuanLyDoAn/repo/benchmarks/results/similarity_threshold_sweep.csv",
+  "label_review_path": "/mnt/d/QuanLyDoAn/repo/benchmarks/results/similarity_label_review.csv",
+  "negative_pass_rate_definition": "Legacy field: fraction of provisional negatives below red threshold; NOT absence of all warnings.",
+  "chart_path": "/mnt/d/QuanLyDoAn/repo/benchmarks/charts/similarity_recall_chart.png"
+}

@@ -1,0 +1,27 @@
+[
+    {
+        "value": 1,
+        "text": "Highest",
+        "elem": "Highest"
+    },
+    {
+        "value": 2,
+        "text": "High",
+        "elem": "High"
+    },
+    {
+        "value": 3,
+        "text": "Medium",
+        "elem": "Medium"
+    },
+    {
+        "value": 4,
+        "text": "Low",
+        "elem": "Low"
+    },
+    {
+        "value": 5,
+        "text": "Lowest",
+        "elem": "Lowest"
+    }
+]

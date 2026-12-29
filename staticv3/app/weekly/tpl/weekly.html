@@ -1,0 +1,146 @@
+<!-- Weekly Actions -->
+<div class="v3-toolbar" id="weekly-top-toolbar">
+  <div class="v3-review-proj-picker" id="weekly-project-picker-wrap">
+    <label class="v3-review-proj-label" for="weekly-project-select">
+      <i class="fa-solid fa-folder-open v3-text-primary"></i> Đề tài đang xem:
+    </label>
+    <select class="v3-select v3-review-proj-select" id="weekly-project-select"></select>
+  </div>
+  <div class="toolbar-right">
+    <button class="v3-btn v3-btn-primary" id="btn-create-weekly-task">
+      <i class="fa-solid fa-plus"></i> Tạo công việc cho Tuần này
+    </button>
+  </div>
+</div>
+
+<div class="v3-grid-sidebar-layout">
+  <!-- Left: 12 Weeks list -->
+  <div class="v3-card v3-p-16">
+    <div class="v3-flex-between v3-mb-12">
+      <div class="v3-card-title">Lộ trình 12 Tuần</div>
+      <span class="v3-badge v3-badge-code" id="weekly-active-proj-code">ĐATN</span>
+    </div>
+    <div class="v3-weeks-list" id="weekly-nav-list"></div>
+  </div>
+
+  <!-- Right: Week detail content -->
+  <div class="v3-card">
+    <div class="v3-card-header">
+      <div>
+        <div class="v3-card-title" id="weekly-detail-title">Kế hoạch & Công việc Tuần 1</div>
+        <div class="v3-card-sub" id="weekly-milestone-sub">Giai đoạn 1: Khảo sát & Đề cương chi tiết</div>
+      </div>
+      <div class="v3-flex v3-gap-8">
+        <span class="v3-badge v3-badge-orange" id="weekly-task-count-badge">0 công việc</span>
+        <button class="v3-btn v3-btn-sm v3-btn-primary" id="btn-add-task-top">
+          <i class="fa-solid fa-plus"></i> Thêm việc Tuần này
+        </button>
+      </div>
+    </div>
+
+    <!-- Section 1: Weekly Tasks List -->
+    <div class="v3-weekly-section v3-mb-24" id="section-weekly-tasks">
+      <div class="v3-section-subtitle v3-mb-12">
+        <i class="fa-solid fa-list-check v3-text-primary"></i> Danh sách công việc phân công theo Tuần
+      </div>
+      <div id="weekly-tasks-table-container"></div>
+    </div>
+
+    <!-- Section 2: Weekly Journal & Student Report -->
+    <div class="v3-weekly-section" id="section-weekly-journal">
+      <div class="v3-flex-between v3-mb-12 v3-weekly-section-head">
+        <div class="v3-section-subtitle">
+          <i class="fa-regular fa-clipboard v3-text-success"></i> Viết Báo cáo Tiến độ Tuần của Sinh viên
+        </div>
+        <span class="v3-badge v3-badge-gray" id="weekly-journal-status-badge">Chưa nộp báo cáo</span>
+      </div>
+
+      <div class="v3-weekly-lock-notice v3-hidden" id="weekly-lock-notice"></div>
+
+      <div class="v3-flex-col v3-gap-16" id="weekly-journal-form-wrap">
+        <div class="v3-weekly-field">
+          <label class="v3-journal-label" for="weekly-goal-input">1. Mục tiêu công việc trong tuần đặt ra:</label>
+          <textarea class="v3-textarea" rows="2" id="weekly-goal-input" placeholder="Ví dụ: Hoàn thiện khảo sát quy trình, viết đề cương chi tiết chương 1 và chương 2..."></textarea>
+        </div>
+
+        <div class="v3-weekly-field">
+          <label class="v3-journal-label" for="weekly-result-input">2. Kết quả đạt được & Nội dung đã thực hiện thực tế:</label>
+          <textarea class="v3-textarea" rows="3" id="weekly-result-input" placeholder="Tóm tắt các đầu việc đã hoàn thành, chức năng đã code, các thí nghiệm đã chạy..."></textarea>
+        </div>
+
+        <div class="v3-weekly-field">
+          <label class="v3-journal-label" for="weekly-issues-input">3. Khó khăn / Vướng mắc cần GVHD hỗ trợ:</label>
+          <textarea class="v3-textarea" rows="2" id="weekly-issues-input" placeholder="Nêu các khó khăn về thuật toán, tài liệu, môi trường... hoặc ghi 'Không có vướng mắc'"></textarea>
+        </div>
+
+        <p class="v3-text-muted v3-text-12" id="weekly-evidence-hint">Minh chứng bắt buộc: điền ít nhất một link Mã nguồn, Tài liệu hoặc Video bên dưới. Sử dụng link HTTP/HTTPS và cấp quyền xem cho giảng viên.</p>
+        <div class="v3-text-danger v3-text-12 v3-hidden" id="weekly-evidence-error" role="alert" aria-live="polite"></div>
+        <div class="v3-grid-form-2col">
+          <div class="v3-weekly-field">
+            <label class="v3-journal-label" for="weekly-github-input">4. Link Mã nguồn (Git):</label>
+            <input type="url" maxlength="2048" aria-describedby="weekly-evidence-hint weekly-evidence-error" class="v3-input v3-w-full" id="weekly-github-input" placeholder="https://github.com/username/project-datn">
+          </div>
+          <div class="v3-weekly-field">
+            <label class="v3-journal-label" for="weekly-docs-input">5. Link Tài liệu / Báo cáo tuần:</label>
+            <input type="url" maxlength="2048" aria-describedby="weekly-evidence-hint weekly-evidence-error" class="v3-input v3-w-full" id="weekly-docs-input" placeholder="https://drive.google.com/...">
+          </div>
+        </div>
+
+        <div class="v3-weekly-field">
+          <label class="v3-journal-label" for="weekly-video-input">6. Link Video demo thực tế (60–90 giây):</label>
+          <input type="url" maxlength="2048" aria-describedby="weekly-evidence-hint weekly-evidence-error" class="v3-input v3-w-full" id="weekly-video-input" placeholder="https://drive.google.com/... hoặc https://youtu.be/...">
+        </div>
+
+        <div class="v3-flex-end v3-mt-10">
+          <button type="button" class="v3-btn v3-btn-primary" id="btn-save-weekly-journal">
+            <i class="fa-solid fa-paper-plane"></i> Gửi / Lưu Báo Cáo Tuần
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: Lecturer Feedback & Weekly Approval (GVHD & Admin) -->
+    <div class="v3-weekly-section v3-mt-16" id="section-weekly-eval">
+      <div class="v3-flex-between v3-mb-12 v3-weekly-section-head" id="weekly-eval-section-head">
+        <div class="v3-section-subtitle">
+          <i class="fa-solid fa-stamp v3-text-primary"></i> Nhận xét & Đánh giá của Giảng viên hướng dẫn
+        </div>
+        <span class="v3-badge v3-badge-gray v3-hidden" id="weekly-student-eval-badge"></span>
+      </div>
+
+      <!-- Clean read-only feedback card for Student -->
+      <div id="weekly-student-eval-view" class="v3-hidden"></div>
+
+      <!-- Editable evaluation form for GVHD / Admin -->
+      <div class="v3-flex-col v3-gap-16" id="weekly-eval-form-wrap">
+        <div class="v3-grid-form-2col">
+          <div class="v3-weekly-field">
+            <label class="v3-journal-label" for="weekly-eval-status">Kết quả đánh giá tuần:</label>
+            <select class="v3-select v3-w-full" id="weekly-eval-status">
+              <option value="pending">⏳ Chờ giảng viên đánh giá</option>
+              <option value="passed">✓ Đạt yêu cầu</option>
+              <option value="needs_work">⚠ Cần bổ sung / Sửa lại nội dung</option>
+              <option value="excellent">★ Xuất sắc</option>
+            </select>
+          </div>
+          <div class="v3-weekly-field">
+            <label class="v3-journal-label" for="weekly-eval-lecturer">Giảng viên phụ trách đánh giá:</label>
+            <input type="text" class="v3-input v3-w-full" id="weekly-eval-lecturer" readonly>
+          </div>
+        </div>
+
+        <div class="v3-weekly-field">
+          <label class="v3-journal-label" for="weekly-eval-feedback">Lời nhận xét & Chỉ đạo của GVHD:</label>
+          <textarea class="v3-textarea" rows="2" id="weekly-eval-feedback" placeholder="GVHD nhận xét tiến độ, góp ý code, tài liệu và các điểm cần khắc phục..."></textarea>
+        </div>
+
+        <div class="v3-flex-between v3-mt-6">
+          <div id="weekly-eval-notice" class="v3-text-muted v3-text-12"></div>
+          <button type="button" class="v3-btn v3-btn-primary" id="btn-save-weekly-eval">
+            <i class="fa-solid fa-signature"></i> Lưu Nhận Xét & Duyệt Báo Cáo
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,65 @@
+<style>
+  .loader {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .loader:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    animation: borderAnimation 3s ease infinite;
+  }
+
+  .loader:hover:before {
+    border-color: #007bff;
+  }
+
+  @keyframes borderAnimation {
+
+    0%,
+    100% {
+      clip: rect(0px, 615px, 50px, 0px);
+    }
+
+    25% {
+      clip: rect(0px, 50px, 615px, 0px);
+    }
+
+    50% {
+      clip: rect(461px, 615px, 615px, 0px);
+    }
+
+    75% {
+      clip: rect(0px, 615px, 615px, 461px);
+    }
+  }
+
+  .loader:hover {
+    border: 1px solid #007bff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+  }
+</style>
+
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Manage Posts</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index">Home</a></li>
+      <li class="active">Manage Posts</li>
+    </ol>
+  </div>
+</div>
+<div id="manage_post_container">
+  
+</div>

@@ -1,0 +1,201 @@
+<div class="v3-grid-3-1 v3-cal-layout">
+  <!-- EduEngine-style Calendar Table Card -->
+  <div class="v3-card v3-edu-cal-card">
+    <div class="v3-edu-cal-toolbar">
+      <div class="v3-edu-cal-nav">
+        <button type="button" class="v3-edu-cal-today-btn" id="edu-cal-today">
+          <i class="fa-regular fa-calendar"></i>
+          <span>Hôm nay</span>
+        </button>
+        <div class="v3-edu-cal-arrows" role="group" aria-label="Chuyển kỳ lịch">
+          <button type="button" id="edu-cal-prev" title="Kỳ trước" aria-label="Kỳ trước">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" id="edu-cal-next" title="Kỳ sau" aria-label="Kỳ sau">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+        <div class="v3-edu-cal-range" id="edu-cal-range"></div>
+      </div>
+
+      <div class="v3-edu-cal-right">
+        <div class="v3-edu-cal-switcher" role="tablist" aria-label="Chế độ xem lịch">
+          <button type="button" class="v3-edu-cal-tab active" data-view="week" role="tab" aria-selected="true">
+            <i class="fa-regular fa-calendar"></i>
+            <span>Tuần</span>
+          </button>
+          <button type="button" class="v3-edu-cal-tab" data-view="month" role="tab" aria-selected="false">
+            <i class="fa-regular fa-calendar-days"></i>
+            <span>Tháng</span>
+          </button>
+          <button type="button" class="v3-edu-cal-tab" data-view="list" role="tab" aria-selected="false">
+            <i class="fa-solid fa-list-ul"></i>
+            <span>Danh sách</span>
+          </button>
+        </div>
+
+        <button type="button" class="v3-btn v3-btn-primary v3-btn-sm v3-hidden" id="btn-cal-new-meeting">
+          <i class="fa-solid fa-calendar-plus"></i> Tạo lịch họp
+        </button>
+      </div>
+    </div>
+
+    <div class="v3-edu-cal-body" id="edu-cal-body"></div>
+  </div>
+
+  <!-- Right side events panel -->
+  <div class="v3-card">
+    <div class="v3-card-header v3-cal-events-heading">
+      <div class="v3-card-title"><i class="fa-regular fa-clock v3-text-primary" aria-hidden="true"></i><span title="Mốc Hạn Chót &amp; Lịch Họp">Mốc Hạn Chót &amp; Lịch Họp</span></div>
+      <span class="v3-badge badge-todo" id="cal-count-badge">0 sự kiện</span>
+    </div>
+
+    <div id="calendar-deadlines-list" class="v3-deadlines-list"></div>
+  </div>
+</div>
+
+<!-- Modal Tạo / Chỉnh sửa Lịch Họp -->
+<div class="v3-modal-backdrop v3-hidden" id="cal-meeting-modal">
+  <div class="v3-modal-dialog">
+    <div class="v3-modal-header">
+      <div class="v3-card-title" id="cal-mtg-modal-title">
+        <i class="fa-solid fa-calendar-plus v3-text-primary"></i> Đặt Lịch Họp Tiến Độ
+      </div>
+      <button type="button" class="v3-btn v3-btn-outline v3-btn-xs" id="btn-cal-mtg-close" aria-label="Đóng">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="v3-modal-body">
+      <div class="form-group">
+        <label for="cal-mtg-title">Tiêu đề buổi họp <span class="v3-text-danger">*</span></label>
+        <input type="text" id="cal-mtg-title" placeholder="VD: Họp kiểm tra tiến độ đồ án">
+      </div>
+
+      <div class="v3-grid-2col-equal">
+        <div class="form-group">
+          <label for="cal-mtg-date">Ngày họp <span class="v3-text-danger">*</span></label>
+          <input type="date" id="cal-mtg-date">
+        </div>
+        <div class="form-group">
+          <label for="cal-mtg-scope">Phạm vi áp dụng</label>
+          <select id="cal-mtg-scope" class="v3-select v3-w-full">
+            <option value="all_guided">Tất cả đồ án trong đợt</option>
+            <option value="project">Chọn 1 đồ án cụ thể</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group v3-hidden" id="cal-mtg-project-wrap">
+        <label for="cal-mtg-project">Đồ án áp dụng</label>
+        <select id="cal-mtg-project" class="v3-select v3-w-full"></select>
+      </div>
+
+      <div class="v3-grid-2col-equal">
+        <div class="form-group">
+          <label for="cal-mtg-start">Từ giờ (24h)</label>
+          <input type="text" id="cal-mtg-start" class="v3-cal-time-24h" value="09:00" maxlength="5" inputmode="numeric" list="cal-time-24h-slots" placeholder="HH:MM (vd 08:00)" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label for="cal-mtg-end">Đến giờ (24h)</label>
+          <input type="text" id="cal-mtg-end" class="v3-cal-time-24h" value="10:00" maxlength="5" inputmode="numeric" list="cal-time-24h-slots" placeholder="HH:MM (vd 23:00)" autocomplete="off">
+        </div>
+      </div>
+      <datalist id="cal-time-24h-slots">
+        <option value="07:00"><option value="07:30">
+        <option value="08:00"><option value="08:30">
+        <option value="09:00"><option value="09:30">
+        <option value="10:00"><option value="10:30">
+        <option value="11:00"><option value="11:30">
+        <option value="13:00"><option value="13:30">
+        <option value="14:00"><option value="14:30">
+        <option value="15:00"><option value="15:30">
+        <option value="16:00"><option value="16:30">
+        <option value="17:00"><option value="17:30">
+        <option value="18:00"><option value="18:30">
+        <option value="19:00"><option value="19:30">
+        <option value="20:00"><option value="20:30">
+        <option value="21:00"><option value="21:30">
+        <option value="22:00"><option value="22:30">
+        <option value="23:00"><option value="23:30">
+      </datalist>
+
+      <div class="v3-cal-repeat-row" id="cal-mtg-repeat-box">
+        <div class="v3-grid-2col-equal">
+          <div class="form-group v3-mb-0">
+            <label for="cal-mtg-repeat">Tần suất lặp</label>
+            <select id="cal-mtg-repeat" class="v3-select v3-w-full">
+              <option value="0">Không lặp (chỉ 1 buổi)</option>
+              <option value="1">Mỗi tuần (hàng tuần)</option>
+              <option value="2" selected>Cách 2 tuần / lần</option>
+              <option value="3">Cách 3 tuần / lần</option>
+              <option value="4">Cách 4 tuần / lần</option>
+            </select>
+          </div>
+          <div class="form-group v3-mb-0" id="cal-mtg-count-wrap">
+            <label for="cal-mtg-count">Số buổi lặp</label>
+            <input type="number" id="cal-mtg-count" min="1" max="24" value="6">
+          </div>
+        </div>
+        <label class="v3-cal-check-row" id="cal-mtg-until-term-wrap">
+          <input type="checkbox" id="cal-mtg-until-term">
+          <span>Tự động lặp đến hết đợt đang chọn</span>
+        </label>
+      </div>
+
+      <div class="form-group v3-hidden" id="cal-mtg-status-wrap">
+        <label for="cal-mtg-status">Trạng thái buổi họp</label>
+        <select id="cal-mtg-status" class="v3-select v3-w-full">
+          <option value="scheduled">Đã lên lịch</option>
+          <option value="completed">Đã họp xong</option>
+          <option value="cancelled">Đã hủy buổi này</option>
+        </select>
+      </div>
+
+      <label class="v3-cal-check-row v3-hidden" id="cal-mtg-apply-series-wrap">
+        <input type="checkbox" id="cal-mtg-apply-series">
+        <span>Áp dụng thay đổi tiêu đề/giờ/link/trạng thái cho cả chuỗi lịch họp</span>
+      </label>
+
+      <div class="form-group">
+        <label for="cal-mtg-location">Địa điểm / Link họp online</label>
+        <input type="text" id="cal-mtg-location" placeholder="VD: Phòng P.302 hoặc https://meet.google.com/...">
+      </div>
+
+      <div class="form-group v3-mb-0">
+        <label for="cal-mtg-notes">Nội dung chuẩn bị / Ghi chú</label>
+        <textarea id="cal-mtg-notes" rows="2" placeholder="VD: Sinh viên demo chức năng và báo cáo tiến độ tuần..."></textarea>
+      </div>
+    </div>
+    <div class="v3-modal-footer">
+      <button type="button" class="v3-btn v3-btn-outline" id="btn-cal-mtg-cancel">Hủy</button>
+      <button type="button" class="v3-btn v3-btn-primary" id="btn-cal-mtg-save">
+        <i class="fa-solid fa-check"></i> Lưu lịch họp
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Xem Chi Tiết Lịch Họp -->
+<div class="v3-modal-backdrop v3-hidden" id="cal-meeting-detail-modal">
+  <div class="v3-modal-dialog">
+    <div class="v3-modal-header">
+      <div class="v3-card-title" id="cal-detail-title">Chi tiết buổi họp</div>
+      <button type="button" class="v3-btn v3-btn-outline v3-btn-xs" id="btn-cal-detail-close" aria-label="Đóng">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="v3-modal-body" id="cal-detail-body"></div>
+    <div class="v3-modal-footer" id="cal-detail-footer">
+      <button type="button" class="v3-btn v3-btn-outline-danger v3-hidden" id="btn-cal-detail-del-series">
+        <i class="fa-regular fa-trash-can"></i> Xóa cả chuỗi
+      </button>
+      <button type="button" class="v3-btn v3-btn-outline-danger v3-hidden" id="btn-cal-detail-del">
+        <i class="fa-regular fa-trash-can"></i> Xóa buổi này
+      </button>
+      <button type="button" class="v3-btn v3-btn-primary v3-hidden" id="btn-cal-detail-edit">
+        <i class="fa-regular fa-pen-to-square"></i> Chỉnh sửa
+      </button>
+      <button type="button" class="v3-btn v3-btn-outline" id="btn-cal-detail-ok">Đóng</button>
+    </div>
+  </div>
+</div>

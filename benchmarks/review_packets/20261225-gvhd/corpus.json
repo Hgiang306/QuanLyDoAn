@@ -1,0 +1,4242 @@
+[
+  {
+    "topic_ref": "T0001",
+    "id": "a6ea1268-dede-409d-8a72-1d98e40efaa3",
+    "code": "DATN-001",
+    "name": "Xây dựng hệ thống lưu trữ khối phân tán phi tập trung hiệu năng cao sử dụng kỹ thuật SPDK, RDMA và đồng thuận Raft tối ưu hóa không khóa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0002",
+    "id": "6724765e-d3c8-42cd-9d6a-29ec85ce8825",
+    "code": "DATN-002",
+    "name": "Ứng dụng trí tuệ nhân tạo trong kiểm định chất lượng sản phẩm",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0003",
+    "id": "95dcf52a-641e-4dde-bf94-696f3e867c00",
+    "code": "DATN-003",
+    "name": "Phát hiện bất thường và tấn công mạng trong hệ thống IoT sử dụng học sâu",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0004",
+    "id": "b9c5f7a5-7450-46e8-a1e6-a5db6cfceae7",
+    "code": "DATN-004",
+    "name": "Ứng dụng trí tuệ nhân tạo trong giám sát, vận hành và điều khiển máy in 3D",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0005",
+    "id": "eb9d5192-d033-4cdf-b3e5-2232d2c02c56",
+    "code": "DATN-005",
+    "name": "Ứng dụng trí tuệ nhân tạo và máy bay không người lái (UAV) trong kiểm định chất lượng công trình xây dựng",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0006",
+    "id": "eda6d70d-f883-4564-a6aa-f7dfc8550e04",
+    "code": "DATN-006",
+    "name": "Phát hiện tấn công mạng trong hệ thống công nghiệp dựa trên học máy và phân tích dữ liệu cảm biến",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0007",
+    "id": "a9dc729f-72a4-4a0e-b32c-ac5c39ed6359",
+    "code": "DATN-007",
+    "name": "Ứng dụng học sâu trong phát hiện và chẩn đoán lỗi máy bay không người lái (UAV)",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0008",
+    "id": "649bca90-46d9-4998-a24e-e453551869b1",
+    "code": "DATN-008",
+    "name": "Xây dựng hệ thống phát hiện và chẩn đoán lỗi trong mô hình bồn chứa nước dựa trên quan sát trạng thái",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0009",
+    "id": "2b0bdeec-c1ac-4f2e-a02b-4e5d3bae9776",
+    "code": "DATN-009",
+    "name": "Phát triển hệ thống giám sát và dự báo suy giảm hiệu suất quạt thông gió bằng dữ liệu cảm biến",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0010",
+    "id": "05d70034-3d5d-46f1-8d1d-bf20db132ebf",
+    "code": "DATN-010",
+    "name": "Xây dựng hệ thống phát hiện âm thanh giả mạo tích hợp học sâu",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0011",
+    "id": "cdff7ba5-11ba-4298-ac39-277d459063a1",
+    "code": "DATN-011",
+    "name": "Xây dựng hệ thống gợi ý sản phẩm thời trang bằng phương pháp tìm kiếm ảnh theo nội dung",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0012",
+    "id": "308b8132-e739-4f65-a93f-94a3ed70f839",
+    "code": "DATN-012",
+    "name": "Phát triển mô hình AI nhận diện khuôn mặt để quản lý ra vào trong ký túc xá",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0013",
+    "id": "2e0bac1b-28f0-4607-a617-7c8a2f9d6c90",
+    "code": "DATN-013",
+    "name": "Ứng dụng học máy dự đoán khách hàng rời bỏ dịch vụ viễn thông với lựa chọn đặc trưng và tinh chỉnh siêu tham số",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0014",
+    "id": "fdc35845-c41f-4936-a13a-58b629c856df",
+    "code": "DATN-014",
+    "name": "Nghiên cứu đánh giá hiệu năng của các mô hình học máy trong dự đoán giá cổ phiếu",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0015",
+    "id": "8a776d51-8ebf-48b6-ac5f-09cfbd72082e",
+    "code": "DATN-015",
+    "name": "Phân loại âm thanh môi trường sử dụng học chuyển giao với mô hình YAMNet",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0016",
+    "id": "a6069cd2-e87a-4488-92a2-160ad8a10502",
+    "code": "DATN-016",
+    "name": "Hệ thống Nhận diện - Giám sát Nhân sự & Truy vết Đa Camera Đa phương thức (Multimodal Personnel Monitoring & Open-Text Spatial-Temporal Tracking)",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0017",
+    "id": "ae69335c-47ca-4ea2-b7fa-7c563c4c08d0",
+    "code": "DATN-017",
+    "name": "Nghiên cứu so sánh YOLO và Transformer trong phát hiện bệnh trên hình ảnh lá cây trồng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0018",
+    "id": "7c3fd209-a3f9-47f9-bce1-67ff0a49a269",
+    "code": "DATN-018",
+    "name": "Nghiên cứu so sánh hiệu quả VGG16, MobileNetV2 và EfficientNet trong phân loại ảnh X-quang phổi",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0019",
+    "id": "ba6ce330-970e-4c09-b950-e466a84a81ec",
+    "code": "DATN-019",
+    "name": "Nghiên cứu so sánh các phương pháp xử lý mất cân bằng dữ liệu trong phát hiện gian lận thẻ tín dụng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0020",
+    "id": "10541cd6-026d-4012-9393-d3b4c8edacea",
+    "code": "DATN-020",
+    "name": "Xây dựng hệ thống website quản lý kho hàng hóa sử dụng mã QR.",
+    "description": "Đợt: Đợt 1 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0021",
+    "id": "91312f3d-92e5-43a3-8be1-30741d47fe19",
+    "code": "DATN-021",
+    "name": "Thiết kế và xây dựng ứng dụng web quản lý ký túc xá Trường Đại học Đại Nam (DNU), hỗ trợ phân quyền, điểm danh khuôn mặt và cổng thông tin sinh viên.",
+    "description": "Đợt: Đợt 1 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0022",
+    "id": "cffcccde-577e-4ee1-8655-0649ba396cb2",
+    "code": "DATN-022",
+    "name": "Nghiên cứu so sánh một số kiến trúc học sâu trong nhận diện cảm xúc khuôn mặt",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0023",
+    "id": "511371ff-f97e-4888-843d-9329d4190c01",
+    "code": "DATN-023",
+    "name": "Xây dựng hệ thống quản lý và tối ưu vận hành nhà hàng thông minh tích hợp AI nhận diện món ăn bằng hình ảnh, dự đoán doanh thu.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0024",
+    "id": "86217f38-f46c-4dff-ae73-18d5ea312a24",
+    "code": "DATN-024",
+    "name": "Phát triển ứng dụng điểm danh thông minh tích hợp công nghệ AI nhận diện khuôn mặt",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0025",
+    "id": "352ccf55-5c1d-4c85-b39b-696cfb1539b3",
+    "code": "DATN-025",
+    "name": "Xây dựng hệ thống quản lý và đặt lịch cung cấp dịch vụ dọn dẹp, vệ sinh nhà cửa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0026",
+    "id": "69112bcd-685b-40ec-9318-3cd0baf27b1e",
+    "code": "DATN-026",
+    "name": "Xây dựng hệ thống phát hiện xâm nhập mạng IoT sử dụng học máy",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0027",
+    "id": "0f65441a-8625-434b-a852-717c4cae8c3f",
+    "code": "DATN-027",
+    "name": "Xây dựng hệ thống đặt lịch và quản lý dịch vụ",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0028",
+    "id": "ac6bd7d1-ae0c-4038-9b33-180a7fc130d7",
+    "code": "DATN-028",
+    "name": "Đánh giá hiệu quả của các mô hình Ensemble XGBoost, LightGBM và CatBoost trong phát hiện gian lận thẻ tín dụng",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0029",
+    "id": "b7ac0d10-5b69-48f0-8b74-b3b63fd80e79",
+    "code": "DATN-029",
+    "name": "Nghiên cứu so sánh các mô hình OCR trong nhận dạng hóa đơn",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0030",
+    "id": "5e47179f-f2ec-4df9-b14e-fdd6ecd779e6",
+    "code": "DATN-030",
+    "name": "So sánh hiệu quả của các mô hình học máy trong phát hiện tin tức giả mạo",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0031",
+    "id": "b417466f-6eae-41c6-9fe6-d51603389f2d",
+    "code": "DATN-031",
+    "name": "Nghiên cứu so sánh hiệu năng của Logistic Regression, Random Forest và XGBoost trong phát hiện gian lận thẻ tín dụng",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0032",
+    "id": "90c5b241-4040-49e8-a06d-21ca43046ce4",
+    "code": "DATN-032",
+    "name": "Nghiên cứu đánh giá hiệu năng của các mô hình học máy trong phân tích cảm xúc đánh giá khách sạn",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0033",
+    "id": "8821d0b7-522c-463d-9d7e-a3a508926a2a",
+    "code": "DATN-033",
+    "name": "Xây dựng hệ thống đặt phòng khách sạn tích hợp kỹ thuật RAG",
+    "description": "Đợt: Đợt 2 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0034",
+    "id": "ad2b6ef8-8eb1-4959-a1bd-aaa6d2530fee",
+    "code": "DATN-034",
+    "name": "So sánh hiệu quả các mô hình Ridge, LightGBM và Prophet cho dữ liệu chuỗi thời gian trong dự báo doanh thu bán lẻ",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0035",
+    "id": "4f943636-2591-4bd7-88b2-8d72b152c50b",
+    "code": "DATN-035",
+    "name": "Nền tảng quản lý và đặt lịch dịch vụ tại nhà",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0036",
+    "id": "e8d5670a-6f31-492f-9ffc-2851a5e233c1",
+    "code": "DATN-036",
+    "name": "Xây dựng hệ thống quản lý đặt lịch dịch vụ khám chữa bệnh cho phòng khám tư nhân",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0037",
+    "id": "a5b39834-8f06-4387-9c47-ce3159239ad0",
+    "code": "DATN-037",
+    "name": "Phát triển nền tảng tìm kiếm tài liệu thư viện thông minh tích hợp RAG trong việc tra cứu và giải đáp thông tin cho người dùng",
+    "description": "Đợt: Đợt 2 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0038",
+    "id": "69adbd05-d3ad-4a43-a12b-db64bd94b4d8",
+    "code": "DATN-038",
+    "name": "Xây dựng hệ thống tìm kiếm tài liệu thư viện thông minh với RAG",
+    "description": "Đợt: Đợt 2 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0039",
+    "id": "5e23c5c8-7e94-4aac-9208-a25d9dd41387",
+    "code": "DATN-039",
+    "name": "Nghiên cứu mô hình AI đánh giá bệnh thối nõn cho phần mềm phát hiện bệnh trên cây dứa áp dụng tại Viện IAD",
+    "description": "Đợt: Đợt 2 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0040",
+    "id": "c3bcf7ba-62b9-46b7-8968-b1bfe83f9394",
+    "code": "DATN-040",
+    "name": "Xây dựng hệ thống hỗ trợ sàng lọc nguy cơ rối loạn phổ tự kỷ ở trẻ em",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0041",
+    "id": "4c5a5225-ec74-465d-83ef-1d5004ac20c7",
+    "code": "DATN-041",
+    "name": "Thiết kế, lập trình AI Agent trong lập và điều phối lịch họp doanh nghiệp",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0042",
+    "id": "c119a3fd-be3f-4da2-a21e-b8ece3c49b1c",
+    "code": "DATN-042",
+    "name": "Nghiên cứu và xây dựng hệ thống nhà thông minh thích nghi dựa trên AI và IoT với khả năng học hành vi người dùng và phát hiện bất thường",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0043",
+    "id": "e230884d-6346-4a29-b113-b5a4aa73958f",
+    "code": "DATN-043",
+    "name": "Nghiên cứu và xây dựng hệ thống Digital Twin giám sát trạng thái và quản lý năng lượng cho nhà thông minh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0044",
+    "id": "1a859b11-db47-4701-a946-7bcf0880dddb",
+    "code": "DATN-044",
+    "name": "Xây dựng AI Model phân tích, nhận diện sự bất thường trong nhật ký vận hành nhà máy điện",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0045",
+    "id": "3d2a8969-dd4d-4e32-9697-c2e3c574c8bc",
+    "code": "DATN-045",
+    "name": "Xây dựng hệ thống phát hiện giao dịch hoàn trả bất thường trong chuỗi cửa hàng bán lẻ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0046",
+    "id": "40160308-5dbe-4f00-b5e3-39932aed2d49",
+    "code": "DATN-046",
+    "name": "Nghiên cứu và xây dựng hệ thống Digital Twin giám sát trạng thái và quản lý thiết bị cho nhà thông minh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0047",
+    "id": "98d5644e-224e-42cb-8000-15f493327326",
+    "code": "DATN-047",
+    "name": "Xây dựng nền tảng mạng xã hội chia sẻ và khám phá địa điểm ẩm thực ứng dụng trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0048",
+    "id": "e367d1e0-5eeb-4764-bbcb-76776159eebe",
+    "code": "DATN-048",
+    "name": "Thiết kế, lập trình robot kiểm tra mùi, ứng dụng trong khách sạn",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0049",
+    "id": "ef79e465-da61-4c62-932e-63405f26dcd8",
+    "code": "DATN-049",
+    "name": "Xây dựng module nhận diện loại thức ăn, ứng dụng trong đồ ăn buffet sáng của khách sạn",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0050",
+    "id": "6290c3d2-7a1a-4f92-b4ae-f5d0703df678",
+    "code": "DATN-050",
+    "name": "Xây dựng hệ thống nhận diện biểu cảm khuôn mặt của trẻ em",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0051",
+    "id": "00a5643b-e1e8-4d25-8849-0089a91d86e3",
+    "code": "DATN-051",
+    "name": "Thiết kế và lập trình tác tử AI phát hiện rủi ro qua hệ thống nhắn tin nội bộ của doanh nghiệp",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0052",
+    "id": "aff78d80-576a-4bc4-9946-73c12ab2579c",
+    "code": "DATN-052",
+    "name": "Xây dựng AI Model trong đánh giá định kỳ chất lượng nhân sự của doanh nghiệp",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0053",
+    "id": "3f297f10-7473-450a-9d04-a922e8cea9fa",
+    "code": "DATN-053",
+    "name": "Thiết kế, lập trình drone tự động nhận diện diễn biến bất thường của loại cây",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0054",
+    "id": "60c727de-7aaa-4a5f-ae11-29d92519c2b0",
+    "code": "DATN-054",
+    "name": "Xây dựng module phần mềm nhật ký sử dụng chế phẩm sinh học, ứng dụng cho nông hộ HTX Vạn Thắng",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0055",
+    "id": "a1e239c1-60e8-425c-92dc-05c94bae8bbd",
+    "code": "DATN-055",
+    "name": "Thiết kế, lập trình drone trong xua đuổi súc vật trong nông trại",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0056",
+    "id": "0d3d5431-6e71-4018-8dbf-4e6bc3b238da",
+    "code": "DATN-056",
+    "name": "Xây dựng module lưu chuyển văn bản có ký điện tử sử dụng eKYC áp dụng cho doanh nghiệp",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0057",
+    "id": "9ce0a41c-9114-4e57-8faa-9a8d59e4f336",
+    "code": "DATN-057",
+    "name": "Thiết kế, lập trình robot đánh giá ô nhiễm tiếng ồn môi trường",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0058",
+    "id": "91338f61-b0d2-4035-bbf4-54d507ca1840",
+    "code": "DATN-058",
+    "name": "Thiết kế, lập trình AI Agent trong điều hành hệ thống xe ô tô của doanh nghiệp",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0059",
+    "id": "480ac4bd-5c63-4f67-b088-8e1546b7d2e4",
+    "code": "DATN-059",
+    "name": "Thiết kế, lập trình drone tự động tuần tra nông trại",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0060",
+    "id": "92d38ef4-66bc-4355-820e-651be6cc10e6",
+    "code": "DATN-060",
+    "name": "Xây dựng hệ thống POS quản lý chuỗi cửa hàng và phân tích doanh thu",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0061",
+    "id": "b3345a7d-f1c0-483d-ae00-e8c663374b9b",
+    "code": "DATN-061",
+    "name": "Ứng dụng mô hình ARIMA cho dữ liệu chuỗi thời gian trong dự đoán doanh số bán lẻ",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0062",
+    "id": "660c76bf-508f-44c8-9fa1-16c74828e75d",
+    "code": "DATN-062",
+    "name": "Xây dựng Back-End cho phần mềm phát hiện bệnh trên cây dứa áp dụng tại Viện IAD",
+    "description": "Đợt: Đợt 2 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0063",
+    "id": "b9fb3565-1835-48de-8dce-692f42a5c78f",
+    "code": "DATN-063",
+    "name": "Xây dựng Front-End, Mobile App cho phần mềm phát hiện bệnh trên cây dứa áp dụng tại Viện IAD",
+    "description": "Đợt: Đợt 2 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0064",
+    "id": "4d32cea4-510f-4bf8-83bb-080b74b4dd08",
+    "code": "DATN-064",
+    "name": "Xây dựng trợ giảng AI cho học phần Xác suất và Thống kê",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0065",
+    "id": "4259929c-b55b-41d2-a61f-3156e2a1cca9",
+    "code": "DATN-065",
+    "name": "Xây dựng nền tảng quản lý và cấp phát thiết bị tự động cho trường ĐH Đại Nam dựa trên Smart Locker và IoT",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0066",
+    "id": "d36d5953-21f4-49eb-8d87-975610a3db86",
+    "code": "DATN-066",
+    "name": "Xây dựng ứng dụng kết nối mua bán ô tô đã qua sử dụng tích hợp AI gợi ý thông minh và định giá tự động",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0067",
+    "id": "3f8e16e0-523f-447d-8276-68cc47f2f2eb",
+    "code": "DATN-067",
+    "name": "Xây dựng AI Agent cục bộ hỗ trợ cá nhân hóa và tự động hóa công việc trên máy tính cá nhân",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0068",
+    "id": "d58194f1-9c1c-4ca4-aa1d-b08a7763f288",
+    "code": "DATN-068",
+    "name": "Nghiên cứu phương pháp lựa chọn đặc trưng ổn định trên nhiều tập dữ liệu: Ứng dụng trong dự báo kết quả học tập",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0069",
+    "id": "df8904f0-efd5-437d-834f-a94f9b38c42d",
+    "code": "DATN-069",
+    "name": "Nghiên cứu kết hợp dữ liệu bảng và dữ liệu văn bản trong mô hình học máy: Ứng dụng trong phân tích kết quả và phản hồi học tập của sinh viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0070",
+    "id": "c202161b-8fd8-447e-a133-fe4fb84f54bb",
+    "code": "DATN-070",
+    "name": "Xây dựng trợ lý số hướng dẫn người cao tuổi sử dụng điện thoại thông minh và các dịch vụ trực tuyến",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0071",
+    "id": "1396d312-6ff7-45df-bf42-e49d500de4f0",
+    "code": "DATN-071",
+    "name": "Nghiên cứu phương pháp Data-Centric AI nhằm nâng cao hiệu quả mô hình học máy: Ứng dụng trong dự báo kết quả học tập",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0072",
+    "id": "84efbbdd-36b9-4cae-9b3e-d506ab6c59dc",
+    "code": "DATN-072",
+    "name": "Xây dựng hệ thống AI hỗ trợ phát hiện lỗ hổng kiến thức và gợi ý nội dung ôn tập cho học sinh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0073",
+    "id": "5f9bed56-836c-4c2a-845e-9a6bc0bb1b87",
+    "code": "DATN-073",
+    "name": "Xây dựng AI Agent cục bộ hỗ trợ bảo vệ dữ liệu cá nhân và phát hiện hành vi rủi ro trên máy tính",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0074",
+    "id": "84120480-591e-4cd0-838e-3c89d9639496",
+    "code": "DATN-074",
+    "name": "Xây dựng nền tảng kết nối người cao tuổi với gia đình và người chăm sóc",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0075",
+    "id": "1ac96e77-5be8-4a99-83cb-3255335602df",
+    "code": "DATN-075",
+    "name": "Xây dựng trợ lý AI cục bộ hỗ trợ quản lý và khai thác kho tri thức cá nhân",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0076",
+    "id": "0e4bc208-3b7b-4bbe-978f-c68d46c2865c",
+    "code": "DATN-076",
+    "name": "Xây dựng trợ giảng thông minh hỗ trợ học Toán rời rạc",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0077",
+    "id": "18df2f87-00ab-424b-86fc-4189a871e5b4",
+    "code": "DATN-077",
+    "name": "Xây dựng trợ lý AI bằng giọng nói hỗ trợ người cao tuổi trong sinh hoạt hằng ngày",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0078",
+    "id": "1d7ff62e-26d1-4328-a156-24581cf60b54",
+    "code": "DATN-078",
+    "name": "Xây dựng hệ thống quản lý và kinh doanh nội thất trực tuyến tích hợp trí tuệ nhân tạo hỗ trợ tư vấn và cá nhân hóa trải nghiệm mua sắm",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0079",
+    "id": "cee87060-ef75-4d1a-a93e-7291bffc28d9",
+    "code": "DATN-079",
+    "name": "Xây dựng hệ thống sinh và đánh giá bài tập Toán rời rạc có hỗ trợ AI",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0080",
+    "id": "52d70ab7-27ba-4043-976d-001ac50dbd5f",
+    "code": "DATN-080",
+    "name": "Xây dựng hệ thống quản lý bán hàng, kho hàng tích hợp quét hoá đơn OCR và Chatbox AI giúp tính lợi nhuận và thuế ước tính",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0081",
+    "id": "943f0588-3a6e-4cca-a9ea-93487a75b816",
+    "code": "DATN-081",
+    "name": "Xây dựng trợ giảng AI cho học tập theo mô hình lớp học đảo ngược",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0082",
+    "id": "b50ab21d-5dfa-4f14-8663-4a55f47fdd2a",
+    "code": "DATN-082",
+    "name": "Xây dựng ứng dụng luyện trí nhớ và duy trì hoạt động nhận thức cho người cao tuổi có hỗ trợ AI",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0083",
+    "id": "2b4f6ea2-fa51-4d32-9dd5-5817f3dd6385",
+    "code": "DATN-083",
+    "name": "Xây dựng hệ thống AI hỗ trợ phát hiện và cảnh báo lừa đảo trực tuyến cho người cao tuổi",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0084",
+    "id": "5613248c-4f81-4f6f-9e60-036a33b0b37d",
+    "code": "DATN-084",
+    "name": "Xây dựng hệ thống hỗ trợ giải và kiểm tra bài tập Logic bằng AI",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0085",
+    "id": "a273ab3c-00f9-46ac-8a9a-e0ee3afbb870",
+    "code": "DATN-085",
+    "name": "Xây dựng nền tảng luyện tập thích ứng theo năng lực học sinh có hỗ trợ AI",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0086",
+    "id": "c22dcdd4-153d-4fcf-b862-2ce654c7b6ae",
+    "code": "DATN-086",
+    "name": "Xây dựng trợ lý học tập thông minh cá nhân hóa lộ trình học cho học sinh",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0087",
+    "id": "3e77c968-9e70-4ec7-add4-6a87dbd1bec6",
+    "code": "DATN-087",
+    "name": "Hệ thống hỗ trợ sinh viên tìm việc tích hợp AI Xây dựng hệ thống hỗ trợ sinh viên tìm việc ứng dụng AI trong phân tích CV và đối sánh tuyển dụng",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0088",
+    "id": "5e89f20a-135a-422b-a1fc-f998f05ba210",
+    "code": "DATN-088",
+    "name": "Xây dựng hệ thống quản lý chi tiêu cá nhân và hóa đơn thông minh tích hợp công nghệ nhận diện chữ viết (OCR) và Chatbot AI tư vấn tài chính",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0089",
+    "id": "9464cd74-7ddd-4be0-b48d-dac5ea140747",
+    "code": "DATN-089",
+    "name": "Xây dựng AI Agent cá nhân hóa hỗ trợ tự động hóa công việc trên máy tính cá nhân trong môi trường ngoại tuyến",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Duy Khương",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0090",
+    "id": "fbd4f2c8-1430-4e5e-be0f-6ca630e54071",
+    "code": "DATN-090",
+    "name": "Chia sẻ chi phí đi chung xe: Mô hình thương lượng Nash",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0091",
+    "id": "4452dce4-71c9-4b65-b796-50439faf859e",
+    "code": "DATN-091",
+    "name": "Bài toán định tuyến giao hàng và cân bằng tải giữa các tài xế",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0092",
+    "id": "0c1b1676-38ad-4734-9949-9b2b5aec03b4",
+    "code": "DATN-092",
+    "name": "Xây dựng hệ thống trợ lý cố vấn học tập cá nhân hóa cho sinh viên Khoa Công nghệ Thông tin, Trường Đại học Đại Nam dựa trên AI Agent và RAG",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0093",
+    "id": "d4df31ca-387b-41ed-b7ca-ae9b1f8e135b",
+    "code": "DATN-093",
+    "name": "Cân bằng phân bổ tài nguyên áp dụng trong dịch vụ chăm sóc sức khoẻ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0094",
+    "id": "9446a4ce-b8b3-4989-bdcd-bd6262955e43",
+    "code": "DATN-094",
+    "name": "Xây dựng hệ thống quản lý hồ sơ sinh viên tích hợp trí tuệ nhân tạo hỗ trợ số hóa và tra cứu thông tin",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0095",
+    "id": "040d97e9-f624-4818-ad9a-133291bfa119",
+    "code": "DATN-095",
+    "name": "Nghiên cứu giải pháp cho hệ thống cảnh báo bất thường qua tín hiệu điện tâm đồ sử dụng thiết bị đeo và mạng điện toán biên",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0096",
+    "id": "6bd15272-d826-4a42-9d4c-546fcca02aee",
+    "code": "DATN-096",
+    "name": "Tối ưu danh mục đầu tư trên thị trường chứng khoán Việt Nam",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0097",
+    "id": "aae28097-d1ca-48ff-9de6-32151c11b7fe",
+    "code": "DATN-097",
+    "name": "So sánh thuật toán ước lượng chuyển động camera từ hai khung hình",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0098",
+    "id": "84d0ec25-e96b-44d1-94e8-060482131feb",
+    "code": "DATN-098",
+    "name": "Phát hiện bất thường với đặc trưng DINOv2",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0099",
+    "id": "615cdeed-b046-4b28-a65b-265fa6d9419f",
+    "code": "DATN-099",
+    "name": "Drone bay khảo sát khu vực theo lưới",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0100",
+    "id": "fa6397c6-705e-4bd6-b043-1ddd8b5396fc",
+    "code": "DATN-100",
+    "name": "MCP server cho phép trợ lý AI truy vấn dữ liệu xe tự hành",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0101",
+    "id": "b8bf057b-ce4e-49bd-9673-b1bda62a6288",
+    "code": "DATN-101",
+    "name": "Phân loại biển báo giao thông Việt Nam",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0102",
+    "id": "edf6ba1d-9e45-41eb-95e7-928f38e2d11f",
+    "code": "DATN-102",
+    "name": "Xây dựng game phiêu lưu 3D giáo dục lịch sử Việt Nam tích hợp trí tuệ nhân tạo hỗ trợ học tập.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0103",
+    "id": "88656ac1-3893-4cf8-9d2c-bc3a375be06b",
+    "code": "DATN-103",
+    "name": "Xây dựng hệ thống quản lý server và tài khoản người dùng cho phòng Lab AIoT Khoa Công nghệ thông tin, Trường Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0104",
+    "id": "23f53d57-81af-40bf-8404-09934f229a73",
+    "code": "DATN-104",
+    "name": "Xây dựng hệ thống CRM quản lý hồ sơ thí sinh tại Phòng Tuyển sinh - Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0105",
+    "id": "4b0e8ab4-90c7-469d-b3d1-b70c9d6ed7ab",
+    "code": "DATN-105",
+    "name": "Phát triển game thẻ bài chiến thuật chiến đấu tái hiện lại sự kiện lịch sử ngày 30/4/1975",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0106",
+    "id": "45c5ff4f-816f-47d2-85a8-110a8959a671",
+    "code": "DATN-106",
+    "name": "Hệ thống tạo biên bản cuộc họp tự động dựa trên nhận diện và phân tách người nói tích hợp mô hình ngôn ngữ lớn",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0107",
+    "id": "c9263cc5-2b7e-4ae6-ae28-1fda5d367bae",
+    "code": "DATN-107",
+    "name": "Xây dựng hệ thống gợi ý phong cách nội thất dựa trên hình ảnh không gian và sở thích người dùng.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0108",
+    "id": "80b33759-e655-40e7-9ab5-72b9e096b549",
+    "code": "DATN-108",
+    "name": "Xây dựng game tương tác tái hiện 81 ngày đêm bảo vệ Thành cổ Quảng Trị năm 1972",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0109",
+    "id": "c009385a-954c-4c99-8b31-1dd38ab22d77",
+    "code": "DATN-109",
+    "name": "Xây dựng hệ thống thống kê, phân tích và theo dõi tỷ lệ sinh viên thi lại, học lại theo học kỳ và năm học tại Khoa Công nghệ thông tin - Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0110",
+    "id": "eceeac13-8795-486d-9962-120e1dbb6811",
+    "code": "DATN-110",
+    "name": "Xây dựng hệ thống phân tích và đánh giá hoạt động thể chất bằng thị giác máy tính.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0111",
+    "id": "b95a081e-096a-4ebf-8fe4-a011b0d75643",
+    "code": "DATN-111",
+    "name": "Xây dựng ứng dụng CRM trên nền tảng di động hỗ trợ quản lý và chăm sóc khách hàng.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0112",
+    "id": "5bded029-7a79-44f9-a3f7-3e4b3c20f7e4",
+    "code": "DATN-112",
+    "name": "Nghiên cứu mô hình đa phương thức phát hiện buồn ngủ và giảm chú ý của tài xế, tích hợp chức năng hỗ trợ ADAS",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0113",
+    "id": "c8a49c05-4009-4b9a-aec6-4078e2b8212d",
+    "code": "DATN-113",
+    "name": "Hệ thống đa phương thức nhận diện trạng thái tâm lý–cảm xúc và đề xuất hỗ trợ cá nhân hóa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0114",
+    "id": "a728a655-276e-4589-aef1-7f1d00f1fbf0",
+    "code": "DATN-114",
+    "name": "Nghiên cứu, thiết kế và phát triển hệ thống xe tự hành AIoT sử dụng thị giác máy tính cho định vị và lập bản đồ môi trường",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0115",
+    "id": "4df1d76c-46a5-4003-8399-6eec2aa00efc",
+    "code": "DATN-115",
+    "name": "Xây dựng hệ thống hỗ trợ tự động lập và tối ưu thời khóa biểu cho Phòng Quản lý Đào tạo – Trường Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0116",
+    "id": "5cfc2e64-4dd5-4f77-b3e7-60306686f1f5",
+    "code": "DATN-116",
+    "name": "Ước lượng nhịp tim và mô phỏng quả tim từ video khuôn mặt sử dụng mô hình học sâu",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0117",
+    "id": "99a90f67-73ff-428a-b63b-3448e0af528e",
+    "code": "DATN-117",
+    "name": "Nhận dạng cử chỉ tay phục vụ điều khiển thiết bị hỗ trợ chăm sóc bệnh nhân trong phòng bệnh thông minh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0118",
+    "id": "89c5bc18-3e24-4034-878d-eed004ff830f",
+    "code": "DATN-118",
+    "name": "Xây dựng hệ thống gợi ý phụ kiện thời trang dựa trên nhận diện trang phục và phong cách người dùng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0119",
+    "id": "32c5150b-2dbc-46ae-8915-b959df7a7a21",
+    "code": "DATN-119",
+    "name": "Xây dựng hệ thống thống kê, phân tích và theo dõi biến động sinh viên theo tháng, học kỳ và năm học tại Khoa Công nghệ thông tin - Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0120",
+    "id": "c659c031-9470-440d-87ba-bbdd6031fea1",
+    "code": "DATN-120",
+    "name": "Phân tích hành vi và mức độ tương tác học tập của sinh viên hướng tới hệ thống lớp học thông minh dựa trên dữ liệu video",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0121",
+    "id": "547765cb-9950-4601-ac5b-ae8456837a15",
+    "code": "DATN-121",
+    "name": "Nhận dạng hành vi bạo lực học đường bằng mô hình ngôn ngữ-thị giác kết hợp hệ thống cảnh báo thông minh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0122",
+    "id": "80af7469-7ec8-4708-bb5e-61e83b898a66",
+    "code": "DATN-122",
+    "name": "Xây dựng hệ thống quản lý, giám sát và theo dõi thiết bị trong phòng Lab AIoT Khoa Công nghệ thông tin, Trường Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0123",
+    "id": "c93fcb6f-6efe-41d5-a03b-83cafca1af87",
+    "code": "DATN-123",
+    "name": "Xây dựng hệ thống phát hiện hoạt động bất thường của con người bằng mô hình hợp nhất đa phương thức từ thiết bị đeo tay và camera",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0124",
+    "id": "42042102-0f50-410f-a26e-fa028d36a130",
+    "code": "DATN-124",
+    "name": "Xây dựng hệ thống khảo sát nhu cầu học tập và hỗ trợ lập kế hoạch mở lớp học phần",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0125",
+    "id": "4d560e33-7289-47fd-8414-b988fa1eb2c1",
+    "code": "DATN-125",
+    "name": "Phát triển hệ thống phân tích video thông minh hỗ trợ đánh giá hành vi trong phòng thi.",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0126",
+    "id": "a7afdfc7-9395-426a-b913-3ce33142c28c",
+    "code": "DATN-126",
+    "name": "Phát triển hệ thống tái tạo và trực quan hóa mô hình 3D dựa trên ảnh đa góc nhìn.",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0127",
+    "id": "f7b927d8-a5d1-4c77-ad46-28903b8de4f3",
+    "code": "DATN-127",
+    "name": "Nghiên cứu và xây dựng hệ thống đặt vé trực tuyến với cơ chế xử lý đồng thời và chịu tải cao",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0128",
+    "id": "67f0ac5d-c4f5-46c9-9143-df3744ad3403",
+    "code": "DATN-128",
+    "name": "Nghiên cứu và xây dựng hệ thống quản lý kho hàng tích hợp trí tuệ nhân tạo hỗ trợ dự báo nhu cầu và gợi ý nhập hàng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0129",
+    "id": "d9ea7057-77d0-4319-b685-50ab357f573b",
+    "code": "DATN-129",
+    "name": "Nghiên cứu và xây dựng ứng dụng nghe nhạc trực tuyến hỗ trợ nghe cùng nhau đồng bộ thời gian thực và gợi ý bài hát cá nhân hóa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0130",
+    "id": "5cffdd43-e6c9-4c27-926b-463fef0de6fc",
+    "code": "DATN-130",
+    "name": "Xây dựng hệ thống tuyển dụng thông minh ứng dụng trí tuệ nhân tạo trong phân tích hồ sơ ứng viên và hỗ trợ tuyển dụng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0131",
+    "id": "91068ff4-622f-45f8-8c8f-e0261bae4341",
+    "code": "DATN-131",
+    "name": "Nghiên cứu và phát triển game sinh tồn 2.5D trực tuyến nhiều người chơi",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0132",
+    "id": "13797922-4e0e-4127-af3b-4d3be3f84088",
+    "code": "DATN-132",
+    "name": "Nghiên cứu và xây dựng nền tảng quản lý dữ liệu khách hàng và tự động hoá tiếp thị đa kênh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0133",
+    "id": "da3393e0-932f-4c41-bffb-2e1d441d8aa7",
+    "code": "DATN-133",
+    "name": "Nghiên cứu và xây dựng hệ thống trắc nghiệm thích ứng cá nhân hóa theo năng lực người học tích hợp AI Agent",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0134",
+    "id": "bb6afa1f-522d-471a-a25b-95db15136843",
+    "code": "DATN-134",
+    "name": "Nghiên cứu và xây dựng game chiến thuật đối kháng trực tuyến nhiều người chơi ứng dụng kỹ thuật đồng bộ thời gian thực trên nền tảng Unity",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0135",
+    "id": "dbf263cf-4524-4d94-875e-6e0c8b7dfa05",
+    "code": "DATN-135",
+    "name": "Nghiên cứu và xây dựng ứng dụng di động luyện thi TOEIC và IELTS tích hợp trí tuệ nhân tạo hỗ trợ cá nhân hóa lộ trình học và đánh giá kỹ năng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0136",
+    "id": "435f5383-bb3f-4718-a6bd-fd6426226095",
+    "code": "DATN-136",
+    "name": "Xây dựng hệ thống quản lý bán hàng và đơn hàng tích hợp trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0137",
+    "id": "6ea456d9-dec3-4727-9bc3-d57f9be8e743",
+    "code": "DATN-137",
+    "name": "Nghiên cứu và xây dựng hệ thống giám sát và quản lý xe buýt đưa đón học sinh theo thời gian thực dựa trên định vị GPS",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0138",
+    "id": "89e129fd-4072-4019-a575-4d23570ebf99",
+    "code": "DATN-138",
+    "name": "Xây dựng hệ thống phân tích và trực quan hóa dữ liệu bán hàng – tồn kho ứng dụng trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0139",
+    "id": "24657de7-c1e0-40d5-b157-b8574b03b026",
+    "code": "DATN-139",
+    "name": "Nghiên cứu và xây dựng game sinh tồn 2D ứng dụng thuật toán tìm đường đi ngắn nhất cho NPC",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0140",
+    "id": "546a6278-8faa-4240-8746-9ba3a5f14ac9",
+    "code": "DATN-140",
+    "name": "Nghiên cứu và xây dựng hệ thống giám sát và quản lý tập trung máy tính trong doanh nghiệp tích hợp điều khiển từ xa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0141",
+    "id": "7c21b1ea-41b5-4974-b718-8819144047cd",
+    "code": "DATN-141",
+    "name": "Xây dựng nền tảng quản lý hồ sơ năng lực và kết nối nghề nghiệp tích hợp AI hỗ trợ phân tích hồ sơ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0142",
+    "id": "b90a411a-4c77-4746-8a89-ea079811879a",
+    "code": "DATN-142",
+    "name": "Xây dựng hệ thống mạng xã hội chia sẻ video ngắn tích hợp trí tuệ nhân tạo phục vụ học tập và giao lưu trong lĩnh vực nghệ thuật",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0143",
+    "id": "85ba4dd0-0036-4d1d-9620-7014b5751daf",
+    "code": "DATN-143",
+    "name": "Nghiên cứu ứng dụng thuật toán BSP, Flood Fill và A* trong phát triển Game 2D Top-down thể loại Extraction Survival",
+    "description": "Đợt: Đợt 2 | GVHD 2: ThS. Nguyễn Duy Khương | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0144",
+    "id": "e7535747-e5fc-4c12-bcc4-045c69cd7cba",
+    "code": "DATN-144",
+    "name": "Nghiên cứu và xây dựng hệ thống quản lý thư viện số tích hợp tìm kiếm, lưu trữ và đọc tài liệu trực tuyến.",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0145",
+    "id": "e9f33e8d-f758-41d0-93cc-8dbc268447b7",
+    "code": "DATN-145",
+    "name": "Thiết kế game 2d theo hướng giải đố",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0146",
+    "id": "ba5500fb-7f02-46e8-b11d-6f85cac7b6af",
+    "code": "DATN-146",
+    "name": "Xây dựng hệ thống tìm kiếm và gợi ý sản phẩm nội thất tương tự dựa trên hình ảnh.",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0147",
+    "id": "5e6297fe-c6bb-44ce-bab5-e7b9a772b0d4",
+    "code": "DATN-147",
+    "name": "Xây dựng hệ thống dự báo doanh số bán lẻ theo cửa hàng và nhóm sản phẩm",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0148",
+    "id": "e078538e-1d1a-425b-92a1-b88ac03fb73a",
+    "code": "DATN-148",
+    "name": "Nghiên cứu và xây dựng hệ thống lưu trữ thông tin hỗ trợ đa nền tảng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0149",
+    "id": "36f1d2ef-d263-4e3f-8cd4-b4ff42c50adc",
+    "code": "DATN-149",
+    "name": "Xây dựng hệ thống so sánh mô hình dự đoán mở thẻ tín dụng hồi cứu và dự đoán trong 60 ngày tới",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0150",
+    "id": "a1f4cac6-33e6-4ae2-b34b-82616ebf9bd6",
+    "code": "DATN-150",
+    "name": "Nghiên cứu và phát triển phần mềm hỗ trợ dạy học thông minh cho thầy cô giáo",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0151",
+    "id": "b2414496-a693-4d2e-8708-2904fbba8836",
+    "code": "DATN-151",
+    "name": "Xây dựng hệ thống xếp hạng khách hàng có khả năng mở thẻ tín dụng trong 60 ngày bằng học máy",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0152",
+    "id": "9bf7294a-22d9-4713-8855-2cd4b2b139ee",
+    "code": "DATN-152",
+    "name": "Xây dựng hệ thống gợi ý sản phẩm ngân hàng tiếp theo dựa trên lịch sử sử dụng sản phẩm của khách hàng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0153",
+    "id": "61fb8b0d-f737-4838-9dec-6ede093c577c",
+    "code": "DATN-153",
+    "name": "Xây dựng hệ thống nhận diện bệnh cây lúa từ hình ảnh triển khai trên thiết bị AI tại biên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0154",
+    "id": "708f9884-7585-496a-95bd-37e2f66f5663",
+    "code": "DATN-154",
+    "name": "Xây dựng hệ thống dự đoán mức độ hài lòng của khách hàng từ dữ liệu đơn hàng và giao hàng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0155",
+    "id": "49c9b610-c6c0-481a-9be9-9e8a3e863149",
+    "code": "DATN-155",
+    "name": "Xây dựng hệ thống dự đoán khoảng thời gian di chuyển của taxi theo thời điểm và vị trí đón, trả khách",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0156",
+    "id": "597d4ad9-cb6e-4802-9865-bc7bd11e85fb",
+    "code": "DATN-156",
+    "name": "Xây dựng hệ thống cảnh báo sớm nguy cơ giao hàng trễ trong thương mại điện tử",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0157",
+    "id": "7250a036-8e27-4f6e-a8eb-98cd157b95f0",
+    "code": "DATN-157",
+    "name": "Xây dựng hệ thống xếp hạng giao dịch nghi gian lận theo năng lực rà soát giới hạn",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0158",
+    "id": "3e865db8-4ae3-4c23-a36f-c0f5842d721b",
+    "code": "DATN-158",
+    "name": "Xây dựng hệ thống dự đoán khả năng trả lời đúng câu hỏi tiếp theo từ lịch sử luyện tập của người học",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0159",
+    "id": "cf27d372-ed5a-473d-b07a-c63922664d00",
+    "code": "DATN-159",
+    "name": "Nghiên cứu phương pháp lựa chọn đặc trưng ổn định để dự đoán kết quả thi HSA",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0160",
+    "id": "2b52ce78-b988-4ef4-b257-006b6cbd3d2b",
+    "code": "DATN-160",
+    "name": "Xây dựng hệ thống phân khúc khách hàng ngân hàng theo thời gian và giải thích sự chuyển dịch giữa các phân khúc",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0161",
+    "id": "1b4926fd-5bcd-48be-9068-e0f07c1207e4",
+    "code": "DATN-161",
+    "name": "Nghiên cứu và xây dựng hệ thống mô phỏng gợi ý tuần tự sản phẩm ngân hàng bằng học tăng cường",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0162",
+    "id": "5e7f6c47-db9a-409f-8abd-d82e70cac109",
+    "code": "DATN-162",
+    "name": "Xây dựng hệ thống dự đoán rủi ro không trả được nợ có hiệu chuẩn xác suất và giải thích kết quả",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0163",
+    "id": "0c46ae60-fa25-4597-9f2c-236592b18f6d",
+    "code": "DATN-163",
+    "name": "Xây dựng hệ thống phân tích mối liên hệ giữa khuyến mại và doanh số bán lẻ theo cửa hàng, nhóm sản phẩm",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0164",
+    "id": "edc12a83-4dbc-4e31-a261-ce19d45ba00d",
+    "code": "DATN-164",
+    "name": "Nghiên cứu giải pháp cho hệ thống cảnh báo té ngã thời gian thực dành cho người già sử dụng thiết bị đeo và mạng điện toán biên (Edge computing)",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0165",
+    "id": "06dce51d-8c0d-41e1-bd09-f0be9c79e6f5",
+    "code": "DATN-165",
+    "name": "Phân tích, thiết kế và xây dựng hệ thống quản lý hoạt động kinh doanh và điều phối dịch vụ cho Studio chụp ảnh, quay phim",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0166",
+    "id": "bd9680d9-54e2-4484-baeb-775da01837b1",
+    "code": "DATN-166",
+    "name": "Ứng dụng bộ lọc Kalman mở rộng trong ước lượng trạng thái sạc (SOC) của pin Lithium-Ion",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0167",
+    "id": "cacbe101-af3e-4e17-9240-627644ee4c1f",
+    "code": "DATN-167",
+    "name": "Xây dựng hệ thống ước lượng và giám sát trạng thái sạc (SOC) của pin Lithium-Ion",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0168",
+    "id": "9c7f3081-30da-44b3-b00f-1cdcb9f8204c",
+    "code": "DATN-168",
+    "name": "Xây dựng hệ thống lập kế hoạch thực đơn và tối ưu hóa dinh dưỡng, ngân sách, nguyên liệu cho hộ gia đình sử dụng trí tuệ nhân tạo.",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0169",
+    "id": "674c1c7d-3775-4959-97b9-3b8ccea643b6",
+    "code": "DATN-169",
+    "name": "Xây dựng nền tảng đặt dịch vụ tổ chức tiệc cưới, sự kiện tích hợp AI gợi ý gói dịch vụ theo ngân sách",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0170",
+    "id": "0b9af3a4-613c-4711-b1a5-c7f6c0df8b42",
+    "code": "DATN-170",
+    "name": "Xây dựng nền tảng kết nối gia sư và học viên tích hợp AI ghép cặp phù hợp theo môn học, lịch rảnh, khu vực",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0171",
+    "id": "a0926057-cc45-4449-b080-f6bbfcaa1778",
+    "code": "DATN-171",
+    "name": "Xây dựng hệ thống đấu giá trực tuyến thời gian thực, tích hợp phát hiện hành vi đấu giá gian lận",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0172",
+    "id": "4a723878-7a97-4c59-b971-22238808041d",
+    "code": "DATN-172",
+    "name": "Xây dựng hệ thống quản lý chung cư thông minh: thu phí dịch vụ, tiếp nhận phản ánh và chatbot hỗ trợ cư dân",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0173",
+    "id": "d57e6ca1-14c1-4024-a362-4d7e1681bc7c",
+    "code": "DATN-173",
+    "name": "Xây dựng hệ thống bán vé sự kiện, concert trực tuyến với vé điện tử QR và gợi ý sự kiện theo sở thích",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0174",
+    "id": "6e0378ee-0281-4c26-96f5-c1079072d99e",
+    "code": "DATN-174",
+    "name": "Xây dựng sàn thương mại điện tử nông sản kết nối trực tiếp nông dân, tích hợp truy xuất nguồn gốc bằng mã QR",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0175",
+    "id": "92daddbc-f1e5-495c-9805-a4978cf36ad5",
+    "code": "DATN-175",
+    "name": "Xây dựng hệ thống quản lý gara ô tô, xe máy: đặt lịch bảo dưỡng, quản lý phụ tùng và AI chẩn đoán lỗi sơ bộ qua mô tả triệu chứng",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0176",
+    "id": "d2fa3433-b29d-4767-80e4-6d59cd8ab2c4",
+    "code": "DATN-176",
+    "name": "Xây dựng hệ thống quản lý câu lạc bộ và hoạt động ngoại khóa sinh viên, tích hợp điểm rèn luyện",
+    "description": "Đợt: Đợt 2 | GVHD 2: Lương Đức Mạnh | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0177",
+    "id": "96e456fb-5af3-4ed7-8673-b42790f0baa4",
+    "code": "DATN-177",
+    "name": "Xây dựng ứng dụng nghe sách nói và podcast tích hợp gợi ý cá nhân hóa và AI tóm tắt nội dung",
+    "description": "Đợt: Đợt 2 | GVHD 2: Lương Đức Mạnh | Loại GV: Thỉnh giảng",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0178",
+    "id": "7d470e5e-a0e0-419c-9f44-906b99f83e99",
+    "code": "DATN-178",
+    "name": "Hệ thống quản lý khóa học trực tuyến tích hợp AI hỗ trợ phân tích kết quả, gợi ý lộ trình học tập và quản lý tương tác",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0179",
+    "id": "a8f6248f-5830-4264-ae54-3a8d4bdb5f61",
+    "code": "DATN-179",
+    "name": "Xây dựng hệ thống giám sát biến động sinh trưởng vùng chè Thái Nguyên từ chuỗi ảnh vệ tinh Sentinel-2 và chỉ số NDVI",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0180",
+    "id": "604d0562-b5ed-438d-a919-7e4c082a1c21",
+    "code": "DATN-180",
+    "name": "GymMaster: Phát triển hệ thống quản lý vận hành và dịch vụ cho trung tâm Fitness",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0181",
+    "id": "5db4c5c5-3369-4257-bb37-30fadd8bdfd9",
+    "code": "DATN-181",
+    "name": "Xây dựng trợ lý hỏi đáp kỹ thuật trồng chè tiếng Việt dùng mô hình ngôn ngữ lớn và kỹ thuật RAG trên tài liệu khuyến nông công khai",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0182",
+    "id": "72750e65-8157-4348-a6ea-195c643c3fcd",
+    "code": "DATN-182",
+    "name": "Phân tích, thiết kế và phát triển ứng dụng di động du lịch thông minh tích hợp trí tuệ nhân tạo hỗ trợ gợi ý điểm đến và xây dựng lịch trình cá nhân hóa.",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0183",
+    "id": "b8ecf0ec-ac00-4cee-879a-59b56983c1d7",
+    "code": "DATN-183",
+    "name": "Xây dựng quy trình tách vùng chè từ ảnh UAV bằng học sâu U-Net kèm công cụ kiểm tra chất lượng hình học",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0184",
+    "id": "0e5ca32e-2118-4a9c-a85e-7c6f2a15ed5c",
+    "code": "DATN-184",
+    "name": "Xây dựng dashboard phân tích và dự báo sản lượng chè từ dữ liệu FAOSTAT sử dụng học máy cổ điển",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0185",
+    "id": "6ad18d3a-4691-43b8-8c06-da3031d9f1d2",
+    "code": "DATN-185",
+    "name": "Xây dựng hệ thống ứng dụng AI hỗ trợ phát hiện hành vi lạm dụng chính sách trên sàn thương mại điện tử",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0186",
+    "id": "a63a4f94-9c49-4f55-8f03-e2c4f0cffa9e",
+    "code": "DATN-186",
+    "name": "Xây dựng ứng dụng web hỗ trợ phát hiện và giải thích bệnh lá chè bằng học chuyển giao trên mô hình MobileNetV3",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0187",
+    "id": "5fccfad0-c2bc-4433-8f93-f1e40993c58a",
+    "code": "DATN-187",
+    "name": "Nghiên cứu và ứng dụng mô hình học sâu trong phát hiện đánh giá giả mạo trên sàn thương mại điện tử Việt Nam",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0188",
+    "id": "ee28c029-5c21-4649-aa7a-0d2c7d3013da",
+    "code": "DATN-188",
+    "name": "Xây dựng hệ thống cảnh báo an ninh dựa trên nhận dạng biển số xe và cơ sở dữ liệu danh sách đen",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Thủy Lợi",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0189",
+    "id": "112e8f7f-e2c5-48ab-8fa3-17b454f1533f",
+    "code": "DATN-189",
+    "name": "Xây dựng hệ thống bán hàng với cơ chế gợi ý sản phẩm cá nhân hóa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0190",
+    "id": "004ede7a-145d-4bb9-8b8f-b6da4d253828",
+    "code": "DATN-190",
+    "name": "Xây dựng hệ thống hỏi đáp tài liệu học tập",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0191",
+    "id": "de480c2c-2ccf-4f02-9ef1-e9acdee941b6",
+    "code": "DATN-191",
+    "name": "Nền tảng quản lý hóa đơn và tự động trích xuất dữ liệu",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0192",
+    "id": "49c5e732-cec5-46fb-9d05-c3f40432a54e",
+    "code": "DATN-192",
+    "name": "Xây dựng trợ lý học tập cá nhân hóa theo tiến độ và nhu cầu học tập của sinh viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0193",
+    "id": "b0521101-d90b-4553-a11b-161ad42f72b7",
+    "code": "DATN-193",
+    "name": "Hệ thống phân tích hợp đồng và cảnh báo điều khoản quan trọng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0194",
+    "id": "3357fea3-4a6e-4577-b2f2-656911e4c6c6",
+    "code": "DATN-194",
+    "name": "Nền tảng quản lý tài sản và dự đoán thời điểm thay thế",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0195",
+    "id": "6db8c033-00ce-43ce-b15c-16a9c442294a",
+    "code": "DATN-195",
+    "name": "Hệ thống quản lý chuỗi cung ứng và Tối ưu hàng tồn kho",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0196",
+    "id": "d06aecc2-7908-4959-8285-202515b01bba",
+    "code": "DATN-196",
+    "name": "Xây dựng game 2D pixel Endless Run bằng Unity",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0197",
+    "id": "3201980a-ef85-4005-9f92-251c040b6eef",
+    "code": "DATN-197",
+    "name": "Nền tảng quản lý công việc hiện trường và điều phối kỹ thuật viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0198",
+    "id": "662e4dd4-8355-4674-be89-589ca65da68f",
+    "code": "DATN-198",
+    "name": "Thiết kế và phát triển trò chơi mô phỏng đô thị 3D thế giới mở trên nền tảng Unity.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0199",
+    "id": "f8c32693-532a-48ae-9ba6-6ec03a0eb5de",
+    "code": "DATN-199",
+    "name": "Xây dựng hệ thống tra cứu và khai thác tri thức từ kho dữ liệu học thuật ứng dụng mô hình ngôn ngữ lớn",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0200",
+    "id": "aadbee45-7ee2-459d-8290-b2044c4bcd62",
+    "code": "DATN-200",
+    "name": "Hệ thống quản lý mua sắm và lựa chọn nhà cung cấp",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0201",
+    "id": "74f2b629-b747-477b-8018-41e54c238b6e",
+    "code": "DATN-201",
+    "name": "Xây dựng hệ thống Helpdesk tự động phân loại và điều phối yêu cầu hỗ trợ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0202",
+    "id": "c7789262-936f-41b1-8feb-318f5acea292",
+    "code": "DATN-202",
+    "name": "Xây dựng hệ thống quản lý bảo hành và dự đoán nhu cầu bảo trì",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0203",
+    "id": "a47a174c-d792-4e4b-9551-3b77c87ac9df",
+    "code": "DATN-203",
+    "name": "Xây dựng hệ thống quản lý và hỏi đáp tri thức nội bộ doanh nghiệp ứng dụng AI tạo sinh",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0204",
+    "id": "b2dc7643-6d3d-4966-9624-9900a2a122da",
+    "code": "DATN-204",
+    "name": "Xây dựng hệ thống tư vấn định hướng nghề nghiệp cho sinh viên dựa trên hồ sơ năng lực và sở thích",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0205",
+    "id": "d29dd6f6-6f39-4d75-a7c4-79793fcc130e",
+    "code": "DATN-205",
+    "name": "Xây dựng hệ thống dự báo nhu cầu hàng hóa dựa trên dữ liệu bán hàng",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0206",
+    "id": "b1e89f14-8589-4ef6-9044-67be08084837",
+    "code": "DATN-206",
+    "name": "Hệ thống trích xuất thông tin giấy đăng ký phương tiện giao thông từ hình ảnh.",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0207",
+    "id": "3a3e41bb-2a1e-4065-ae25-d28c29cfd493",
+    "code": "DATN-207",
+    "name": "Nền tảng quản lý suất ăn và dự báo nhu cầu thực phẩm",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0208",
+    "id": "e7059d1d-765e-4508-bbbb-254c9e38d20d",
+    "code": "DATN-208",
+    "name": "Hệ thống quản lý kho tích hợp AI dự báo nhu cầu",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0209",
+    "id": "584ba20d-8c0d-4495-b540-49e7371a1041",
+    "code": "DATN-209",
+    "name": "Thiết kế và xây dựng robot mini thông minh có khả năng tương tác và giao tiếp với người dùng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0210",
+    "id": "3ccd1de7-22bb-4b4f-a239-c8d5e61c9732",
+    "code": "DATN-210",
+    "name": "Nghiên cứu và xây dựng AI Agent có kiểm chứng hỗ trợ đánh giá tuân thủ hợp đồng theo chính sách doanh nghiệp",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0211",
+    "id": "e8ff213a-599f-4414-92a0-1b2b63651e9d",
+    "code": "DATN-211",
+    "name": "Thiết kế và đánh giá cơ chế bảo mật truyền thông cho hệ thống robot di động hỗ trợ thu hoạch cà chua",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0212",
+    "id": "f6224372-4bb6-41f5-a151-962791cf4fbb",
+    "code": "DATN-212",
+    "name": "Thiết kế và xây dựng hệ thống bãi đỗ xe thông minh ứng dụng AIoT và Digital Twin",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0213",
+    "id": "5161e2e4-cac2-4952-adde-7a47b9cfe6cc",
+    "code": "DATN-213",
+    "name": "Nghiên cứu phương pháp phát hiện hallucination trong câu trả lời tiếng Việt của mô hình ngôn ngữ lớn",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0214",
+    "id": "240fdc29-46c9-4a44-9c35-f3e979b053b3",
+    "code": "DATN-214",
+    "name": "Nghiên cứu và xây dựng hệ thống hỏi đáp tiếng Việt có khả năng nhận biết câu hỏi mơ hồ và không thể trả lời",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0215",
+    "id": "8e1002f4-e4b4-476b-854c-d4b133982874",
+    "code": "DATN-215",
+    "name": "Thiết kế và xây dựng hệ thống vườn thông minh ứng dụng AIoT và Digital Twin",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0216",
+    "id": "e06b80ee-b289-4222-9ace-a219d866ac5e",
+    "code": "DATN-216",
+    "name": "Nghiên cứu và xây dựng AI Agent có kiểm chứng hỗ trợ chẩn đoán nguyên nhân và xử lý sự cố hệ thống CNTT",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0217",
+    "id": "b36efbc4-4628-44ce-9fde-3eebaf5c3b93",
+    "code": "DATN-217",
+    "name": "Nghiên cứu và phát triển phương pháp phát hiện sự hiện diện của con người dựa trên thông tin trạng thái kênh Wi-Fi",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0218",
+    "id": "7936900b-fc22-4fd4-a49f-cd20dc5f6472",
+    "code": "DATN-218",
+    "name": "Nghiên cứu và xây dựng hệ thống truy xuất văn bản pháp luật tiếng Việt sử dụng mô hình biểu diễn ngữ nghĩa và tái xếp hạng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0219",
+    "id": "99e40217-b1a7-4bfd-a415-5a3a99c4098b",
+    "code": "DATN-219",
+    "name": "Nghiên cứu và xây dựng AI Agent có kiểm chứng và tuân thủ chính sách cho xử lý ngoại lệ trong quy trình mua hàng và thanh toán",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0220",
+    "id": "d54abb67-8398-48e1-bd19-24de9b8a069d",
+    "code": "DATN-220",
+    "name": "Phát triển trò chơi chiến thuật theo lượt 2D bằng C++ và Raylib",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0221",
+    "id": "5c998237-2d0a-404e-89db-c244e142dc99",
+    "code": "DATN-221",
+    "name": "Xây dựng hệ thống chẩn đoán trạng thái động cơ ứng dụng TinyML",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0222",
+    "id": "ad6adaca-fbe3-4eea-98c9-47346d0503b2",
+    "code": "DATN-222",
+    "name": "Xây dựng hệ thống Web ứng dụng học máy dự đoán thời gian chờ và tối ưu lộ trình thực hiện dịch vụ khám chữa bệnh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0223",
+    "id": "18616682-6e85-4f2b-a47b-686080a3eb23",
+    "code": "DATN-223",
+    "name": "Nghiên cứu mô hình phát hiện và phân vùng búp chè đạt tiêu chuẩn thu hoạch từ ảnh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0224",
+    "id": "af2c2c23-8ec5-4286-8cc6-0e7f57a42bd5",
+    "code": "DATN-224",
+    "name": "Xây dựng hệ thống robot di động hỗ trợ thu hoạch cà chua",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0225",
+    "id": "316882ba-04e2-4805-9115-6eaa2876eca0",
+    "code": "DATN-225",
+    "name": "Nghiên cứu và phát triển hệ thống OCR chứng từ tiếng Việt",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0226",
+    "id": "810cdd5f-e5e5-42c0-a5a9-3452c5b7fc36",
+    "code": "DATN-226",
+    "name": "Xây dựng hệ thống hỏi đáp tài liệu tiếng Việt ứng dụng truy xuất đa phương thức",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0227",
+    "id": "35431650-f351-4960-9e92-5328757d6499",
+    "code": "DATN-227",
+    "name": "Xây dựng hệ thống AI phân tích cảm xúc theo khía cạnh trên phản hồi tiếng Việt",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0228",
+    "id": "8ccea072-a41b-4402-98f3-fd4baf5b5fb7",
+    "code": "DATN-228",
+    "name": "Nghiên cứu và xây dựng hệ thống kiểm soát truy cập cho AI Agent trong doanh nghiệp",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0229",
+    "id": "6dc5b522-44ab-40f7-8a26-bf07e71fd862",
+    "code": "DATN-229",
+    "name": "Xây dựng hệ thống phát hiện và hạn chế yêu cầu tiêu tốn tài nguyên bất thường trong dịch vụ LLM",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0230",
+    "id": "bdca5408-fd56-4282-9aeb-3e054a279adb",
+    "code": "DATN-230",
+    "name": "Xây dựng hệ thống thư viện trực tuyến, gợi ý cho người dùng dựa vào thông tin và thói quen của người dùng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0231",
+    "id": "e0a4fdb3-4f8d-4881-86ae-cf8f078715b1",
+    "code": "DATN-231",
+    "name": "Xây dựng nền tảng thương mại điện tử thời trang tích hợp trí tuệ nhân tạo hỗ trợ khám phá, lựa chọn và giao dịch sản phẩm",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0232",
+    "id": "f74a434f-9fe6-4e1e-aa82-120fc340394e",
+    "code": "DATN-232",
+    "name": "Xây dựng nền tảng kết nối dịch vụ làm đẹp tại nhà tích hợp chatbot AI tư vấn và gợi ý dịch vụ phù hợp",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0233",
+    "id": "110d22c3-505a-4295-9d05-de2badeee8a6",
+    "code": "DATN-233",
+    "name": "Xây dựng nền tảng thương mại điện tử C2C đồ cũ tích hợp AI định giá thông minh và gợi ý sản phẩm",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0234",
+    "id": "3231595b-70fb-45b5-81bc-e1ac49596ca0",
+    "code": "DATN-234",
+    "name": "Xây dựng ứng dụng quản lý sức khỏe cá nhân tích hợp AI nhận diện đơn thuốc và tối ưu lịch nhắc uống thuốc",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0235",
+    "id": "b07c5a5b-932e-49a4-a252-cf84449a192a",
+    "code": "DATN-235",
+    "name": "Xây dựng hệ thống gợi ý, quản lý nhà trọ và phòng cho thuê",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0236",
+    "id": "a3c6e52f-d7d7-4ef7-94cf-08fe8d4aa6fe",
+    "code": "DATN-236",
+    "name": "Xây dựng hệ thống đặt vé xem phim trực tuyến tích hợp gợi ý phim",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0237",
+    "id": "64646987-9101-483b-84f6-8ca3300e1cb5",
+    "code": "DATN-237",
+    "name": "Xây dựng hệ thống thương mại điện tử TechStore tích hợp AI gợi ý cá nhân hóa sản phẩm laptop",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0238",
+    "id": "35413e88-29e7-4983-b57b-c92ca155ca95",
+    "code": "DATN-238",
+    "name": "Xây dựng hệ thống gợi ý, tìm kiếm việc làm dành cho sinh viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0239",
+    "id": "74faca2f-4eaa-42b5-b509-5b69bb126e9a",
+    "code": "DATN-239",
+    "name": "Xây dựng website bán quần áo trực tuyến tích hợp AI tìm kiếm sản phẩm bằng hình ảnh và gợi ý phối đồ thông minh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0240",
+    "id": "c66bece8-56d9-4da6-a8b2-6147c87dbf74",
+    "code": "DATN-240",
+    "name": "Xây dựng nền tảng quản lý kho và phân phối hàng hóa thông minh ứng dụng AI dự báo nhu cầu và hỗ trợ tối ưu tồn kho",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0241",
+    "id": "e925ad7d-98ad-4dc3-9cbc-bef77ec33a79",
+    "code": "DATN-241",
+    "name": "Xây dựng Ứng dụng gợi ý mua bán, trao đổi sách cũ kết hợp cộng đồng đọc sách",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0242",
+    "id": "fef25250-b606-4494-90eb-75f04be85c46",
+    "code": "DATN-242",
+    "name": "Xây dựng hệ thống quản lý phương tiện và dịch vụ cho thuê xe trực tuyến",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0243",
+    "id": "0ed4c361-d55e-4ba7-917a-5c514ba4ff16",
+    "code": "DATN-243",
+    "name": "Xây dựng hệ thống ghi nhận thao tác người dùng và tự động tạo mã kiểm thử để hỗ trợ tái hiện lỗi trên ứng dụng web.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0244",
+    "id": "338811fa-e10a-4c7e-94b9-c9f9dc5606b7",
+    "code": "DATN-244",
+    "name": "Phát triển hệ thống ShopGo: Xây dựng nền tảng mua sắm thông minh tích hợp AI, hỗ trợ đặt hàng trực tuyến, nhận hàng tại cửa hàng và giao hàng tận nơi, nhằm tối ưu thời gian mua sắm và giảm tình trạng xếp hàng tại các cửa hàng, siêu thị.",
+    "description": "Đợt: Đợt 1 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0245",
+    "id": "8759e2d4-330c-4966-94eb-4b1e5fb78a6e",
+    "code": "DATN-245",
+    "name": "Phân tích, thiết kế và phát triển hệ thống quản lý tuyển dụng và hồ sơ ứng viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0246",
+    "id": "8a41e197-42e3-4d8c-9d7f-53553452a664",
+    "code": "DATN-246",
+    "name": "Xây dựng hệ thống hỗ trợ quản lý và kết nối tour du lịch trải nghiệm bản địa",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0247",
+    "id": "625296fc-9c4b-466a-9b4f-9bd495bd6d9f",
+    "code": "DATN-247",
+    "name": "Xây dựng hệ thống quản lý hội viên, lịch tập và gói dịch vụ cho phòng gym",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0248",
+    "id": "8067aee4-1140-4c71-90ea-776feda5f56d",
+    "code": "DATN-248",
+    "name": "Xây dựng hệ thống phân bổ phòng họp dùng chung bằng phương pháp lập lịch theo ràng buộc",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0249",
+    "id": "e3a2ea9e-eae4-4f1e-829d-8d20eea5dca1",
+    "code": "DATN-249",
+    "name": "Xây dựng hệ thống quản lý và cho thuê không gian làm việc chung, phòng họp thông minh",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0250",
+    "id": "39090efe-628c-404f-ad9e-a9bf89d402f8",
+    "code": "DATN-250",
+    "name": "Xây dựng hệ thống quản lý chăm sóc khách hàng tích hợp AI tự động phân loại yêu cầu và đề xuất phương án xử lý",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0251",
+    "id": "a5ac7ea7-ec9c-40c8-9b0f-948b4caa7e23",
+    "code": "DATN-251",
+    "name": "Xây dựng hệ thống quản lý và kinh doanh đồ ăn trực tuyến tích hợp trí tuệ nhân tạo trong tư vấn và cá nhân hóa trải nghiệm người dùng.",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0252",
+    "id": "f8db5062-6f05-4e16-962f-ca8c2859712a",
+    "code": "DATN-252",
+    "name": "Xây dựng ứng dụng quản lý khoá học và luyện thi online tích hợp AI chấm điểm và phân tích lỗ hổng kiến thức",
+    "description": "Đợt: Đợt 1 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0253",
+    "id": "3f58f9b7-feda-444f-b480-64d8f77dc61b",
+    "code": "DATN-253",
+    "name": "Xây dựng nền tảng học tập thông minh: Tự động hóa kế hoạch học tập và tạo bài trắc nghiệm cá nhân hóa bằng Generative AI",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0254",
+    "id": "3e66ea02-95b5-4ffe-9935-fd97d20d7c49",
+    "code": "DATN-254",
+    "name": "Phát hiện truy vấn bất thường và nguy cơ rò rỉ dữ liệu hàng loạt từ nhật ký kiểm toán CSDL quan hệ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0255",
+    "id": "84936a49-c5ca-45db-9183-1e2681eb5d79",
+    "code": "DATN-255",
+    "name": "Hệ thống quản lý tồn kho thông minh tích hợp QR/Barcode và dự báo nhu cầu hàng hóa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0256",
+    "id": "96d2d43a-f9a5-4712-b826-fec2216710b2",
+    "code": "DATN-256",
+    "name": "Quản lý hàng hóa có hạn sử dụng theo lô và dự báo nguy cơ quá hạn nhằm giảm thất thoát",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0257",
+    "id": "b58dcb57-2156-48ff-9f99-069d4f02f156",
+    "code": "DATN-257",
+    "name": "Nén và lượng tử hóa mô hình YOLO26 (có/không khối Mamba) cho thiết bị hạn chế tài nguyên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0258",
+    "id": "b73f87c9-8229-48f9-8c38-15d2472d861f",
+    "code": "DATN-258",
+    "name": "Hệ thống quản lý tài sản và bảo trì dự đoán cho phòng máy tính ứng dụng mã QR và học máy",
+    "description": "Đợt: Đợt 1 | GVHD 2: Nguyễn Duy Khương | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0259",
+    "id": "540f97b1-ef84-4675-8fc9-45eaa585c222",
+    "code": "DATN-259",
+    "name": "Nghiên cứu và phát triển ai tạo nội dung giải trí cho người khiếm thị",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0260",
+    "id": "470411a2-c23a-44dc-9e84-7da3f402ae34",
+    "code": "DATN-260",
+    "name": "Hệ thống quản lý vận chuyển ứng dụng mã QR và dự báo thời gian giao hàng (ETA) bằng học máy",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0261",
+    "id": "59e1fc75-849d-4ee5-aa92-0db7209525f6",
+    "code": "DATN-261",
+    "name": "Nghiên cứu và xây dựng hệ thống phát hiện và ngăn chặn truy cập bất thường cho hệ thống doanh nghiệp.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0262",
+    "id": "a4194c22-8765-47bf-af4d-875ec4cea4de",
+    "code": "DATN-262",
+    "name": "Xây dựng ứng dụng quản lý và hỗ trợ xử lý sự cố phòng máy tính tích hợp trợ lý AI dựa trên tri thức nội bộ.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0263",
+    "id": "8bb08b24-5e1d-4866-b89f-2548dfebdda3",
+    "code": "DATN-263",
+    "name": "Trích xuất thông tin tự động từ hóa đơn bán lẻ bằng tiếng Việt",
+    "description": "Đợt: Đợt 1 | GVHD 2: Nguyễn Duy Khương | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: đã sửa",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0264",
+    "id": "b3c1968a-c297-4f39-80b9-5579ca3dc59b",
+    "code": "DATN-264",
+    "name": "Ứng dụng chạy bộ tích hợp mạng xã hội Runvix",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0265",
+    "id": "d348cdd6-f4fc-4dc7-b99c-9a5235316d40",
+    "code": "DATN-265",
+    "name": "Hỗ trợ cố vấn học tập dự báo sớm sinh viên có nguy cơ học tập kém, bỏ học và xây dựng bộ công cụ trả lời tự động gợi ý lộ trình học tập",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: đã sửa",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0266",
+    "id": "011f9797-7792-4a58-8b60-202d4140e24b",
+    "code": "DATN-266",
+    "name": "Dự báo sớm sinh viên có nguy cơ học tập kém/bỏ học và gợi ý can thiệp",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0267",
+    "id": "3e692cc8-cc9c-418a-8345-3cf168b02bd1",
+    "code": "DATN-267",
+    "name": "Phát hiện URL/website lừa đảo (phishing) bằng học máy và tiện ích mở rộng trình duyệt",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0268",
+    "id": "6d3c76a5-c6dc-4183-97da-74eb8c78a1a4",
+    "code": "DATN-268",
+    "name": "Xây dựng hệ thống đối soát hóa đơn mua hàng với đơn đặt hàng và phiếu nhập kho",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0269",
+    "id": "e3c0ae23-ee35-400e-92a2-6972e506d789",
+    "code": "DATN-269",
+    "name": "Giám sát giao thông đô thị Việt Nam: phát hiện, đếm phương tiện và cảnh báo dừng đỗ sai quy định bằng YOLO26–Mamba",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0270",
+    "id": "a3f39ada-7997-4261-83e9-ca04a2de5d41",
+    "code": "DATN-270",
+    "name": "Phát hiện tấn công SQL Injection bằng học máy và tích hợp lớp bảo vệ cho API ứng dụng web",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0271",
+    "id": "e4d24cf6-f52a-4ff8-8e15-88351f2e70de",
+    "code": "DATN-271",
+    "name": "Hệ thống phát hiện xâm nhập mạng dựa trên NetFlow có khả năng giải thích (XAI) bằng học máy và SHAP",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0272",
+    "id": "8e7ce976-95ab-4904-bd3b-c737ddbe139b",
+    "code": "DATN-272",
+    "name": "Phát hiện tấn công lớp 2 trong mạng LAN phòng lab: ARP/DNS spoofing, MAC flooding, DHCP starvation (Zeek/Suricata kết hợp học máy)",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0273",
+    "id": "233f1754-0690-484e-8630-6f0653143eb2",
+    "code": "DATN-273",
+    "name": "Phát hiện xâm nhập ngay trên máy chủ (HIDS) qua log và lời gọi hệ thống, ánh xạ cảnh báo sang MITRE ATT&CK (dùng Wazuh)",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0274",
+    "id": "66387c09-26a6-4324-a054-675ec5a8d85a",
+    "code": "DATN-274",
+    "name": "Hệ thống quản lý phòng LAB CNTT: đặt lịch, điều phối máy trạm và phát hiện sử dụng tài nguyên bất thường (đào tiền ảo, phần mềm trái phép)",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Duy Khương | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0275",
+    "id": "81b4b178-8dee-49e7-90ca-6bbb36654c12",
+    "code": "DATN-275",
+    "name": "Giám sát hiệu năng máy chủ và phát hiện bất thường đa biến bằng học sâu (Prometheus + Grafana)",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0276",
+    "id": "809d12cf-ed92-4a02-a61c-c047c7f5365b",
+    "code": "DATN-276",
+    "name": "AIOps: tìm nguyên nhân gốc sự cố trong hệ thống microservices, kèm bot dùng LLM tóm tắt sự cố cho quản trị viên",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0277",
+    "id": "36bba938-e8d9-4150-b2a0-f01483a9607c",
+    "code": "DATN-277",
+    "name": "Xây dựng hệ thống tiếp nhận, phân loại và theo dõi xử lý phản ánh về cơ sở vật chất trong trường đại học.",
+    "description": "Đợt: Đợt 2 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0278",
+    "id": "db5cabc6-fad1-4d3f-a4d2-5fc5934c09c1",
+    "code": "DATN-278",
+    "name": "Xây dựng phương pháp tự hiệu chỉnh truy vấn SQL sinh từ câu hỏi tiếng Việt bằng mô hình ngôn ngữ lớn",
+    "description": "Đợt: Đợt 2 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0279",
+    "id": "bbafc289-3a41-4b9e-beae-041ed1cd2b91",
+    "code": "DATN-279",
+    "name": "Xây dựng nền tảng kết nối thuê nhà ở tích hợp trí tuệ nhân tạo hỗ trợ tìm kiếm theo nhu cầu",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0280",
+    "id": "e0d97f08-2990-4623-a554-5876db080e06",
+    "code": "DATN-280",
+    "name": "Xây dựng hệ thống tuyển dụng trực tuyến tích hợp trí tuệ nhân tạo tự động đánh giá và xếp hạng hồ sơ ứng viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0281",
+    "id": "917e4015-ddec-4915-8976-b742c7bfac42",
+    "code": "DATN-281",
+    "name": "Xây dựng mạng xã hội hỗ trợ truy cập đa phương thức cho người khuyết tật",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0282",
+    "id": "7e0fc5d5-9840-4860-92cd-60f54dde9c7e",
+    "code": "DATN-282",
+    "name": "Xây dựng hệ thống quản lý bán lẻ và tối ưu tồn kho dựa trên dự báo nhu cầu bằng trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0283",
+    "id": "78942088-f691-4f9c-8777-355cfb1027c7",
+    "code": "DATN-283",
+    "name": "Nghiên cứu và phát triển ứng dụng hỗ trợ lập kế hoạch và tối ưu hóa thời khóa biểu cá nhân bằng trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0284",
+    "id": "6b976f7d-74e3-4d6e-b147-0e15a7f21c6d",
+    "code": "DATN-284",
+    "name": "Xây dựng ứng dụng quản lý tài liệu nội bộ tích hợp trợ lý AI hỗ trợ trích xuất và tra cứu thông tin",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0285",
+    "id": "af99f35e-d82f-4eb2-8bb2-0ad7097aad28",
+    "code": "DATN-285",
+    "name": "Phân tích, thiết kế và xây dựng hệ thống quản lý quy trình bảo hành, sửa chữa sản phẩm",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0286",
+    "id": "6fb2ff64-3355-49ec-b8d9-57051e5972e8",
+    "code": "DATN-286",
+    "name": "Xây dựng ứng dụng web quản lý sản xuất sản phẩm in ấn và quà tặng theo yêu cầu đặt hàng",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0287",
+    "id": "7b49e584-014a-4a46-a17f-c11bacb66367",
+    "code": "DATN-287",
+    "name": "Xây dựng hệ thống kính mắt thông minh hỗ trợ người già nhận diện người thân và đọc văn bản",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0288",
+    "id": "67244a15-2688-4637-98a6-d2a8a549317b",
+    "code": "DATN-288",
+    "name": "Nghiên cứu và xây dựng hệ thống SOC giám sát, phát hiện và phân tích các hành vi tấn công khai thác lỗ hổng bảo mật sử dụng Wazuh SIEM.",
+    "description": "Đợt: Đợt 1 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0289",
+    "id": "c0700975-3949-4270-8250-eaa7469bca63",
+    "code": "DATN-289",
+    "name": "Xây dựng hệ thống camera an ninh tích hợp AI nhận diện người lạ và cảnh báo hành vi nghi vấn",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0290",
+    "id": "e7da0d5f-615b-4189-a787-5e43520eeb83",
+    "code": "DATN-290",
+    "name": "Xây dựng hệ thống quản lý dự án phần mềm tích hợp AI Agent hỗ trợ quy trình phát triển Vibe Coding",
+    "description": "Đợt: Đợt 2 | Loại GV: Thỉnh giảng | Đơn vị: Đại học Công nghệ Đông Á",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0291",
+    "id": "8e200e4a-2b31-4fc6-b21f-17c206affcf3",
+    "code": "DATN-291",
+    "name": "Nghiên cứu và xây dựng hệ thống chẩn đoán lỗi phần cứng máy tính",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0292",
+    "id": "3626e7a9-6336-48ce-ba1b-ff74fe38ef60",
+    "code": "DATN-292",
+    "name": "Xây dựng hệ thống học từ xa chống gian lận trong học tập bằng thuật toán Rule-based",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0293",
+    "id": "5220c5fe-d1ad-44a6-a47d-01c90ca6943a",
+    "code": "DATN-293",
+    "name": "Xây dựng trợ lý AI thông minh hỗ trợ tra cứu thông tin và sử dụng máy ảnh kỹ thuật số",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0294",
+    "id": "92eb8f63-4499-4f5e-8df5-d35b44f9dc92",
+    "code": "DATN-294",
+    "name": "Hệ thống giám sát website và dịch vụ (uptime monitoring) cho doanh nghiệp nhỏ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0295",
+    "id": "cb162583-3291-4cdd-a9cc-3c377e449632",
+    "code": "DATN-295",
+    "name": "Xây dựng hệ thống bán mỹ phẩm trực tuyến ứng dụng AI trong tìm kiếm bằng hình ảnh và tư vấn sản phẩm theo loại da",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0296",
+    "id": "61d0c481-46b0-43ee-a419-1f6b73f2f0de",
+    "code": "DATN-296",
+    "name": "Xây dựng hệ thống quản lý, kiểm kê và bảo trì thiết bị máy tính bằng mã QR",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0297",
+    "id": "4c6d03ac-18bc-47f5-8ca6-b575761eee2b",
+    "code": "DATN-297",
+    "name": "Xây dựng hệ thống giám sát tình trạng phần cứng máy tính",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0298",
+    "id": "d611807d-1a4b-48ba-a299-312120c7b73b",
+    "code": "DATN-298",
+    "name": "Xây dựng hệ thống phát hiện hành vi bất thường trong phòng thi bằng AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0299",
+    "id": "a70495a0-dfd4-45ae-99c9-9049d1524af2",
+    "code": "DATN-299",
+    "name": "Hệ thống AI giám sát thắt dây an toàn của tài xế",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0300",
+    "id": "bf41fe71-12d0-4f30-938e-f6a3076f93cb",
+    "code": "DATN-300",
+    "name": "Xây dựng hệ thống tiếp nhận và xử lý phản ánh kiến nghị của người dân ứng dụng trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0301",
+    "id": "349ab6dd-a127-488f-a3b4-27ed52312b2f",
+    "code": "DATN-301",
+    "name": "Trợ lý AI tra cứu thông tin thuốc và hướng dẫn sử dụng",
+    "description": "Đợt: Đợt 1 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0302",
+    "id": "f62415f1-ab0c-4f49-803c-8deb2e75bfbf",
+    "code": "DATN-302",
+    "name": "Thiết kế và xây dựng hệ thống quản lý trung tâm dạy thêm đa cơ sở hỗ trợ đồng bộ ngoại tuyến và kiến trúc phân tán",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0303",
+    "id": "49fd1e81-f7e7-4ca5-8cbf-e9247ff9bec4",
+    "code": "DATN-303",
+    "name": "Xây dựng nền tảng IT Helpdesk cho doanh nghiệp vừa và nhỏ, tích hợp AI hỗ trợ phân loại yêu cầu, phát hiện yêu cầu trùng lặp và khai thác tri thức nội bộ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0304",
+    "id": "567aae11-d518-4de5-ac96-53f64dacaf5c",
+    "code": "DATN-304",
+    "name": "Hệ thống hỗ trợ phát hiện bất thường trên ảnh X-quang phổi",
+    "description": "Đợt: Đợt 1 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0305",
+    "id": "b8ad08fa-1275-48f0-ba36-493da0f8237c",
+    "code": "DATN-305",
+    "name": "Nghiên cứu và xây dựng hệ thống giám sát hiệu năng, phát hiện bất thường trong hoạt động API ứng dụng Web bằng học máy",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0306",
+    "id": "111ef096-dbf6-42b1-acfc-9e3c583ec969",
+    "code": "DATN-306",
+    "name": "Xây dựng thiết bị kiểm tra nguồn máy tính ATX",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0307",
+    "id": "ce79fdac-bd33-451b-93b4-1e61184585d1",
+    "code": "DATN-307",
+    "name": "Nghiên cứu phát hiện vật thể dưới nước bằng mô hình YOLO",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0308",
+    "id": "57151d70-666f-471c-9b42-e7e6bca50020",
+    "code": "DATN-308",
+    "name": "Xây dựng hệ thống phần mềm để quét dữ liệu, phân tích dự kiến sinh viên đăng ký học Trường Đại học Đại Nam",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0309",
+    "id": "0c09cbc1-0dc8-427d-9be2-f16512404260",
+    "code": "DATN-309",
+    "name": "Hệ thống phân tích tín hiệu điện tâm đồ và cảnh báo rối loạn nhịp tim",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0310",
+    "id": "2ff76fb9-1e18-4fec-9032-3320972b6f91",
+    "code": "DATN-310",
+    "name": "Hệ thống quản lý quy trình phê duyệt và kiểm soát thay đổi nội bộ",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0311",
+    "id": "205865a9-ebcc-46d7-88ec-963017da8659",
+    "code": "DATN-311",
+    "name": "Xây dựng hệ thống CRM hỗ trợ quản lý và phân công khách hàng tiềm năng trong lĩnh vực du học và xuất khẩu lao động",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0312",
+    "id": "6b32f3cb-a2e4-488a-8bc0-e7245f1dd993",
+    "code": "DATN-312",
+    "name": "Nghiên cứu và xây dựng hệ thống giám sát tập trung tài nguyên phần cứng, hiệu suất hoạt động và dịch vụ hệ thống trên máy chủ Linux sử dụng Python.",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0313",
+    "id": "30fdce85-e891-4399-bf83-6372de8dee32",
+    "code": "DATN-313",
+    "name": "Xây dựng ứng dụng quản lý và tra cứu thông tin thửa đất trên nền tảng Mobile",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0314",
+    "id": "9750d151-20ed-4427-afb8-e3769be70a5c",
+    "code": "DATN-314",
+    "name": "Xây dựng hệ thống đăng ký và quản lý sự kiện dành cho sinh viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0315",
+    "id": "eabbd151-bc23-45cc-bf2c-edfae5681a47",
+    "code": "DATN-315",
+    "name": "Xây dựng hệ thống hỗ trợ công tác quản lý văn bản tại Khoa Công nghệ thông tin - Trường Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0316",
+    "id": "9f23cdb7-016c-4d77-a0d6-2d7d33726ee1",
+    "code": "DATN-316",
+    "name": "Xây dựng hệ thống thi trực tuyến tích hợp giám sát và phát hiện hành vi gian lận tự động",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0317",
+    "id": "e5c74c37-c898-4048-86b1-d865e41aa259",
+    "code": "DATN-317",
+    "name": "Xây dựng nền tảng quản lý và kết nối dịch vụ chăm sóc thú cưng tích hợp Zalo và QR hồ sơ điện tử",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0318",
+    "id": "810bc774-edb6-4bb4-8ecb-8698666a7221",
+    "code": "DATN-318",
+    "name": "Xây dựng ứng dụng du lịch nhóm thông minh tích hợp AI hỗ trợ lập lịch trình và quyết toán chi phí",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0319",
+    "id": "d5aa1d89-8ef7-42c9-a916-ba34ad8922cb",
+    "code": "DATN-319",
+    "name": "Xây dựng ứng dụng quản lý và tra cứu thông tin thửa đất trên nền tảng Web",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0320",
+    "id": "d6562e41-b0c1-4913-b137-41846fcc538b",
+    "code": "DATN-320",
+    "name": "Xây dựng hệ thống quản lý bán hàng tích hợp trợ lý AI hỗ trợ dự báo và ra quyết định",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0321",
+    "id": "37f01302-f8ab-4019-ba13-ccb510bd66ee",
+    "code": "DATN-321",
+    "name": "Xây dựng hệ thống hỗ trợ phân tích dữ liệu và ra quyết định trong kinh doanh bán lẻ tích hợp trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0322",
+    "id": "94b4f60e-4fb8-4a05-848d-35bb1d275ab4",
+    "code": "DATN-322",
+    "name": "Xây dựng hệ thống quản lý phòng khám chuyên khoa tích hợp AI hỗ trợ điều phối lịch hẹn và tư vấn sơ bộ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0323",
+    "id": "efe28884-35b6-425e-8dd3-ae5361b31fa3",
+    "code": "DATN-323",
+    "name": "Xây dựng hệ thống GIS tích hợp AI hỗ trợ số hóa, quản lý và phân tích dữ liệu địa chính",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0324",
+    "id": "c09f21eb-2596-434f-8979-3884d7e1f35e",
+    "code": "DATN-324",
+    "name": "Nghiên cứu và xây dựng hệ thống phân tích quỹ đạo phương tiện, tái dựng va chạm và phát hiện tình huống nguy hiểm từ video giám sát giao thông",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0325",
+    "id": "f4c4f021-fbbb-4fa4-9fff-a17ee5400b38",
+    "code": "DATN-325",
+    "name": "Xây dựng hệ thống hỗ trợ công tác đào tạo tại Khoa Công nghệ thông tin - Trường Đại học Đại Nam",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0326",
+    "id": "53232803-0098-43e8-8f43-8a1028119a61",
+    "code": "DATN-326",
+    "name": "Xây dựng hệ thống quản lý nhà hàng tích hợp AI hỗ trợ phân tích đánh giá chất lượng dịch vụ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0327",
+    "id": "cfe7f90f-19b3-4647-8d44-3cca0f062253",
+    "code": "DATN-327",
+    "name": "Xây dựng hệ thống đăng ký và quản lý sự kiện dành cho doanh nghiệp",
+    "description": "Đợt: Đợt 1 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0328",
+    "id": "8d478c1e-d89b-45ee-8c93-59f6e148bba1",
+    "code": "DATN-328",
+    "name": "Xây dựng hệ thống quản lý dinh dưỡng cá nhân tích hợp AI hỗ trợ phân tích, đề xuất thực đơn",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0329",
+    "id": "d257f0ac-860a-4838-8e38-95b63cda4363",
+    "code": "DATN-329",
+    "name": "Xây dựng nền tảng luyện nói tương tác và theo dõi tiến bộ cho trẻ gặp khó khăn trong phát triển ngôn ngữ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0330",
+    "id": "3930e488-8145-4eca-b060-82551c8fb5b7",
+    "code": "DATN-330",
+    "name": "Xây dựng hệ thống quản lý quan hệ khách hàng cho doanh nghiệp nhỏ và vừa",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0331",
+    "id": "f0b130fb-d774-403e-a496-695f3c62e950",
+    "code": "DATN-331",
+    "name": "Xây dựng hệ thống quản lý kho kết hợp AI giúp sắp xếp và quản lý",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0332",
+    "id": "32c7e8ed-2cee-43b3-933d-d9e7b726479f",
+    "code": "DATN-332",
+    "name": "Xây dựng hệ thống quản lý hồ sơ và thành tích học thuật của giảng viên tại trường đại học",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0333",
+    "id": "1220559f-6636-4a27-a05c-5b8860b5e26d",
+    "code": "DATN-333",
+    "name": "Xây dựng hệ thống quản lý và điều phối dịch vụ cứu hộ lốp ô tô lưu động",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0334",
+    "id": "dd1706e5-8324-46d0-9b00-badcc9dca458",
+    "code": "DATN-334",
+    "name": "Nghiên cứu và phát triển hệ thống tóm tắt tin tức tiếng Việt có kiểm chứng tính nhất quán thông tin",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0335",
+    "id": "52a730de-4ab8-4905-93e0-8aaf2ff0aef0",
+    "code": "DATN-335",
+    "name": "Nghiên cứu phương pháp tối ưu chi phí cho Enterprise Search sử dụng Multi-hop Reasoning",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Enteprise Search",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0336",
+    "id": "aee257c8-2831-4cae-9706-3dd8e38c2ff5",
+    "code": "DATN-336",
+    "name": "Nghiên cứu phương pháp phân biệt người đeo và người đối diện bằng tín hiệu hai micro trên thiết bị hỗ trợ phiên dịch",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Thiết bị dịch tại biên",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0337",
+    "id": "bf1a1ae7-e96d-4374-b572-ae5ec9533d1b",
+    "code": "DATN-337",
+    "name": "Hệ thống xác minh phát biểu tiếng Việt dựa trên bằng chứng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0338",
+    "id": "1ae6f4bf-d838-4693-8958-cd6fee0329a5",
+    "code": "DATN-338",
+    "name": "Nghiên cứu Multi-hop Reasoning có xét yếu tố thời gian và phiên bản tài liệu trong Enterprise Search",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Enteprise Search",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0339",
+    "id": "eff2de8a-02f3-4b50-9f57-8ca423fe6867",
+    "code": "DATN-339",
+    "name": "Xây dựng hệ thống tìm kiếm người theo mô tả tiếng Việt trên dữ liệu đa camera bằng mô hình thị giác – ngôn ngữ",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Drone theo dõi người",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0340",
+    "id": "cea94dc5-bbb2-461e-83f1-179230d8174d",
+    "code": "DATN-340",
+    "name": "Nghiên cứu và phát triển module post-processing cho hệ thống nhận dạng ký tự quang học: Sửa lỗi chính tả và khôi phục dấu tiếng Việt cho văn bản nhiễu.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Enteprise Search",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0341",
+    "id": "8aa9bbdd-b379-4cb8-b5f3-93ef6673797f",
+    "code": "DATN-341",
+    "name": "Nghiên cứu phương pháp khử vọng âm học nhằm hạn chế nhận dạng lại âm thanh phát ra từ thiết bị dịch tiếng nói",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Thiết bị dịch tại biên",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0342",
+    "id": "6266816f-8ada-4979-ba84-3e3188e285c5",
+    "code": "DATN-342",
+    "name": "Xây dựng hệ thống nhận biết câu khẩn cấp Việt–Anh bằng mô hình nhận diện từ khóa",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Thiết bị dịch tại biên",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0343",
+    "id": "502bc474-9474-4ce2-afbe-6799bc065779",
+    "code": "DATN-343",
+    "name": "Xây dựng mô hình AI sinh kịch bản tình huống biên (corner case) cho xe tự lái từ ngôn ngữ tự nhiên và mô phỏng trên CARLA",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0344",
+    "id": "188a0f3d-a39e-41c2-b25b-510bd9c7161a",
+    "code": "DATN-344",
+    "name": "Xây dựng và phát triển trò chơi hành động – phiêu lưu về hành trình khám phá vùng đất huyền bí và chinh phục những thử thách",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0345",
+    "id": "eb10186a-1a6f-42db-b753-6ab54a12e175",
+    "code": "DATN-345",
+    "name": "Điều khiển drone tự động bám theo người dựa trên thị giác máy tính trên nền tảng PX4",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Drone theo dõi người",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0346",
+    "id": "1ba6fffd-ab72-41b4-a391-d2c1395f5a74",
+    "code": "DATN-346",
+    "name": "Nghiên cứu bàn giao mục tiêu từ hệ thống camera mặt đất sang drone: định vị người trên bản đồ khuôn viên và tái nhận dạng từ góc nhìn trên cao",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam | Ghi chú: Đề tài nhóm: Drone theo dõi người",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0347",
+    "id": "624b7b95-6d2b-47f8-bedc-473dd286b18b",
+    "code": "DATN-347",
+    "name": "Xây dựng hệ thống AI mô phỏng phỏng vấn tuyển dụng thích ứng và đánh giá ứng viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0348",
+    "id": "3badbcdc-d999-4176-b3da-33aa104183b7",
+    "code": "DATN-348",
+    "name": "Xây dựng hệ thống điều phối chế biến và quản lý thanh toán nhà hàng tích hợp API và trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Duy Khương | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0349",
+    "id": "bd223fdc-ae0c-4a74-b451-7f0f036efe29",
+    "code": "DATN-349",
+    "name": "Xây dựng hệ thống đặt món và quản lý trải nghiệm khách hàng trong nhà hàng tích hợp API và trí tuệ nhân tạo",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Duy Khương | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0350",
+    "id": "6f6b3bcb-740c-4f8d-8ecd-6b4c42cd24d0",
+    "code": "DATN-350",
+    "name": "Xây dựng hệ thống tư vấn lựa chọn học phần cá nhân hóa dựa trên học máy",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0351",
+    "id": "7b267189-9112-4fb0-8e42-a11f11786d15",
+    "code": "DATN-351",
+    "name": "Phát triển ứng dụng quản lý chi tiêu cá nhân tích hợp OCR và phân loại giao dịch bằng học máy",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0352",
+    "id": "4d9eb057-6427-4b6e-8102-cf2f8c021593",
+    "code": "DATN-352",
+    "name": "Ứng dụng học máy và trí tuệ nhân tạo có khả năng giải thích trong dự báo nhu cầu tiêu thụ sản phẩm",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0353",
+    "id": "48da050a-6dc6-4da4-ae4e-f004bbe54ed2",
+    "code": "DATN-353",
+    "name": "Xây dựng hệ thống lưu trữ và tra cứu video đóng gói theo đơn hàng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0354",
+    "id": "3b6bc05c-82f9-4485-a362-02701189efe0",
+    "code": "DATN-354",
+    "name": "Xây dựng nền tảng EduConnect hỗ trợ kết nối và giải quyết yêu cầu trong trường đại học",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0355",
+    "id": "8b1f2625-6f6c-44a3-bef5-d016e7acd57e",
+    "code": "DATN-355",
+    "name": "Xây dựng hệ thống hỗ trợ quản lý, hướng dẫn và theo dõi tiến độ đồ án tốt nghiệp",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0356",
+    "id": "ab297253-aa72-4cff-b7dd-17c5a898ed2c",
+    "code": "DATN-356",
+    "name": "Phát triển ứng dụng nhận diện và phân loại rác thải trên thiết bị di động sử dụng học sâu",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0357",
+    "id": "d40e85a3-f0b4-496c-b446-87b95188eccb",
+    "code": "DATN-357",
+    "name": "Xây dựng hệ thống quản lý và theo dõi quá trình thực tập của sinh viên tại doanh nghiệp",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0358",
+    "id": "16406a6c-0f23-475c-9381-40cba6e4baee",
+    "code": "DATN-358",
+    "name": "Xây dựng hệ thống quản lý bán hàng đa chi nhánh kết nối thương mại điện tử, POS và ERP",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0359",
+    "id": "0a993307-d1ca-485f-bed6-61126490cf21",
+    "code": "DATN-359",
+    "name": "Phát triển ứng dụng dịch lời nói thành phụ đề song ngữ trên điện thoại hỗ trợ hiển thị qua kính XREAL",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0360",
+    "id": "2302c937-bbbb-413d-a441-bbcb27020c59",
+    "code": "DATN-360",
+    "name": "Xây dựng hệ thống quản lý căn tin học đường tích hợp thanh toán không tiền mặt và tra cứu thông tin dinh dưỡng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0361",
+    "id": "16ba3020-1a9c-4610-b544-bf28e2680b54",
+    "code": "DATN-361",
+    "name": "Xây dựng hệ thống quản lý tài sản công nghệ thông tin tích hợp trợ lý tra cứu bằng AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0362",
+    "id": "9ed2020a-4c17-4331-9e06-71be79bf2165",
+    "code": "DATN-362",
+    "name": "hệ thống quản lý sự kiện và đặt vé thông minh tích hợp AI hỗ trợ tìm kiếm và chăm sóc khách hàng.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0363",
+    "id": "c2258fc7-fc0a-45ea-950f-139cab79ec16",
+    "code": "DATN-363",
+    "name": "Xây dựng hệ thống hỗ trợ tuyển dụng và quản lý đánh giá ứng viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0364",
+    "id": "cb29d386-a72a-49e0-827b-dc2dfa0515b8",
+    "code": "DATN-364",
+    "name": "Xây dựng hệ thống quản lý sự kiện và kiểm soát tham dự bằng mã QR",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0365",
+    "id": "9ae1c3a0-5248-4649-a32b-8d730ce54096",
+    "code": "DATN-365",
+    "name": "Nghiên cứu và phát triển ứng dụng thử trang phục ảo qua camera và ảnh tải lên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0366",
+    "id": "8d7251ea-0fc3-46ad-969d-268da38573e1",
+    "code": "DATN-366",
+    "name": "Xây dựng trợ lý hỏi đáp tài liệu nội bộ ứng dụng kỹ thuật RAG",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0367",
+    "id": "13b3eb30-c84f-4313-bf77-509bc691e110",
+    "code": "DATN-367",
+    "name": "Hệ thống quản lý thực tập và đánh giá năng lực sinh viên",
+    "description": "Đợt: Đợt 2 | GVHD 2: Nguyễn Thế Huy Hoàng | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0368",
+    "id": "a58d2a7a-a6bf-4378-80cd-0aed9ac718fa",
+    "code": "DATN-368",
+    "name": "Xây dựng hệ thống quản lý công việc dự án và hỗ trợ đánh giá hiệu suất nhóm",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0369",
+    "id": "54116abb-47f9-49ce-8885-8e092a33d026",
+    "code": "DATN-369",
+    "name": "Xây dựng hệ thống hỗ trợ phân tích kinh doanh bán lẻ thông qua trực quan hóa dữ liệu",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0370",
+    "id": "1080fc26-0032-4f0a-9f63-0048fc5c5a47",
+    "code": "DATN-370",
+    "name": "Nghiên cứu và phát triển hệ thống chấm công thông minh sử dụng nhận diện khuôn mặt trên thiết bị Edge AI",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0371",
+    "id": "59859040-12b5-4cb3-8beb-b3e75a8d1c6f",
+    "code": "DATN-371",
+    "name": "Phát triển hệ thống chấm công bằng nhận diện khuôn mặt ứng dụng trí tuệ nhân tạo tại biên",
+    "description": "Đợt: Đợt 1 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0372",
+    "id": "26cec514-29c1-4104-9fb6-17e417582d80",
+    "code": "DATN-372",
+    "name": "Phát triển hệ thống đặt lịch và quản lý lịch hẹn dịch vụ trên nền tảng web và di động",
+    "description": "Đợt: Đợt 1 | GVHD 2: Lương Đức Mạnh | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0373",
+    "id": "77714000-3108-4418-a508-c2834303261d",
+    "code": "DATN-373",
+    "name": "Xây dựng hệ thống quản lý nhân sự tập trung tích hợp trợ lý AI hỗ trợ tra cứu thông tin nhân sự.",
+    "description": "Đợt: Đợt 1 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0374",
+    "id": "618f5e37-8ca1-4ef9-ad42-005384044349",
+    "code": "DATN-374",
+    "name": "Ứng dụng học sâu trong nhận diện một số loài cây thuốc dựa trên hình ảnh lá",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0375",
+    "id": "48dd2c7a-3cd4-4a08-983e-723ed7174150",
+    "code": "DATN-375",
+    "name": "Xây dựng hệ thống tra cứu và phân tích đặc điểm hình thái của một số cây thuốc",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0376",
+    "id": "89c078fc-0192-469a-9242-5d6ca8d5a79d",
+    "code": "DATN-376",
+    "name": "Hệ thống Chatbot tra cứu thông tin từ sổ tay sinh viên",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0377",
+    "id": "9c4fb1bc-ddcc-4b4c-8d06-5934f3b811ce",
+    "code": "DATN-377",
+    "name": "Xây dựng hệ thống nhận diện và phân loại chi tiết bu-lông, đai ốc",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0378",
+    "id": "2dac2154-bb54-4e28-8b43-6478fb8f382d",
+    "code": "DATN-378",
+    "name": "Xây dựng hệ thống phát hiện phương tiện từ ảnh camera trên cao",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0379",
+    "id": "c06a4076-6e1d-47da-9a34-a5195f2085e2",
+    "code": "DATN-379",
+    "name": "Ứng dụng học sâu trong nhận diện một số bệnh trên dựa trên hình ảnh lá cây cà chua",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0380",
+    "id": "eaf73dfc-0f3d-4f67-b83f-2388674aeb89",
+    "code": "DATN-380",
+    "name": "Xây dựng hệ thống theo dõi và đếm phương tiện giao thông từ video",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0381",
+    "id": "b1915c82-fbf7-4ae3-a35d-afa37eb89b1d",
+    "code": "DATN-381",
+    "name": "Xây dựng hệ thống đánh giá diện tích và mật độ vết nứt từ ảnh",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0382",
+    "id": "a62175dd-4907-4113-8ded-323c538d43f0",
+    "code": "DATN-382",
+    "name": "So sánh các mô hình phát hiện vật thể trong phát hiện lỗi PCB",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0383",
+    "id": "6cf7f110-6c7c-4fcf-9088-ec7a979f21aa",
+    "code": "DATN-383",
+    "name": "Xây dựng hệ thống phân vùng vết nứt mặt đường bằng học sâu",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0384",
+    "id": "50915446-4cf0-4c04-99d7-473690daaf20",
+    "code": "DATN-384",
+    "name": "Xây dựng hệ thống định vị vùng lỗi trên sản phẩm bằng anomaly detection",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0385",
+    "id": "b5d801f2-1205-4619-9e54-36b78c4664a6",
+    "code": "DATN-385",
+    "name": "Xây dựng hệ thống phát hiện và phân loại hư hỏng mặt đường",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0386",
+    "id": "b854402f-224b-418a-a2d9-7d25452e649c",
+    "code": "DATN-386",
+    "name": "Xây dựng hệ thống phân vùng đối tượng từ ảnh bằng học sâu",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0387",
+    "id": "b4cf17be-e324-4b07-95a2-fc5c440b5c93",
+    "code": "DATN-387",
+    "name": "Xây dựng hệ thống phát hiện lỗi bảng mạch điện tử",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0388",
+    "id": "2b16a503-cba6-4484-b03d-a3d38c639e8a",
+    "code": "DATN-388",
+    "name": "Xây dựng hệ thống phát hiện ổ gà trên đường từ ảnh camera hành trình",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0389",
+    "id": "b9ad8e38-d948-4923-8b61-9ae28ef13c86",
+    "code": "DATN-389",
+    "name": "Xây dựng hệ thống phát hiện thiếu hoặc sai vị trí linh kiện",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0390",
+    "id": "5d9b7f60-9e49-4007-8378-7e5309c08d97",
+    "code": "DATN-390",
+    "name": "Nghiên cứu so sánh các mô hình học chuyển giao trong nhận diện vết nứt bê tông",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0391",
+    "id": "30246538-b771-443f-86f6-176f436880e1",
+    "code": "DATN-391",
+    "name": "Xây dựng hệ thống phát hiện bất thường bề mặt sản phẩm công nghiệp",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0392",
+    "id": "ed45dff8-ccd7-498c-8ef8-dfb7e6316f2e",
+    "code": "DATN-392",
+    "name": "Xây dựng ứng dụng kết nối và quản lý dịch vụ dọn dẹp, vệ sinh công nghiệp / nhà ở theo giờ",
+    "description": "Đợt: Đợt 2 | GVHD 2: Hoàng Phương Huế | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0393",
+    "id": "3c0f51cc-ad8b-4c51-bdd1-e87af3d2d2b4",
+    "code": "DATN-393",
+    "name": "Xây dựng hệ thống nhận diện vết nứt trên kết cấu bê tông sử dụng học sâu",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0394",
+    "id": "f0b72654-c107-413c-8c39-a0e6c51353d7",
+    "code": "DATN-394",
+    "name": "Xây dựng hệ thống Quản lý văn bản tại trường Đại học Đại Nam tích hợp AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0395",
+    "id": "dbb3559e-6d35-4ae6-8cdd-a09fe3229b6f",
+    "code": "DATN-395",
+    "name": "Hệ thống AI hỗ trợ kết nối sinh viên – nhà trường – doanh nghiệp, trong đó hệ thống sử dụng quá trình học tập, năng lực, thành tích và định hướng nghề nghiệp của sinh viên.",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0396",
+    "id": "e1256cbb-6d73-4de6-bb0b-c1a463cdc874",
+    "code": "DATN-396",
+    "name": "Xây dựng hệ thống Quản lý Ký túc xá thông minh tối ưu việc phân bổ phòng",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0397",
+    "id": "670cf286-a715-43a3-bfa3-2b98a9475906",
+    "code": "DATN-397",
+    "name": "Xây dựng hệ thống đặt vé xem phim trên nền tảng di động tích hợp trợ lý AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0398",
+    "id": "b57a339e-7e61-4a73-8873-a197bd4bd932",
+    "code": "DATN-398",
+    "name": "Phát hiện người lái xe không thắt dây an toàn dựa trên dữ liệu ảnh tĩnh",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0399",
+    "id": "8ffad3c9-e58e-4b1f-acc5-33986f412763",
+    "code": "DATN-399",
+    "name": "Xây dựng hệ thống trợ lý học tập thông minh với RAG, giúp cá nhân hóa nâng cao hiệu quả trong học tập",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0400",
+    "id": "26178c93-ced2-42b8-b777-e81c6dacff05",
+    "code": "DATN-400",
+    "name": "Xây dựng nền tảng học trực tuyến tích hợp nhận diện mức độ bối rối qua hình ảnh và trợ lý AI hỗ trợ giải thích bài học",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0401",
+    "id": "1d46dea8-fa4c-4c2c-9625-9179985c2fa5",
+    "code": "DATN-401",
+    "name": "Xây dựng hệ thống quản lý hoạt động khám chữa bệnh và vận hành bệnh viện có tích hợp AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0402",
+    "id": "af244cb7-4563-42fe-b7ff-87b26bb0ce43",
+    "code": "DATN-402",
+    "name": "Phát triển hệ thống quản lý và vận hành nhà trọ thông minh tích hợp AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0403",
+    "id": "8d99da99-9d7b-4fb5-9694-2eb2ac83ac17",
+    "code": "DATN-403",
+    "name": "Ứng dụng AI xây dựng hệ thống cảnh báo sớm nhiễm khuẩn máu",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0404",
+    "id": "a93aadca-67d6-4f4e-9012-c2c326b6dd2a",
+    "code": "DATN-404",
+    "name": "Nghiên cứu và xây dựng lớp kiểm soát lời gọi công cụ dựa trên chính sách và đánh giá rủi ro theo ngữ cảnh cho tác tử AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0405",
+    "id": "43bc603a-d2ac-4564-8d08-223df3a88020",
+    "code": "DATN-405",
+    "name": "Xây dựng hệ thống Quản lý thư viện tại trường Đại học Đại Nam tích hợp AI",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0406",
+    "id": "ad5f12a9-5976-441b-9fde-49f04dbb787a",
+    "code": "DATN-406",
+    "name": "Sinh chuỗi tư thế ngôn ngữ ký hiệu từ gloss bằng VQ-VAE và Transformer Prior",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0407",
+    "id": "ba688a1a-48be-4897-8598-2b628eb41fd4",
+    "code": "DATN-407",
+    "name": "Xây dựng hệ thống Quản lý thư viện tại trường Đại học Đại Nam sử dụng AI trong tìm kiếm",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0408",
+    "id": "eb65bc0d-2abb-4bcd-a440-f8d3db3796b1",
+    "code": "DATN-408",
+    "name": "Nghiên cứu và triển khai ứng dụng AI Agent bằng công cụ Langflow",
+    "description": "Đợt: Đợt 1 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0409",
+    "id": "78bd6ecb-7ad6-4728-9605-5af19c07ec06",
+    "code": "DATN-409",
+    "name": "Xây dựng hệ thống quản lý cửa hàng thực phẩm sạch tích hợp AI hỗ trợ dự báo nhu cầu hàng hóa",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0410",
+    "id": "32f0766f-94f5-424d-ae59-fd2e844a5f11",
+    "code": "DATN-410",
+    "name": "Nghiên cứu và xây dựng hệ thống quản lý ngân hàng câu hỏi và tổ chức thi trắc nghiệm trực tuyến tích hợp AI tự động sinh câu hỏi",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0411",
+    "id": "00ce1ef7-0619-46d2-890c-15900c601916",
+    "code": "DATN-411",
+    "name": "Phát triển nền tảng trợ lý học tập thông minh tích hợp RAG trong việc tra cứu, tổng hợp kiến thức tự động cho sinh viên",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0412",
+    "id": "61759ea5-4d10-4981-937c-bc266e1b4a51",
+    "code": "DATN-412",
+    "name": "Xây dựng hệ thống Quản lý và tra cứu Quy chế, Biểu mẫu tại Đại học Đại Nam tích hợp Trợ lý ảo AI",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0413",
+    "id": "81935997-41b4-4593-8506-1447f4b75b6d",
+    "code": "DATN-413",
+    "name": "Xây dựng hệ thống quản lý đàn gia súc, gia cầm tích hợp AI dự báo năng suất và hỗ trợ quản lý dịch bệnh",
+    "description": "Đợt: Đợt 2 | Loại GV: Cơ hữu | Đơn vị: Đại học Đại Nam",
+    "client_name": "K17",
+    "client_no": "Đợt 2",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0414",
+    "id": "26cb0405-afa5-4eea-baef-16e6ea7b5cfc",
+    "code": "DATN-414",
+    "name": "test demo",
+    "description": "test sp",
+    "client_name": "K17",
+    "client_no": "Đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0415",
+    "id": "6249a200-287d-4737-a814-b12d58263cd3",
+    "code": "DATN-415",
+    "name": "test demo",
+    "description": "testtttt",
+    "client_name": "K16",
+    "client_no": "đợt demo",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0416",
+    "id": "1dc8eabf-2c30-4ce7-9e25-e7e60a2b8f13",
+    "code": "DATN-416",
+    "name": "test demo 1",
+    "description": "cccc",
+    "client_name": "K16",
+    "client_no": "đợt demo",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0417",
+    "id": "c5a9006e-7180-4ef6-ae84-bcec2b405781",
+    "code": "DATN-418",
+    "name": "test demo",
+    "description": "zzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0418",
+    "id": "18721fcd-e2c5-45d3-89a4-e65ff34f0f4d",
+    "code": "DATN-419",
+    "name": "test demo 1",
+    "description": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0419",
+    "id": "3b35c332-72c8-4bec-ae4f-38b22e4371b8",
+    "code": "DATN-K15-01",
+    "name": "Hệ thống chấm công nhận diện khuôn mặt Edge AI",
+    "description": "Nhận diện khuôn mặt thời gian thực trên thiết bị biên cho doanh nghiệp vừa và nhỏ.",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 3
+  },
+  {
+    "topic_ref": "T0420",
+    "id": "3649445a-d709-4733-ba2d-190dd4a7d675",
+    "code": "DATN-K15-02",
+    "name": "Ứng dụng trí tuệ nhân tạo tại biên điểm danh nhân sự qua camera",
+    "description": "Xây dựng ứng dụng Edge AI điểm danh nhân sự qua camera IP thời gian thực.",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0421",
+    "id": "74165c5e-b000-4fbf-a9c1-210c86e53da7",
+    "code": "DATN-K15-03",
+    "name": "Phát triển trợ lý ảo hỏi đáp học vụ bằng xử lý ngôn ngữ tự nhiên (NLP)",
+    "description": "Chatbot tư vấn quy chế đào tạo đại học áp dụng kỹ thuật NLP và tìm kiếm ngữ nghĩa.",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0422",
+    "id": "7e6371a0-e913-4d09-9444-a03fa86174f4",
+    "code": "DATN-K15-04",
+    "name": "Xây dựng hệ thống phát hiện xâm nhập mạng IoT sử dụng học sâu",
+    "description": "Áp dụng Deep Learning phân tích lưu lượng và phát hiện tấn công mạng Internet vạn vật.",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0423",
+    "id": "8eabe740-78da-407c-9eb8-855f3cf128d0",
+    "code": "DATN-K15-05",
+    "name": "Website quản lý chuỗi cung ứng nông sản sạch ứng dụng Blockchain",
+    "description": "Lưu vết nguồn gốc nông sản minh bạch bằng hợp đồng thông minh chuỗi khối.",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 1
+  },
+  {
+    "topic_ref": "T0424",
+    "id": "c9577f65-55b8-4a4c-9241-2630536e8325",
+    "code": "DATN-K15-06",
+    "name": "Hệ thống nhận diện cảm xúc khuôn mặt bằng mạng học sâu CNN",
+    "description": "Phân loại biểu cảm khuôn mặt thời gian thực hỗ trợ đánh giá mức độ tập trung lớp học.",
+    "client_name": "K15",
+    "client_no": "đợt 1",
+    "status": 1
+  }
+]

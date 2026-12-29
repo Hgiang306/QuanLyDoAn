@@ -1,0 +1,189 @@
+<div id="defense-page">
+  <!-- Student Workspace -->
+  <div id="def-student-wrap" class="v3-hidden"></div>
+
+  <!-- Staff (GVHD / GVPB / Hội đồng / Admin) Workspace -->
+  <div id="def-staff-wrap" class="v3-hidden">
+    <div class="v3-def-kpis">
+      <div class="v3-kpi-card">
+        <div class="v3-kpi-top">
+          <span class="v3-kpi-label">Tổng đề tài</span>
+          <span class="v3-kpi-icon v3-bg-blue-soft"><i class="fa-solid fa-folder-open"></i></span>
+        </div>
+        <div class="v3-kpi-val" id="def-stat-total">0</div>
+        <div class="v3-kpi-sub">Thuộc phạm vi theo dõi</div>
+      </div>
+      <div class="v3-kpi-card">
+        <div class="v3-kpi-top">
+          <span class="v3-kpi-label">Chờ xét điều kiện</span>
+          <span class="v3-kpi-icon v3-bg-amber-soft"><i class="fa-regular fa-hourglass-half"></i></span>
+        </div>
+        <div class="v3-kpi-val" id="def-stat-pending">0</div>
+        <div class="v3-kpi-sub">Sinh viên đã nộp chờ duyệt</div>
+      </div>
+      <div class="v3-kpi-card">
+        <div class="v3-kpi-top">
+          <span class="v3-kpi-label">Đủ ĐK / Xếp Hội đồng</span>
+          <span class="v3-kpi-icon v3-bg-green-soft"><i class="fa-solid fa-circle-check"></i></span>
+        </div>
+        <div class="v3-kpi-val" id="def-stat-eligible">0</div>
+        <div class="v3-kpi-sub" id="def-stat-council-sub">0 đã xếp HĐ • 0 có GVPB</div>
+      </div>
+      <div class="v3-kpi-card">
+        <div class="v3-kpi-top">
+          <span class="v3-kpi-label">Tổng kết &amp; Công bố</span>
+          <span class="v3-kpi-icon v3-bg-indigo-soft"><i class="fa-solid fa-award"></i></span>
+        </div>
+        <div class="v3-kpi-val" id="def-stat-graded">0</div>
+        <div class="v3-kpi-sub" id="def-stat-published-sub">0 đã công bố điểm</div>
+      </div>
+    </div>
+
+    <!-- Staff Tabs & Quick Actions -->
+    <div class="v3-def-tabs-bar">
+      <div class="v3-def-tabs" id="def-staff-tabs">
+        <button type="button" class="v3-def-tab active" data-tab="eligibility">
+          <i class="fa-solid fa-file-shield"></i> 1. Hồ sơ &amp; Điều kiện
+        </button>
+        <button type="button" class="v3-def-tab" data-tab="council">
+          <i class="fa-solid fa-users-rectangle"></i> 2. Phản biện &amp; Hội đồng
+        </button>
+        <button type="button" class="v3-def-tab" data-tab="grading">
+          <i class="fa-solid fa-list-check"></i> 3. Chấm điểm Rubric &amp; Bảng điểm
+        </button>
+      </div>
+      <div class="v3-def-tabs-actions">
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm v3-hidden" id="btn-def-export-scores">
+          <i class="fa-solid fa-file-excel v3-text-success"></i> Xuất Bảng điểm
+        </button>
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-def-refresh">
+          <i class="fa-solid fa-rotate"></i> Làm mới
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab 1: Eligibility -->
+    <div id="def-tab-eligibility">
+      <div class="v3-card v3-def-table-card" id="def-table-container"></div>
+    </div>
+
+    <!-- Tab 2: Reviewer Assignment & Councils -->
+    <div id="def-tab-council" class="v3-hidden">
+      <div class="v3-card v3-p-16 v3-mb-16">
+        <div class="v3-flex-between v3-mb-12 v3-flex-wrap v3-gap-8">
+          <div>
+            <div class="v3-card-title"><i class="fa-solid fa-users-line v3-text-primary"></i> Danh sách Hội đồng Bảo vệ
+              &amp; Lịch</div>
+            <div class="v3-text-12 v3-text-muted">Mỗi đề tài được xếp vào Hội đồng sẽ tự động đồng bộ khung giờ &amp;
+              phòng lên Lịch biểu tháng</div>
+          </div>
+          <button type="button" class="v3-btn v3-btn-primary v3-btn-sm v3-hidden" id="btn-def-new-council">
+            <i class="fa-solid fa-plus"></i> Lập Hội đồng mới
+          </button>
+        </div>
+        <div id="def-councils-list"></div>
+      </div>
+
+      <div class="v3-card v3-def-table-card">
+        <div class="v3-p-16 v3-border-bottom">
+          <div class="v3-card-title"><i class="fa-solid fa-user-check v3-text-primary"></i> Phân công Giảng viên Phản
+            biện</div>
+          <div class="v3-text-12 v3-text-muted">Chỉ các đề tài đã được GVHD duyệt Đủ điều kiện mới được phân công GVPB
+            và xếp Hội đồng</div>
+        </div>
+        <div id="def-reviewer-table-container"></div>
+      </div>
+    </div>
+
+    <!-- Tab 3: OBE Rubric Grading & Scoreboard -->
+    <div id="def-tab-grading" class="v3-hidden">
+      <div class="v3-card v3-p-16 v3-mb-16">
+        <div class="v3-flex-between v3-flex-wrap v3-gap-8">
+          <div class="v3-flex v3-align-center v3-gap-8 v3-flex-wrap">
+            <span class="v3-badge v3-badge-blue" id="def-weights-pill">Trọng số: GVHD 30% • GVPB 30% • HĐ 40%</span>
+            <span class="v3-text-12 v3-text-muted" id="def-blind-note"><i class="fa-solid fa-eye-slash"></i> Chế độ chấm
+              kín: giảng viên chỉ xem được điểm của vai trò mình trước khi công bố</span>
+          </div>
+          <div class="v3-flex v3-gap-8 v3-flex-wrap">
+            <button type="button" class="v3-btn v3-btn-primary v3-btn-sm" id="btn-def-export-pdf">
+              <i class="fa-solid fa-file-pdf"></i> Xuất Biên bản / Phiếu điểm PDF
+            </button>
+            <div class="v3-flex v3-gap-8 v3-flex-wrap v3-hidden" id="def-admin-grade-actions">
+              <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-def-unlock-selected">
+                <i class="fa-solid fa-unlock"></i> Mở khóa chọn
+              </button>
+              <button type="button" class="v3-btn v3-btn-success v3-btn-sm" id="btn-def-publish-selected">
+                <i class="fa-solid fa-lock"></i> Công bố &amp; Khóa điểm đã chọn
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="v3-card v3-def-table-card" id="def-grading-table-container"></div>
+    </div>
+  </div>
+
+  <!-- Modal 1: Eligibility Review -->
+  <div class="v3-modal-backdrop v3-hidden" id="def-review-modal">
+    <div class="v3-modal-dialog v3-modal-dialog-md">
+      <div class="v3-modal-header">
+        <div>
+          <h3 class="v3-modal-title" id="def-modal-title">Xét điều kiện bảo vệ</h3>
+          <div class="v3-text-12 v3-text-muted" id="def-modal-subtitle"></div>
+        </div>
+        <button type="button" class="v3-modal-btn-close" id="btn-def-modal-close" title="Đóng"><i
+            class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="v3-modal-body" id="def-modal-body"></div>
+      <div class="v3-modal-footer v3-def-modal-footer">
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-def-act-reopen"><i
+            class="fa-solid fa-unlock"></i> Mở lại</button>
+        <div class="v3-flex v3-gap-8 v3-flex-wrap">
+          <button type="button" class="v3-btn v3-btn-outline-danger v3-btn-sm" id="btn-def-act-not-eligible"><i
+              class="fa-solid fa-ban"></i> Không đủ ĐK</button>
+          <button type="button" class="v3-btn v3-btn-warning v3-btn-sm" id="btn-def-act-revision"><i
+              class="fa-solid fa-pen-to-square"></i> Yêu cầu bổ sung</button>
+          <button type="button" class="v3-btn v3-btn-success v3-btn-sm" id="btn-def-act-eligible"><i
+              class="fa-solid fa-circle-check"></i> Đủ điều kiện bảo vệ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Council Creation / Edit -->
+  <div class="v3-modal-backdrop v3-hidden" id="def-council-modal">
+    <div class="v3-modal-dialog v3-modal-dialog-lg">
+      <div class="v3-modal-header">
+        <h3 class="v3-modal-title" id="def-council-modal-title">Lập Hội đồng Bảo vệ</h3>
+        <button type="button" class="v3-modal-btn-close" id="btn-def-council-close"><i
+            class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="v3-modal-body" id="def-council-modal-body"></div>
+      <div class="v3-modal-footer">
+        <button type="button" class="v3-btn v3-btn-outline" id="btn-def-council-cancel">Hủy</button>
+        <button type="button" class="v3-btn v3-btn-primary" id="btn-def-council-save"><i class="fa-solid fa-check"></i>
+          Lưu Hội đồng &amp; Đồng bộ Lịch</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: OBE Rubric Grading -->
+  <div class="v3-modal-backdrop v3-hidden" id="def-grade-modal">
+    <div class="v3-modal-dialog v3-modal-dialog-md">
+      <div class="v3-modal-header">
+        <div>
+          <h3 class="v3-modal-title" id="def-grade-modal-title">Chấm điểm theo Rubric OBE</h3>
+          <div class="v3-text-12 v3-text-muted" id="def-grade-modal-sub"></div>
+        </div>
+        <button type="button" class="v3-modal-btn-close" id="btn-def-grade-close"><i
+            class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="v3-modal-body" id="def-grade-modal-body"></div>
+      <div class="v3-modal-footer">
+        <button type="button" class="v3-btn v3-btn-outline" id="btn-def-grade-cancel">Đóng</button>
+        <button type="button" class="v3-btn v3-btn-primary" id="btn-def-grade-save"><i class="fa-solid fa-check"></i>
+          Lưu điểm Rubric</button>
+      </div>
+    </div>
+  </div>
+</div>

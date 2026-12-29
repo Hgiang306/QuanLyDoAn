@@ -1,0 +1,8 @@
+{
+  "requests": 100,
+  "p95_ms": 199.96,
+  "errors": 0,
+  "corpus_size": 425,
+  "scope": "Authenticated single-similarity endpoint on isolated two-worker server; full current corpus incl one temporary unrelated fixture project",
+  "k15_topics_compared_single_vs_batch": 8
+}

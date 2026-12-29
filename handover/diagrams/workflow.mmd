@@ -1,0 +1,17 @@
+stateDiagram-v2
+    [*] --> G1
+    G1 --> G2: G1 đạt
+    G2 --> G3: G2 đạt
+    G3 --> XetHoSo: G3 đạt
+    XetHoSo --> G4: GVHD xác nhận đủ điều kiện
+    G4 --> CongBo: đủ GVHD/GVPB/mọi phiếu HĐ
+    CongBo --> KhoaDiem: công bố đồng thời khóa
+    KhoaDiem --> G4: thu hồi công bố, mở khóa có lý do
+    state G1 {
+        [*] --> ChuaNop
+        ChuaNop --> ChoDuyet: trong hạn, tài liệu hợp lệ
+        ChoDuyet --> CanBoSung: GVHD nhận xét
+        CanBoSung --> ChoDuyet: nộp revision mới, giữ bản cũ
+        ChoDuyet --> DaDat: GVHD duyệt
+    }
+    note right of G2: G2/G3 có cùng chu trình nộp-duyệt như G1

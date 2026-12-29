@@ -1,0 +1,71 @@
+﻿case_id,split,proposed_label,label_status,query,accepted_codes,retrieved_at_3,target_warning_at_3,any_warning,top1_code,top1_score_pct,top3_codes,best_target_rank,best_target_score_pct
+c01,calibration,duplicate,assistant_authored_not_teacher_reviewed,Chấm công nhân viên bằng nhận diện khuôn mặt chạy Edge AI,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-01,46.26,DATN-K15-01|DATN-K15-02|DATN-K15-06,1,46.26
+c02,calibration,duplicate,assistant_authored_not_teacher_reviewed,Điểm danh nhân sự qua camera sử dụng trí tuệ nhân tạo tại biên,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-02,85.22,DATN-K15-02|DATN-K15-01,1,85.22
+c03,calibration,duplicate,assistant_authored_not_teacher_reviewed,Trợ lý ảo hỏi đáp quy chế đào tạo đại học bằng NLP,DATN-K15-03,True,True,True,DATN-K15-03,63.75,DATN-K15-03|DATN-K15-06,1,63.75
+c04,calibration,duplicate,assistant_authored_not_teacher_reviewed,Chatbot giải đáp học vụ cho sinh viên dùng xử lý ngôn ngữ tự nhiên,DATN-K15-03,True,True,True,DATN-K15-03,51.57,DATN-K15-03|DATN-K15-06,1,51.57
+c05,calibration,duplicate,assistant_authored_not_teacher_reviewed,Phát hiện xâm nhập mạng IoT bằng Deep Learning,DATN-K15-04,True,True,True,DATN-K15-04,83.65,DATN-K15-04|DATN-K15-06,1,83.65
+c06,calibration,duplicate,assistant_authored_not_teacher_reviewed,Giám sát tấn công mạng Internet vạn vật sử dụng học sâu,DATN-K15-04,True,True,True,DATN-K15-04,54.16,DATN-K15-04|DATN-K15-06,1,54.16
+c07,calibration,duplicate,assistant_authored_not_teacher_reviewed,Truy xuất nguồn gốc nông sản sạch với Blockchain,DATN-K15-05,True,True,True,DATN-K15-05,55.02,DATN-K15-05,1,55.02
+c08,calibration,duplicate,assistant_authored_not_teacher_reviewed,Quản lý chuỗi cung ứng nông sản bằng hợp đồng thông minh chuỗi khối,DATN-K15-05,True,True,True,DATN-K15-05,81.45,DATN-K15-05,1,81.45
+c09,calibration,duplicate,assistant_authored_not_teacher_reviewed,Nhận diện cảm xúc khuôn mặt sử dụng CNN,DATN-K15-06,True,True,True,DATN-K15-06,60.01,DATN-K15-06|DATN-K15-01,1,60.01
+c10,calibration,duplicate,assistant_authored_not_teacher_reviewed,Phân loại biểu cảm gương mặt bằng mạng học sâu,DATN-K15-06,True,True,True,DATN-K15-06,65.8,DATN-K15-06|DATN-K15-04|DATN-K15-01,1,65.8
+c11,calibration,different,assistant_authored_not_teacher_reviewed,CNN phân loại bệnh trên lá cây cà chua,,False,False,False,DATN-K15-06,17.38,DATN-K15-06|DATN-K15-04,,
+c12,calibration,different,assistant_authored_not_teacher_reviewed,Chatbot tư vấn đặt món ăn cho nhà hàng,,False,False,False,DATN-K15-03,21.01,DATN-K15-03,,
+c13,calibration,different,assistant_authored_not_teacher_reviewed,Blockchain chuyển nhượng quyền sử dụng đất,,False,False,False,DATN-K15-05,9.1,DATN-K15-05,,
+c14,calibration,different,assistant_authored_not_teacher_reviewed,Phân loại rác thải bằng Edge AI và camera,,False,False,False,DATN-K15-02,22.54,DATN-K15-02|DATN-K15-06|DATN-K15-01,,
+c15,calibration,different,assistant_authored_not_teacher_reviewed,Website tính tiền lương nhân sự và thuế thu nhập,,False,False,False,DATN-K15-02,11.51,DATN-K15-02|DATN-K15-04,,
+c16,calibration,different,assistant_authored_not_teacher_reviewed,Cảm biến IoT giám sát độ ẩm đất trồng cây,,False,False,False,DATN-K15-04,8.41,DATN-K15-04|DATN-K15-06,,
+v01,validation,duplicate,assistant_authored_not_teacher_reviewed,Ứng dụng camera Edge AI ghi nhận điểm danh nhân viên tại doanh nghiệp,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-02,49.44,DATN-K15-02|DATN-K15-01,1,49.44
+v02,validation,duplicate,assistant_authored_not_teacher_reviewed,Xây dựng phần mềm chấm công bằng gương mặt trên thiết bị biên,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-01,45.86,DATN-K15-01|DATN-K15-02|DATN-K15-06,1,45.86
+v03,validation,duplicate,assistant_authored_not_teacher_reviewed,Nhận dạng khuôn mặt kết hợp trí tuệ nhân tạo tại biên để chấm công nhân sự,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-01,39.77,DATN-K15-01|DATN-K15-02|DATN-K15-06,1,39.77
+v04,validation,duplicate,assistant_authored_not_teacher_reviewed,Hệ thống điểm danh tự động cho nhân viên qua camera IP thời gian thực,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-02,63.47,DATN-K15-02|DATN-K15-01|DATN-K15-06,1,63.47
+v05,validation,duplicate,assistant_authored_not_teacher_reviewed,Chatbot NLP giải đáp quy chế đào tạo và học vụ đại học,DATN-K15-03,True,True,True,DATN-K15-03,66.43,DATN-K15-03|DATN-K15-06,1,66.43
+v06,validation,duplicate,assistant_authored_not_teacher_reviewed,Tư vấn học vụ sinh viên bằng trợ lý ảo xử lý ngôn ngữ tự nhiên,DATN-K15-03,True,True,True,DATN-K15-03,47.42,DATN-K15-03|DATN-K15-06,1,47.42
+v07,validation,duplicate,assistant_authored_not_teacher_reviewed,Phát triển công cụ hỏi đáp quy định đào tạo bằng chatbot NLP,DATN-K15-03,True,True,True,DATN-K15-03,44.23,DATN-K15-03,1,44.23
+v08,validation,duplicate,assistant_authored_not_teacher_reviewed,Ứng dụng tìm kiếm ngữ nghĩa và NLP cho trợ lý giải đáp học vụ,DATN-K15-03,True,True,True,DATN-K15-03,60.26,DATN-K15-03|DATN-K15-05|DATN-K15-06,1,60.26
+v09,validation,duplicate,assistant_authored_not_teacher_reviewed,Phân tích lưu lượng mạng IoT để phát hiện tấn công bằng Deep Learning,DATN-K15-04,True,True,True,DATN-K15-04,64.09,DATN-K15-04|DATN-K15-06|DATN-K15-05,1,64.09
+v10,validation,duplicate,assistant_authored_not_teacher_reviewed,Xây dựng phần mềm nhận diện xâm nhập trong mạng Internet vạn vật bằng học sâu,DATN-K15-04,True,True,True,DATN-K15-04,80.36,DATN-K15-04|DATN-K15-06|DATN-K15-01,1,80.36
+v11,validation,duplicate,assistant_authored_not_teacher_reviewed,Áp dụng Deep Learning giám sát và phát hiện xâm nhập IoT,DATN-K15-04,True,True,True,DATN-K15-04,51.74,DATN-K15-04|DATN-K15-06|DATN-K15-03,1,51.74
+v12,validation,duplicate,assistant_authored_not_teacher_reviewed,Hệ thống cảnh báo tấn công mạng Internet vạn vật sử dụng mô hình học sâu,DATN-K15-04,True,True,True,DATN-K15-04,54.16,DATN-K15-04|DATN-K15-06,1,54.16
+v13,validation,duplicate,assistant_authored_not_teacher_reviewed,Chuỗi khối lưu vết nguồn gốc nông sản sạch trong chuỗi cung ứng,DATN-K15-05,True,True,True,DATN-K15-05,71.47,DATN-K15-05|DATN-K15-04,1,71.47
+v14,validation,duplicate,assistant_authored_not_teacher_reviewed,Ứng dụng hợp đồng thông minh Blockchain minh bạch nguồn gốc nông sản,DATN-K15-05,True,True,True,DATN-K15-05,64.9,DATN-K15-05,1,64.9
+v15,validation,duplicate,assistant_authored_not_teacher_reviewed,Xây dựng hệ thống theo dõi chuỗi cung ứng nông sản dùng chuỗi khối,DATN-K15-05,True,True,True,DATN-K15-05,53.75,DATN-K15-05,1,53.75
+v16,validation,duplicate,assistant_authored_not_teacher_reviewed,Quản lý và truy xuất nông sản sạch với hợp đồng thông minh Blockchain,DATN-K15-05,True,True,True,DATN-K15-05,67.51,DATN-K15-05,1,67.51
+v17,validation,duplicate,assistant_authored_not_teacher_reviewed,CNN nhận dạng biểu cảm khuôn mặt trong lớp học,DATN-K15-06,True,True,True,DATN-K15-06,61.92,DATN-K15-06|DATN-K15-01|DATN-K15-03,1,61.92
+v18,validation,duplicate,assistant_authored_not_teacher_reviewed,Hệ thống học sâu phân loại cảm xúc gương mặt thời gian thực,DATN-K15-06,True,True,True,DATN-K15-06,54.24,DATN-K15-06|DATN-K15-01|DATN-K15-04,1,54.24
+v19,validation,duplicate,assistant_authored_not_teacher_reviewed,Phân tích cảm xúc khuôn mặt bằng mạng CNN học sâu,DATN-K15-06,True,True,True,DATN-K15-06,55.68,DATN-K15-06|DATN-K15-04|DATN-K15-01,1,55.68
+v20,validation,duplicate,assistant_authored_not_teacher_reviewed,Nhận diện biểu cảm gương mặt để đánh giá mức độ tập trung trong lớp học,DATN-K15-06,True,True,True,DATN-K15-06,69.53,DATN-K15-06|DATN-K15-01|DATN-K15-03,1,69.53
+v21,validation,different,assistant_authored_not_teacher_reviewed,Nhận diện bệnh viêm phổi trên ảnh X-quang bằng CNN,,False,False,False,DATN-K15-06,12.5,DATN-K15-06|DATN-K15-01,,
+v22,validation,different,assistant_authored_not_teacher_reviewed,Trợ lý ảo đặt lịch khám nha khoa bằng NLP,,False,False,False,DATN-K15-03,18.46,DATN-K15-03,,
+v23,validation,different,assistant_authored_not_teacher_reviewed,Dùng Blockchain quản lý giao dịch mua bán bất động sản,,False,False,False,DATN-K15-05,27.23,DATN-K15-05,,
+v24,validation,different,assistant_authored_not_teacher_reviewed,IoT điều khiển tưới nước tự động trong nhà kính,,False,False,False,DATN-K15-04,8.7,DATN-K15-04,,
+v25,validation,different,assistant_authored_not_teacher_reviewed,Ứng dụng bán quần áo và thanh toán trực tuyến,,False,False,False,,0,,,
+v26,validation,different,assistant_authored_not_teacher_reviewed,Camera phát hiện cháy rừng bằng trí tuệ nhân tạo tại biên,,False,False,False,DATN-K15-02,28.01,DATN-K15-02|DATN-K15-01,,
+v27,validation,different,assistant_authored_not_teacher_reviewed,Dự đoán giá căn hộ bằng mô hình Machine Learning,,False,False,False,DATN-K15-06,4.96,DATN-K15-06,,
+v28,validation,different,assistant_authored_not_teacher_reviewed,Quản lý đặt phòng khách sạn và hóa đơn điện tử,,False,False,False,DATN-K15-05,15.08,DATN-K15-05,,
+v29,validation,different,assistant_authored_not_teacher_reviewed,Phân loại bình luận mua hàng tích cực tiêu cực bằng xử lý ngôn ngữ tự nhiên,,False,False,False,DATN-K15-06,9.17,DATN-K15-06|DATN-K15-03|DATN-K15-04,,
+v30,validation,different,assistant_authored_not_teacher_reviewed,Lập trình trò chơi cờ vua đối kháng hai người,,False,False,False,,0,,,
+v31,validation,overlap,assistant_authored_not_teacher_reviewed,Kiểm soát cửa ra vào bằng nhận diện khuôn mặt Edge AI,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-01,44.92,DATN-K15-01|DATN-K15-06|DATN-K15-02,1,44.92
+v32,validation,overlap,assistant_authored_not_teacher_reviewed,Blockchain truy xuất nguồn gốc thuốc trong chuỗi cung ứng dược phẩm,DATN-K15-05,True,False,False,DATN-K15-05,31.09,DATN-K15-05,1,31.09
+v33,validation,overlap,assistant_authored_not_teacher_reviewed,Đánh giá mức độ tập trung học sinh bằng nhận diện cảm xúc gương mặt,DATN-K15-06,True,True,True,DATN-K15-06,65.48,DATN-K15-06|DATN-K15-01|DATN-K15-03,1,65.48
+v34,validation,overlap,assistant_authored_not_teacher_reviewed,Chatbot hỏi đáp lịch thi và đăng ký học phần cho sinh viên đại học,DATN-K15-03,True,False,False,DATN-K15-03,29.7,DATN-K15-03|DATN-K15-06,1,29.7
+h01,challenge,duplicate,assistant_authored_not_teacher_reviewed,Công cụ Edge AI nhận dạng gương mặt nhân viên để điểm danh tự động,DATN-K15-01|DATN-K15-02,True,True,True,DATN-K15-01,40.52,DATN-K15-01|DATN-K15-02|DATN-K15-06,1,40.52
+h02,challenge,duplicate,assistant_authored_not_teacher_reviewed,Chấm công tại doanh nghiệp dùng camera và trí tuệ nhân tạo tại biên,DATN-K15-01|DATN-K15-02,True,False,False,DATN-K15-01,34.46,DATN-K15-01|DATN-K15-02,1,34.46
+h03,challenge,duplicate,assistant_authored_not_teacher_reviewed,Ứng dụng NLP xây dựng trợ lý ảo hỗ trợ hỏi đáp học vụ sinh viên,DATN-K15-03,True,True,True,DATN-K15-03,55.27,DATN-K15-03|DATN-K15-06,1,55.27
+h04,challenge,duplicate,assistant_authored_not_teacher_reviewed,Chatbot tìm kiếm ngữ nghĩa giải đáp quy chế đào tạo đại học,DATN-K15-03,True,True,True,DATN-K15-03,62.67,DATN-K15-03|DATN-K15-06,1,62.67
+h05,challenge,duplicate,assistant_authored_not_teacher_reviewed,Học sâu phân tích dữ liệu mạng Internet vạn vật nhằm phát hiện xâm nhập,DATN-K15-04,True,True,True,DATN-K15-04,67.67,DATN-K15-04|DATN-K15-06,1,67.67
+h06,challenge,duplicate,assistant_authored_not_teacher_reviewed,Mô hình Deep Learning phát hiện tấn công trên lưu lượng mạng IoT,DATN-K15-04,True,True,True,DATN-K15-04,63.21,DATN-K15-04|DATN-K15-06|DATN-K15-05,1,63.21
+h07,challenge,duplicate,assistant_authored_not_teacher_reviewed,Hợp đồng thông minh Blockchain truy xuất nông sản trong chuỗi cung ứng,DATN-K15-05,True,True,True,DATN-K15-05,61.69,DATN-K15-05,1,61.69
+h08,challenge,duplicate,assistant_authored_not_teacher_reviewed,Lưu vết nguồn gốc và quản lý chuỗi cung ứng nông sản bằng chuỗi khối,DATN-K15-05,True,True,True,DATN-K15-05,78.76,DATN-K15-05|DATN-K15-04,1,78.76
+h09,challenge,duplicate,assistant_authored_not_teacher_reviewed,Phân loại biểu cảm gương mặt người học qua mạng CNN,DATN-K15-06,True,True,True,DATN-K15-06,54.6,DATN-K15-06|DATN-K15-04|DATN-K15-01,1,54.6
+h10,challenge,duplicate,assistant_authored_not_teacher_reviewed,Ứng dụng nhận diện cảm xúc khuôn mặt theo thời gian thực bằng học sâu,DATN-K15-06,True,True,True,DATN-K15-06,60.22,DATN-K15-06|DATN-K15-01|DATN-K15-02,1,60.22
+h11,challenge,different,assistant_authored_not_teacher_reviewed,Nhận diện chữ trên hóa đơn bằng OCR và camera,,False,False,False,DATN-K15-02,12.78,DATN-K15-02|DATN-K15-01|DATN-K15-06,,
+h12,challenge,different,assistant_authored_not_teacher_reviewed,Dự báo lượng điện tiêu thụ bằng Deep Learning,,False,False,False,DATN-K15-04,13.4,DATN-K15-04|DATN-K15-06,,
+h13,challenge,different,assistant_authored_not_teacher_reviewed,Lập trình website bán sách và giỏ hàng,,False,False,False,,0,,,
+h14,challenge,different,assistant_authored_not_teacher_reviewed,Phân tích âm thanh động cơ để dự đoán hỏng máy bằng CNN,,False,False,False,DATN-K15-04,10.26,DATN-K15-04|DATN-K15-06,,
+h15,challenge,different,assistant_authored_not_teacher_reviewed,Điều khiển đèn chiếu sáng thông minh sử dụng IoT,,False,False,False,DATN-K15-05,12.6,DATN-K15-05|DATN-K15-04,,
+h16,challenge,different,assistant_authored_not_teacher_reviewed,NLP phân loại chủ đề tin tức báo điện tử,,False,False,False,DATN-K15-06,10.02,DATN-K15-06|DATN-K15-03|DATN-K15-04,,
+h17,challenge,different,assistant_authored_not_teacher_reviewed,Chatbot tra cứu chính sách bảo hành thiết bị điện tử,,False,False,False,DATN-K15-03,7.16,DATN-K15-03|DATN-K15-01,,
+h18,challenge,different,assistant_authored_not_teacher_reviewed,Hệ thống Blockchain xác thực văn bằng chứng chỉ,,False,False,False,DATN-K15-05,9.1,DATN-K15-05,,
+h19,challenge,different,assistant_authored_not_teacher_reviewed,Tự động phân loại chất lượng quả cà chua bằng Edge AI,,False,False,False,DATN-K15-06,9.77,DATN-K15-06|DATN-K15-04|DATN-K15-02,,
+h20,challenge,different,assistant_authored_not_teacher_reviewed,Phát triển ứng dụng đặt xe du lịch trực tuyến,,False,False,False,,0,,,

@@ -1,0 +1,225 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Create Client</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#create_client/collection">List Client</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-12">
+    <div class="white-box form-horizontal form-material">
+      <h3 class="float-right">
+        <div block-bind="toolbar"></div>
+      </h3>
+      <div class="row">
+        <div class="col-lg-12">
+          <h4>Client Information</h4>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Client Name
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:name"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Contact Number</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:phone"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Account Manager</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  id="account_manager"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Industry</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  id="industry"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">About</div>
+                <textarea
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:about"
+                >
+                </textarea>
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Source</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  id="source"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Parent Client</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:parent_client"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Fax</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:fax"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Website</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:website"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-12">
+            <h4>Address Information</h4>
+            <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+              <div class="row mb-4">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Billing Street</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:billing_street"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Billing City</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:billing_city"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Billing Province</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:billing_province"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Billing Code</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:billing_code"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Billing Country</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:billing_country"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+              <div class="row mb-4">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Shipping Street</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:shipping_street"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Shipping City</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:shipping_city"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Shipping Province</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:shipping_province"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Shipping Code</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:shipping_code"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Shipping Country</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:shipping_country"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <h4>Attachment Information</h4>
+              <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+                <div class="row mb-4">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Client Contract</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      id="client_contract"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Others</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      id="others"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

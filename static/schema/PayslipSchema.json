@@ -1,0 +1,78 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "payroll_id": {
+        "type": "string"
+    },
+    "name": {
+        "type": "string",
+        "required": true
+    },
+    "name_for_search": {
+        "type": "string",
+        "required": true
+    },
+    "code": {
+        "type": "string",
+        "required": true
+    },
+    "present": {
+        "type": "number",
+        "default": 0
+    },
+    "absent": {
+        "type": "number",
+        "default": 0
+    },
+    "gross_salary": {
+        "type": "number",
+        "default": 0
+    },
+    "allowance_amount": {
+        "type": "number",
+        "default": 0
+    },
+    "allowances": {
+        "type": "string"
+    },
+    "deduction": {
+        "type": "number",
+        "default": 0
+    },
+    "deductions": {
+        "type": "string"
+    },
+    "net_salary": {
+        "type": "number",
+        "default": 0
+    },
+    "date_created": {
+        "type": "number",
+        "default": 0
+    },
+    "active": {
+        "type": "boolean",
+        "default": true
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "payroll": {
+        "type": "dict"
+    }
+}

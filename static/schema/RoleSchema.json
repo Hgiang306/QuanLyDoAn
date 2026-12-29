@@ -1,0 +1,40 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "role_code": {
+        "type": "string",
+        "required": true,
+        "length": 20
+    },
+    "role_name": {
+        "type": "string",
+        "required": true,
+        "length": 100
+    },
+    "description": {
+        "type": "string",
+        "length": 255
+    },
+    "tenant_id": {
+        "type": "string",
+        "required": true
+    },
+    "permissions": {
+        "type": "list"
+    }
+}

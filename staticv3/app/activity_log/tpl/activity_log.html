@@ -1,0 +1,141 @@
+<div id="activity-log-page">
+  <!-- KPI Strip -->
+  <div class="v3-alog-kpis">
+    <div class="v3-kpi-card">
+      <div class="v3-kpi-top">
+        <span class="v3-kpi-label">Tổng nhật ký</span>
+        <span class="v3-kpi-icon v3-bg-blue-soft v3-text-primary"><i class="fa-solid fa-clock-rotate-left"></i></span>
+      </div>
+      <div class="v3-kpi-val" id="alog-stat-total">0</div>
+      <div class="v3-kpi-sub">Toàn bộ lịch sử ghi nhận</div>
+    </div>
+    <div class="v3-kpi-card">
+      <div class="v3-kpi-top">
+        <span class="v3-kpi-label">Hôm nay</span>
+        <span class="v3-kpi-icon v3-bg-indigo-soft"><i class="fa-regular fa-calendar-check"></i></span>
+      </div>
+      <div class="v3-kpi-val" id="alog-stat-today">0</div>
+      <div class="v3-kpi-sub">Thao tác trong ngày</div>
+    </div>
+    <div class="v3-kpi-card">
+      <div class="v3-kpi-top">
+        <span class="v3-kpi-label">Tạo mới / Nộp bài</span>
+        <span class="v3-kpi-icon v3-bg-green-soft v3-text-success"><i class="fa-solid fa-plus"></i></span>
+      </div>
+      <div class="v3-kpi-val" id="alog-stat-create">0</div>
+      <div class="v3-kpi-sub">CREATE • SUBMIT • IMPORT</div>
+    </div>
+    <div class="v3-kpi-card">
+      <div class="v3-kpi-top">
+        <span class="v3-kpi-label">Cập nhật / Duyệt</span>
+        <span class="v3-kpi-icon v3-bg-amber-soft v3-text-warning"><i class="fa-solid fa-pen-to-square"></i></span>
+      </div>
+      <div class="v3-kpi-val" id="alog-stat-update">0</div>
+      <div class="v3-kpi-sub">UPDATE • EVALUATE • APPROVE</div>
+    </div>
+    <div class="v3-kpi-card">
+      <div class="v3-kpi-top">
+        <span class="v3-kpi-label">Xóa / Từ chối</span>
+        <span class="v3-kpi-icon v3-bg-red-soft v3-text-danger"><i class="fa-regular fa-trash-can"></i></span>
+      </div>
+      <div class="v3-kpi-val" id="alog-stat-delete">0</div>
+      <div class="v3-kpi-sub">DELETE • REJECT</div>
+    </div>
+  </div>
+
+  <!-- Filter & Action Toolbar -->
+  <div class="v3-card v3-p-16 v3-mb-16">
+    <div class="v3-alog-toolbar">
+      <div class="v3-alog-filters">
+        <div class="v3-alog-search-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" class="v3-input v3-alog-search-input" id="alog-search-input" placeholder="Tìm người thực hiện, mô tả, mã bản ghi, dữ liệu...">
+        </div>
+        <select class="v3-select v3-alog-select" id="alog-subject-filter">
+          <option value="">Tất cả Module</option>
+          <option value="Project">Đề tài ĐATN (Project)</option>
+          <option value="WeeklyReport">Báo cáo tuần (WeeklyReport)</option>
+          <option value="Registration">Đăng ký ĐATN (Registration)</option>
+          <option value="Employee">Thành viên / SV (Employee)</option>
+          <option value="Task">Công việc (Task)</option>
+          <option value="Announcement">Bảng tin (Announcement)</option>
+          <option value="Ticket">Phiếu thắc mắc (Ticket)</option>
+          <option value="Term">Đợt đồ án (Term)</option>
+          <option value="Settings">Quy định (Settings)</option>
+          <option value="Auth">Tài khoản (Auth)</option>
+        </select>
+        <select class="v3-select v3-alog-select" id="alog-action-filter">
+          <option value="">Tất cả Hành động</option>
+          <option value="CREATE">CREATE (Thêm mới)</option>
+          <option value="UPDATE">UPDATE (Cập nhật)</option>
+          <option value="DELETE">DELETE (Xóa)</option>
+          <option value="SUBMIT">SUBMIT (Nộp báo cáo)</option>
+          <option value="EVALUATE">EVALUATE (Đánh giá)</option>
+          <option value="APPROVE">APPROVE (Phê duyệt)</option>
+          <option value="REJECT">REJECT (Từ chối)</option>
+          <option value="IMPORT">IMPORT (Nhập Excel)</option>
+          <option value="LOGIN">LOGIN (Đăng nhập)</option>
+        </select>
+        <select class="v3-select v3-alog-select" id="alog-role-filter">
+          <option value="">Tất cả Vai trò</option>
+          <option value="admin">Admin</option>
+          <option value="lecturer">Giảng viên HD</option>
+          <option value="student">Sinh viên</option>
+        </select>
+        <div class="v3-alog-date-pair">
+          <div class="v3-alog-date-box">
+            <input type="date" class="v3-input" id="alog-from-date" title="Từ ngày">
+          </div>
+          <span class="v3-text-muted">→</span>
+          <div class="v3-alog-date-box">
+            <input type="date" class="v3-input" id="alog-to-date" title="Đến ngày">
+          </div>
+        </div>
+      </div>
+
+      <div class="v3-alog-actions">
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-alog-refresh" title="Tải lại">
+          <i class="fa-solid fa-rotate"></i> Làm mới
+        </button>
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-alog-clear-filter">
+          <i class="fa-solid fa-filter-circle-xmark"></i> Xóa lọc
+        </button>
+        <button type="button" class="v3-btn v3-btn-success v3-btn-sm" id="btn-alog-export">
+          <i class="fa-solid fa-file-excel"></i> Xuất Excel
+        </button>
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-danger v3-btn-sm v3-hidden" id="btn-alog-delete-selected">
+          <i class="fa-regular fa-trash-can"></i> Xóa đã chọn (<span id="alog-selected-cnt">0</span>)
+        </button>
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-danger v3-btn-sm" id="btn-alog-delete-all">
+          <i class="fa-solid fa-broom"></i> Xóa tất cả
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Table Card -->
+  <div class="v3-card v3-alog-table-card">
+    <div id="alog-table-container">
+      <div class="v3-empty-state">
+        <i class="fa-solid fa-circle-notch fa-spin empty-icon v3-text-primary"></i>
+        <div class="empty-title">Đang tải Nhật ký hoạt động...</div>
+      </div>
+    </div>
+
+    <div class="v3-alog-footer" id="alog-pagination-bar">
+      <div class="v3-alog-page-info" id="alog-page-summary">Hiển thị 0 kết quả</div>
+      <div class="v3-alog-page-controls">
+        <select class="v3-select v3-alog-pagesize" id="alog-page-size">
+          <option value="10">10 / trang</option>
+          <option value="20" selected>20 / trang</option>
+          <option value="50">50 / trang</option>
+          <option value="100">100 / trang</option>
+        </select>
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-alog-prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <span class="v3-alog-page-num" id="alog-page-indicator">Trang 1 / 1</span>
+        <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-alog-next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</div>
+

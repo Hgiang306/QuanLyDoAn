@@ -1,0 +1,47 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "author_id": {
+        "type": "string"
+    },
+    "author_profile_url": {
+        "type": "string"
+    },
+    "author_employee_id": {
+        "type": "string"
+    },
+    "author_name": {
+        "type": "string"
+    },
+    "post_id": {
+        "type": "string"
+    },
+    "sub_comment": {
+        "type": "number",
+        "default": 0
+    },
+    "parent_comment_id": {
+        "type": "string"
+    },
+    "content": {
+        "type": "string"
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

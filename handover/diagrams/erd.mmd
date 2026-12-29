@@ -1,0 +1,38 @@
+erDiagram
+    employee ||--o{ project : "author_id FK"
+    employee ||--o{ projects_employees : "employee_id FK"
+    project ||--o{ projects_employees : "project_id FK"
+    employee {
+        uuid id PK
+        string employee_no
+        string nick_name
+        jsonb tags
+    }
+    project {
+        uuid id PK
+        uuid author_id FK
+        string code
+        string client_name
+        string client_no
+        int status
+    }
+    projects_employees {
+        uuid id PK
+        uuid project_id FK
+        uuid employee_id FK
+        string role_code
+    }
+    post {
+        uuid id PK
+        string category_name
+        jsonb tags
+        bigint created_at
+        bigint updated_at
+    }
+    activity_log {
+        uuid id PK
+        string user_id "logical reference only"
+        string project_id "logical reference only"
+        jsonb content_changed
+    }
+%% No physical FK on Post or ActivityLog. JSON references described in README.md.

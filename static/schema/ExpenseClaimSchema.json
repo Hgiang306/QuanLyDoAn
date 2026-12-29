@@ -1,0 +1,112 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "task_id": {
+        "type": "string"
+    },
+    "project_id": {
+        "type": "string"
+    },
+    "name": {
+        "type": "string",
+        "required": true,
+        "length": 255
+    },
+    "name_for_search": {
+        "type": "string",
+        "length": 255
+    },
+    "description": {
+        "type": "string"
+    },
+    "creator_user_id": {
+        "type": "string"
+    },
+    "creator_employee_id": {
+        "type": "string"
+    },
+    "creator_name": {
+        "type": "string"
+    },
+    "report_to_id": {
+        "type": "string"
+    },
+    "report_to_name": {
+        "type": "string",
+        "length": 255
+    },
+    "claim_time": {
+        "type": "number"
+    },
+    "start_time": {
+        "type": "number"
+    },
+    "end_time": {
+        "type": "number"
+    },
+    "status": {
+        "type": "number",
+        "default": 1
+    },
+    "amount": {
+        "type": "number"
+    },
+    "currency_id": {
+        "type": "string"
+    },
+    "currency_no": {
+        "type": "string"
+    },
+    "exchange_rate": {
+        "type": "number"
+    },
+    "claim_amount": {
+        "type": "number"
+    },
+    "claim_currency_id": {
+        "type": "string"
+    },
+    "claim_currency_no": {
+        "type": "string"
+    },
+    "approve_time": {
+        "type": "number"
+    },
+    "reject_time": {
+        "type": "number"
+    },
+    "reject_reason": {
+        "type": "string"
+    },
+    "attachments": {
+        "type": "json",
+        "default": []
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "task": {
+        "type": "dict"
+    },
+    "project": {
+        "type": "dict"
+    },
+    "items": {
+        "type": "list"
+    }
+}

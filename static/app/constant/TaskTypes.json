@@ -1,0 +1,32 @@
+[
+    {
+        "value": 1,
+        "text": "Story",
+        "elem": "Story"
+    },
+    {
+        "value": 2,
+        "text": "Task",
+        "elem": "Task"
+    },
+    {
+        "value": 3,
+        "text": "Bug",
+        "elem": "Bug"
+    },
+    {
+        "value": 4,
+        "text": "Ticket",
+        "elem": "Ticket"
+    },
+    {
+        "value": 5,
+        "text": "Issue",
+        "elem": "Issue"
+    },
+    {
+        "value": 6,
+        "text": "Meeting",
+        "elem": "meeting"
+    }
+]

@@ -1,0 +1,737 @@
+<style>
+  /* POPUP CUSTOMER */
+
+  .popup-customer {
+      position: fixed;
+      top: 10%;
+      height: calc(100vh - 70px);
+      background: #345468;
+      z-index: 999;
+      right: 0px;
+      width: 0px;
+      display: block;
+      transition: all 1s;
+      color: #fff
+  }
+
+  .popup-close {
+      margin: 10px;
+      font-size: 20px;
+      color: #fff;
+      text-align: center;
+      padding-bottom: 5px;
+      border-bottom: 1px solid
+  }
+
+  .popup-active {
+      width: 350px;
+  }
+
+  #avar_menu_popup {
+      overflow: hidden;
+      position: absolute;
+      top: 3px;
+      width: 250px;
+      z-index: 991;
+      /* height: 468px; */
+      margin-top: 57px;
+      right: 0px;
+      margin-right: 4px;
+      transition: height 0.3s ease-in-out 0s;
+      max-height: calc(-61px + 100vh);
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0px 0px 3px 0px;
+      visibility: hidden;
+  }
+
+  #avar_menu_popup.active {
+      visibility: unset;
+  }
+</style>
+
+<!-- Navigation -->
+<nav class="navbar navbar-default navbar-static-top m-b-0">
+  <div class="navbar-header">
+    <div class="top-left-part hidden-xs">
+      <a class="logo" href="#index">
+        <b>
+          <img
+            src="https://static.lalanow.com.vn/crm/logo.png"
+            alt="home"
+            style="height: 40px; border-radius: 999px;"
+          />
+        </b>
+        <span
+          class="header-title hidden-sm hidden-xs"
+          style="font-size: 14px; font-weight: bold;"
+        >
+          <img src="" alt="home" style="display: none;" />{{title}}
+        </span>
+      </a>
+    </div>
+    <ul class="nav navbar-top-links navbar-left">
+      <li>
+        <a
+          class="navbar-toggle hidden-sm hidden-md hidden-lg"
+          href="javascript:void(0)"
+          data-toggle="collapse"
+          data-target=".navbar-collapse"
+          style="font-size: 17px; color: #fff;"
+        >
+          <span class="fas fa-bars"></span>
+        </a>
+      </li>
+      <li>
+        <a href="javascript:void(0);" id="top_bar_menu">
+          <i class="fas fa-caret-down mr-2"></i>Mở rộng
+          <!-- <i class="fas fa-map-signs" style="font-size: 20px;"></i> -->
+        </a>
+      </li>
+      <li>
+        <a href="{{host}}/sales">
+          <i class="fas fa-headset mr-2"></i>Chăm sóc KH</a
+        >
+      </li>
+      <li>
+        <a
+          href="#scheduler/calendar"
+          id="top_bar_calendar"
+          style="display: flex; align-items: center;"
+        >
+          <div
+            style="background-image: url({{static_url}}/images/icons/google-calendar-569190.webp);
+								width: 22px;
+								height: 22px;
+								background-size: cover;
+								background-position: center;
+								border-radius: 3px;"
+            class="mr-1"
+          ></div>
+          Lịch</a
+        >
+      </li>
+      <li style="position: relative;">
+        <a href="javascript:void(0);" id="top_bar_automation">
+          <i class="fas fa-sitemap mr-2"></i>Automation
+        </a>
+        <span
+          style="position: absolute;
+							 top: 1px;
+							 color: #dec515;
+							 right: -15px;
+							 border: 1px solid #dec515;
+							 font-size: 10px;"
+          class="btn-xs"
+          >PREMIUM</span
+        >
+      </li>
+      <li style="position: relative;">
+        <a href="#task" id="task">
+          <i class="fa fa-tasks mr-2 ml-4"></i>Task
+        </a>
+      </li>
+    </ul>
+    <ul class="nav navbar-top-links navbar-right pull-right">
+      <!-- <li>
+				<a href='javascript:void(0);' id="stringee_phone_clientX">
+					<i class="fas fa-phone"></i>
+				</a>
+			</li> -->
+      <li>
+        <select class="form-control pull-right row" id="header_tenant_select">
+          <option>___</option>
+        </select>
+      </li>
+      <li>
+        <a href="#config">
+          <span class="fa fa-sliders-h"></span>
+          <span class="hidden-sm hidden-xs">Thiết lập</span>
+        </a>
+      </li>
+      <li>
+        <a
+          href="javascript:void(0);"
+          id="upcrm_goto_other_app"
+          style="font-size: 20px; padding-left: 18px; padding-right: 18px;"
+        >
+          <i class="fas fa-grip-horizontal"></i>
+        </a>
+      </li>
+      <li>
+        <a class="profile-pic" href="javascript:void(0);" id="avar_menu">
+          <div class="avatar-circle"></div>
+          <b class="hidden-xs">_________</b>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div id="top_bar_menu_popup">
+    <div style="width: 100%; height: 100%; padding: 7.5px;">
+      <div class="row">
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a
+            href="#payment_method/collection"
+            style="display: grid; color: #61676a;"
+          >
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fab fa-cc-visa mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Phương thức thanh toán</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a href="#channel/collection" style="display: grid; color: #61676a;">
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fab fa-facebook-f mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Kênh</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a
+            href="#organization/collection"
+            style="display: grid; color: #61676a;"
+          >
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fas fa-building mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Công ty/Tổ chức</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a href="#user/collection" style="display: grid; color: #61676a;">
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fas fa-user mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Người dùng</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a
+            href="#usergroup/collection"
+            style="display: grid; color: #61676a;"
+          >
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fas fa-user-tag mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Nhóm người dùng</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a href="#role/collection" style="display: grid; color: #61676a">
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fas fa-user-tag mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Vai trò</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a
+            href="#workstation/collection"
+            style="display: grid; color: #61676a"
+          >
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fas fa-map-marked-alt mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Cơ sở bán hàng</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+          <a href="#customer/journey" style="display: grid; color: #61676a">
+            <div
+              class="waves-effect"
+              style="width: 100%;line-height: 26px; padding: 5px 10px;"
+            >
+              <i class="fas fa-route mr-2" style="font-size: 16px"></i>
+              <span class="hide-menu">Theo dõi hành trình KH</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="row" style="border-top: 1px solid #cccccc;">
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 10px;">
+          <a href="#statistic/customer" style="display: grid; color: #61676a">
+            <div
+              class="waves-effect"
+              style="text-align: center; height: 75px; width: 100%;"
+            >
+              <img
+                src="{{static_url}}/images/icons/analytics-user-icon.png"
+                style="height: 40px;"
+              />
+              <p class="hide-menu">Thống kê hội viên</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 10px;">
+          <a href="#statistic/promotion" style="display: grid; color: #61676a">
+            <div
+              class="waves-effect"
+              style="text-align: center; height: 75px; width: 100%;"
+            >
+              <img
+                src="{{static_url}}/images/icons/promotion-icon.png"
+                style="height: 40px;"
+              />
+              <p class="hide-menu">Thống kê chương trình</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 10px;">
+          <a href="#statistic/revenue" style="display: grid; color: #61676a">
+            <div
+              class="waves-effect"
+              style="text-align: center; height: 75px; width: 100%;"
+            >
+              <img
+                src="{{static_url}}/images/icons/increased-revenue-icon.png"
+                style="height: 40px;"
+              />
+              <p class="hide-menu">Thống kê doanh thu</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 10px;">
+          <a href="#statistic/item" style="display: grid; color: #61676a">
+            <div
+              class="waves-effect"
+              style="text-align: center; height: 75px; width: 100%;"
+            >
+              <img
+                src="{{static_url}}/images/icons/increased_statistic_icon.png"
+                style="height: 40px;"
+              />
+              <p class="hide-menu">Thống kê sản phẩm</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div
+      id="top_bar_menu_popup_close"
+      class="d-none"
+      style="position: fixed; top: 60px; left: 0px; width: 100vw; height: 100vh; z-index: -1;"
+    ></div>
+  </div>
+  <div id="upworkspace_goto_other_app_popup">
+    <div style="width: 100%; height: 100%; padding: 15px;">
+      <div class="row">
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+          <a href="{{account_url}}">
+            <div
+              style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/accounts-logo.png); background-size: cover; background-position: center; border-radius: 8px;"
+            ></div>
+            <p
+              style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;"
+            >
+              Accounts
+            </p>
+          </a>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+          <a href="{{wifi_url}}">
+            <div
+              style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/wifi-icon.png); background-size: cover; background-position: center; border-radius: 8px;"
+            ></div>
+            <p
+              style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;"
+            >
+              WiFi
+            </p>
+          </a>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+          <a href="{{crm_url}}">
+            <div
+              style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/crm-logo.png); background-size: cover; background-position: center; border-radius: 8px;"
+            ></div>
+            <p
+              style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;"
+            >
+              CRM
+            </p>
+          </a>
+        </div>
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+          <a href="{{chatbot_url}}">
+            <div
+              style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/chatbot-icon.jpg); background-size: cover; background-position: center; border-radius: 8px;"
+            ></div>
+            <p
+              style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;"
+            >
+              ChatBOT
+            </p>
+          </a>
+        </div>
+        <!-- <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+					<a href="https://game.upgo.vn/">
+						<div
+							style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/mini-game-icon.png); background-size: cover; background-position: center; border-radius: 8px;">
+						</div>
+						<p style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;">Mini Game</p>
+					</a>
+				</div> -->
+        <!-- <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 hide" style="padding: 15px;">
+					<a href="#">
+						<div
+							style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/landing-page-icon.svg); background-size: cover; background-position: center; border-radius: 8px;">
+						</div>
+						<p style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;">LandingPage
+						</p>
+					</a>
+				</div> -->
+        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+          <a href="{{pos_url}}">
+            <div
+              style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/upload/accounts/757322436824864.png); background-size: cover; background-position: center; border-radius: 8px;"
+            ></div>
+            <p
+              style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;"
+            >
+              POS
+            </p>
+          </a>
+        </div>
+        <!-- <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+					<a href="https://kho.upgo.vn/">
+						<div
+							style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/warehouse-icon.png); background-size: cover; background-position: center; border-radius: 8px;">
+						</div>
+						<p style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;">Kho</p>
+					</a>
+				</div>
+				<div class="col-lg-4 col-md-4 col-sm-4 col-xs-4" style="padding: 15px;">
+					<a href="https://workup.upgo.vn/">
+						<div
+							style="width: 100%; height: 100%; height: 80px; background-image: url(https://upstart.vn/static/images/icons/workup-icon.png); background-size: cover; background-position: center; border-radius: 8px;">
+						</div>
+						<p style="white-space: nowrap; text-align: center; font-weight: 400; color: #333;">Giao Việc</p>
+					</a>
+				</div> -->
+      </div>
+    </div>
+  </div>
+  <div id="stringee_phone_client_popup">
+    <!-- <div style="left: 360px;top: 45px;position: absolute;">
+            From Numbers:
+            <br />
+            <input id="numbers" type="text" placeholder="84899199586, 84899199586">
+            <br /><br />
+
+            Access token:
+            <br />
+            <textarea id="access_token" rows="4" cols="50">YOUR ACCESS TOKEN</textarea>
+            <br />
+            <button id="connect-btn" class="channels-control" tabindex="-1" data-ember-action="1866">
+                Connect
+            </button>
+            <button id="disconnect-btn" class="channels-control" tabindex="-1" data-ember-action="1866">
+                Disconnect
+            </button>
+
+            <br /><br />
+
+            <button id="make-call-btn" class="channels-control" tabindex="-1" data-ember-action="1866">
+                Make call from '1111' to '2222'
+            </button>
+
+            <button id="hangup-call-btn" class="channels-control" tabindex="-1" data-ember-action="1866">
+                Hangup current call
+            </button>
+
+			<br /><br />
+
+			<button id="answer-incoming-call-btn" class="channels-control" tabindex="-1" data-ember-action="1866">
+                Answer incoming call
+            </button>
+        </div> -->
+  </div>
+  <div id="avar_menu_popup">
+    <div style="width: 100%; height: 100%; padding: 10px;">
+      <div class="row">
+        <div class="col-12 col-md-12">
+          <span>
+            <a
+              href="javascript:void(0)"
+              id="btn_logout"
+              class="btn btn-danger btn-block btn-rounded waves-effect waves-light"
+              >Đăng xuất
+              <i class="fas fa-sign-out-alt fa-fw ml-2" aria-hidden="true"></i
+            ></a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /.navbar-header -->
+  <!-- /.navbar-top-links -->
+  <!-- /.navbar-static-side -->
+</nav>
+<!-- Left navbar-header -->
+<div class="navbar-default sidebar" role="navigation">
+  <div
+    class="sidebar-nav navbar-collapse slimscrollsidebar"
+    aria-expanded="false"
+  >
+    <ul class="nav" id="side-menu">
+      <li>
+        <a
+          class="waves-effect"
+          href="#index"
+          for="index"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Dashboard"
+        >
+          <i class="fa fa-compass fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Dashboard</span>
+        </a>
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#contact/collection"
+          for="contact/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Hội viên"
+        >
+          <i class="fas fa-user-graduate fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Hội viên</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#contact_category/collection"
+          for="contact_category/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Nhóm hội viên"
+        >
+          <i class="fas fa-users fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Nhóm hội viên</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#contact/ranking/collection"
+          for="contact/ranking/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Hạng hội viên"
+        >
+          <i class="fas fa-crown fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Hạng hội viên</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#ranking/rule"
+          for="ranking/rule"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Quy tắc tích điểm"
+        >
+          <i class="fas fa-ruler-combined fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Quy tắc tích điểm</span>
+        </a>
+      </li>
+      <!-- <li>
+				<a class="waves-effect" href="#ranking/score/collection" for="ranking/score/collection" data-toggle="tooltip" data-placement="right" title="Shop điểm hội viên">
+					<i class="fas fa-piggy-bank fa-fw" aria-hidden="true"></i><span class="hide-menu">Shop điểm hội viên</span>
+                </a>
+            </li> -->
+      <li>
+        <a
+          class="waves-effect"
+          href="#promotion/collection"
+          for="promotion/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Chương trình khuyến mãi"
+        >
+          <i class="fas fa-ad fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Chương trình khuyến mãi</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#coupon/collection"
+          for="coupon/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Quản lý Voucher"
+        >
+          <i class="fas fa-qrcode fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Quản lý Voucher</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#message-campaign/collection"
+          for="message-campaign/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Chiến dịch chăm sóc"
+        >
+          <i class="fas fa-bullhorn fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Chiến dịch chăm sóc</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#salesorder/collection"
+          for="salesorder/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Đơn hàng"
+        >
+          <i class="fas fa-receipt fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Đơn hàng</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#item/collection"
+          for="item/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Danh mục sản phẩm"
+        >
+          <i class="fas fa-boxes fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Danh mục sản phẩm</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#pricelist/collection"
+          for="pricelist/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Bảng giá"
+        >
+          <i class="fas fa-dollar-sign fa-fw"></i
+          ><span class="hide-menu">Bảng giá</span></a
+        >
+      </li>
+      <li>
+        <a
+          class="waves-effect"
+          href="#itemcategory/collection"
+          for="itemcategory/collection"
+          data-toggle="tooltip"
+          data-placement="right"
+          title="Nhóm sản phẩm"
+        >
+          <i class="fas fa-layer-group fa-fw" aria-hidden="true"></i
+          ><span class="hide-menu">Nhóm sản phẩm</span></a
+        >
+      </li>
+      <!-- <li>
+				<a class="waves-effect" href="#ship/collection" for="ship/collection" data-toggle="tooltip" data-placement="right" title="Phí vận chuyển">
+					<i class="fas fa-shipping-fast fa-fw" aria-hidden="true"></i><span class="hide-menu">Phí vận chuyển</span></a>
+            </li> -->
+      <!-- <li>
+				<a class="waves-effect" href="#workstation/collection" for="workstation/collection">
+					<i class="fas fa-map-marked-alt fa-fw" aria-hidden="true"></i><span class="hide-menu">Cơ sở bán hàng</span></a>
+			</li> -->
+    </ul>
+    <div class="center p-20 d-none">
+      <span class="hide-menu"
+        ><a
+          href="http://www.upstart.vn"
+          target="_blank"
+          class="btn btn-info btn-block btn-rounded waves-effect waves-light"
+          >Upgrade to Pro</a
+        ></span
+      >
+    </div>
+    <div class="center p-20 d-none">
+      <span class="hide-menu">
+        <a
+          href="javascript:void(0)"
+          id="btn_logout"
+          class="btn btn-danger btn-block btn-rounded waves-effect waves-light"
+          >Đăng xuất
+          <i class="fas fa-sign-out-alt fa-fw ml-2" aria-hidden="true"></i
+        ></a>
+      </span>
+    </div>
+  </div>
+</div>
+<!-- Left navbar-header end -->
+<!-- Page Content -->
+<div id="page-wrapper">
+  <div class="container-fluid">
+    <!-- RENDER CONTENT HERE -->
+  </div>
+  <!-- /.container-fluid -->
+  <footer class="main-footer text-center">
+    &copy;<strong>
+      <span style="color: #007bff;">UPGO</span>
+      <span style="color: #fbb116;">CRM</span>
+    </strong>
+    <span class="app-version"></span> - Powered by
+    <a href="https://upgo.vn" target="_blank"
+      ><span style="color: #3295ff;">UP</span
+      ><span style="color: #fb9900;">GO.vn</span></a
+    >
+    -
+    <a
+      class="text-danger"
+      target="_blank"
+      href="https://github.com/upgovn/CRM/issues"
+      ><i class="fas fa-exclamation-triangle"></i> Báo lỗi</a
+    >
+
+    <div class="btn-phone-call" id="stringee_phone_client">
+      <i class="fas fa-phone-square-alt" style="margin-top: -3px;"></i>
+    </div>
+  </footer>
+
+  <!-- <footer class="main-footer text-center">
+		&copy;<strong><a href="https://lalanow.vn" target="_blank">
+			<span style="color: #0c9444;">LaLaNow</span></a> <span style="color: #fbb116;">CRM</span></strong> <span class="app-version"></span> - Powered by <a href="https://upgo.vn" target="_blank"><span style="color: #3295ff;">UP</span><span style="color: #fb9900;">GO.vn</span>
+		</a> - <a class="text-danger" target="_blank" href="https://github.com/upgovn/CRM/issues"><i class="fas fa-exclamation-triangle"></i> Báo lỗi</a>
+
+        <div class="btn-phone-call" id="stringee_phone_client">
+            <i class="fas fa-phone-square-alt" style="margin-top: -3px;"></i>
+        </div>
+    </footer> -->
+</div>
+<div
+  id="mobile_space_container"
+  class="white-box form-horizontal form-material"
+  style="display: none;"
+></div>

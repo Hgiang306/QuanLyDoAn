@@ -1,0 +1,71 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "employee_id": {
+        "type": "string"
+    },
+    "day_factor": {
+        "type": "number"
+    },
+    "date": {
+        "type": "string"
+    },
+    "date_ts": {
+        "type": "number"
+    },
+    "check_in": {
+        "type": "string"
+    },
+    "check_out": {
+        "type": "string"
+    },
+    "checkin_time": {
+        "type": "number"
+    },
+    "checkout_time": {
+        "type": "number"
+    },
+    "work_hours": {
+        "type": "string"
+    },
+    "overtime_hours": {
+        "type": "string"
+    },
+    "status": {
+        "type": "string"
+    },
+    "attendance_status_id": {
+        "type": "string"
+    },
+    "note": {
+        "type": "string"
+    },
+    "active": {
+        "type": "boolean",
+        "default": true
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "employee": {
+        "type": "dict"
+    },
+    "attendance_status": {
+        "type": "dict"
+    }
+}

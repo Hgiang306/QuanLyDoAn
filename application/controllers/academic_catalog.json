@@ -1,0 +1,98 @@
+{
+  "faculties": [
+    {
+      "id": "fac_cntt",
+      "code": "CNTT",
+      "name": "Khoa Công nghệ Thông tin",
+      "dean": "",
+      "description": "Đào tạo khối ngành Công nghệ thông tin, Khoa học máy tính và An toàn thông tin.",
+      "created_at": 1796287916
+    }
+  ],
+  "departments": [
+    {
+      "id": "dep_cnpm",
+      "faculty_id": "fac_cntt",
+      "code": "CNPM",
+      "name": "Bộ môn Công nghệ phần mềm",
+      "head": "",
+      "description": "Phụ trách định hướng phát triển ứng dụng, kiến trúc và kiểm thử phần mềm.",
+      "created_at": 1796287916
+    },
+    {
+      "id": "dep_httt_ai",
+      "faculty_id": "fac_cntt",
+      "code": "HTTT-AI",
+      "name": "Bộ môn Hệ thống thông tin & AI",
+      "head": "",
+      "description": "Phụ trách dữ liệu lớn, trí tuệ nhân tạo và hệ thống thông tin doanh nghiệp.",
+      "created_at": 1796287916
+    },
+    {
+      "id": "dep_mmt_attt",
+      "faculty_id": "fac_cntt",
+      "code": "MMT-ATTT",
+      "name": "Bộ môn Mạng máy tính & ATTT",
+      "head": "",
+      "description": "Phụ trách hạ tầng mạng, điện toán đám mây và an toàn thông tin.",
+      "created_at": 1796287916
+    }
+  ],
+  "majors": [
+    {
+      "id": "maj_cntt",
+      "faculty_id": "fac_cntt",
+      "department_id": "dep_cnpm",
+      "code": "7480201",
+      "name": "Công nghệ thông tin",
+      "degree": "Đại học",
+      "description": "",
+      "created_at": 1796287916
+    },
+    {
+      "id": "maj_ktpm",
+      "faculty_id": "fac_cntt",
+      "department_id": "dep_cnpm",
+      "code": "7480103",
+      "name": "Kỹ thuật phần mềm",
+      "degree": "Đại học",
+      "description": "",
+      "created_at": 1796287916
+    },
+    {
+      "id": "maj_khmt",
+      "faculty_id": "fac_cntt",
+      "department_id": "dep_httt_ai",
+      "code": "7480101",
+      "name": "Khoa học máy tính",
+      "degree": "Đại học",
+      "description": "",
+      "created_at": 1796287916
+    },
+    {
+      "id": "maj_httt",
+      "faculty_id": "fac_cntt",
+      "department_id": "dep_httt_ai",
+      "code": "7480104",
+      "name": "Hệ thống thông tin",
+      "degree": "Đại học",
+      "description": "",
+      "created_at": 1796287916
+    },
+    {
+      "id": "maj_attt",
+      "faculty_id": "fac_cntt",
+      "department_id": "dep_mmt_attt",
+      "code": "7480202",
+      "name": "An toàn thông tin",
+      "degree": "Đại học",
+      "description": "",
+      "created_at": 1796287916
+    }
+  ],
+  "eligibility": {
+    "min_gpa": 2.0,
+    "min_credits": 100,
+    "enforce_eligibility": false
+  }
+}

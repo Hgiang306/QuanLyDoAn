@@ -1,0 +1,41 @@
+.suggestion_div{
+
+    width: 65vw;
+    margin-top: 10px;
+    background-color: rgb(247, 250, 252);   
+}
+
+.dropdown-item {
+    display: block;
+    width: 100%;
+    padding: .25rem 1.5rem;
+    clear: both;
+    font-weight: 400;
+    color: #212529;
+    text-align: inherit;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+    font-size: 14px;
+}
+
+.salesorder_detail--info_customer .form-control ,
+.salesorder_detail--info-saleorder .form-control{
+    padding-left: 10px;
+}
+
+.red_warning_input{
+    background-image: linear-gradient(#f02525,#e91818),linear-gradient(rgba(235, 55, 42, 0.788),rgba(221, 30, 30, 0.904)) !important;
+}
+.red_warning_input:focus{
+    background-image: linear-gradient(#f02525,#e91818),linear-gradient(rgba(235, 33, 18, 0.13),rgba(221, 30, 30, 0.13));
+}
+.warning-input{
+    display: none;
+}
+
+.warning_text{
+    padding-left: 13px;
+    font-size: 12px;
+    color: rgba(243, 18, 18, 0.884);
+}

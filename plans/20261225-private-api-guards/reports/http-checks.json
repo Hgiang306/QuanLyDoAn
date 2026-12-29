@@ -1,0 +1,659 @@
+{
+  "http_checks": 93,
+  "all_passed": true,
+  "external_storage_mocked": true,
+  "smtp_disabled": true,
+  "cases": [
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/0684471e-1c3a-4a0a-b89a-331b08e8b4a3",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/4e0faec5-7f68-43fc-8667-8d5efde27fa9",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/3ea5a337-b479-48e4-923c-ab6d3233cef0",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/0684471e-1c3a-4a0a-b89a-331b08e8b4a3",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/4e0faec5-7f68-43fc-8667-8d5efde27fa9",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/post/3ea5a337-b479-48e4-923c-ab6d3233cef0",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/post/0684471e-1c3a-4a0a-b89a-331b08e8b4a3",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/post/4e0faec5-7f68-43fc-8667-8d5efde27fa9",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/post/3ea5a337-b479-48e4-923c-ab6d3233cef0",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "endpoint": "/api/v1/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "endpoint": "/api/v1/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "endpoint": "/api/v1/post/0684471e-1c3a-4a0a-b89a-331b08e8b4a3",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "endpoint": "/api/v1/post/4e0faec5-7f68-43fc-8667-8d5efde27fa9",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "endpoint": "/api/v1/post/3ea5a337-b479-48e4-923c-ab6d3233cef0",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "GET",
+      "endpoint": "/api/v1/post",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "anonymous",
+      "method": "GET",
+      "endpoint": "/api/v1/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/pinboard/post/detail/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/picture/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "DELETE",
+      "endpoint": "/api/v1/picture/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/post/picture/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/post_react",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "DELETE",
+      "endpoint": "/api/v1/datn/announcements/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "endpoint": "/api/v1/post/ccf659d6-6096-4594-ae14-85cebb966103",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "anonymous",
+      "method": "GET",
+      "endpoint": "/api/v1/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/pinboard/post/detail/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/picture/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "DELETE",
+      "endpoint": "/api/v1/picture/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/post/picture/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/post_react",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "DELETE",
+      "endpoint": "/api/v1/datn/announcements/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "PUT",
+      "endpoint": "/api/v1/post/9980ebbf-f1f9-4b81-81e6-9bae6ed287cb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/post",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/post",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/post",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/post",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/pinboard/posts",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "student",
+      "method": "GET",
+      "endpoint": "/api/v1/datn/weekly-reports",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "gvhd",
+      "method": "GET",
+      "endpoint": "/api/v1/datn/weekly-reports",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "other_student",
+      "method": "GET",
+      "endpoint": "/api/v1/datn/weekly-reports",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "anonymous",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/6fe2b780-7917-4a91-a074-a44458179a68",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/6fe2b780-7917-4a91-a074-a44458179a68",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/f7418972-22c1-4cb1-a957-3d0a98bfad49/9c10b6d0-2ed7-4f96-aec8-ee41b5eba9bc",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "pb",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/6fe2b780-7917-4a91-a074-a44458179a68",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/9c10b6d0-2ed7-4f96-aec8-ee41b5eba9bc",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/9c10b6d0-2ed7-4f96-aec8-ee41b5eba9bc",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/not-a-uuid",
+      "status": 400,
+      "expected": 400
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/6fe2b780-7917-4a91-a074-a44458179a68",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "gvhd",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/6fe2b780-7917-4a91-a074-a44458179a68",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/6fe2b780-7917-4a91-a074-a44458179a68",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/f7418972-22c1-4cb1-a957-3d0a98bfad49/9c10b6d0-2ed7-4f96-aec8-ee41b5eba9bc",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "pb",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/f7418972-22c1-4cb1-a957-3d0a98bfad49/9c10b6d0-2ed7-4f96-aec8-ee41b5eba9bc",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/f7418972-22c1-4cb1-a957-3d0a98bfad49/9c10b6d0-2ed7-4f96-aec8-ee41b5eba9bc",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "anonymous",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/9dd2192a-f764-45f5-b771-c5666c829341",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/9dd2192a-f764-45f5-b771-c5666c829341",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/f7418972-22c1-4cb1-a957-3d0a98bfad49/e25b2990-2df7-4c67-8d66-c97469b69f24",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "pb",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/9dd2192a-f764-45f5-b771-c5666c829341",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/e25b2990-2df7-4c67-8d66-c97469b69f24",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/e25b2990-2df7-4c67-8d66-c97469b69f24",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/not-a-uuid",
+      "status": 400,
+      "expected": 400
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/9dd2192a-f764-45f5-b771-c5666c829341",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "gvhd",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/9dd2192a-f764-45f5-b771-c5666c829341",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/9dd2192a-f764-45f5-b771-c5666c829341",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/f7418972-22c1-4cb1-a957-3d0a98bfad49/e25b2990-2df7-4c67-8d66-c97469b69f24",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "pb",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/f7418972-22c1-4cb1-a957-3d0a98bfad49/e25b2990-2df7-4c67-8d66-c97469b69f24",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/f7418972-22c1-4cb1-a957-3d0a98bfad49/e25b2990-2df7-4c67-8d66-c97469b69f24",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "anonymous",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/e84af4e1-8814-4d76-879e-261ed780d88b",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/e84af4e1-8814-4d76-879e-261ed780d88b",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/f7418972-22c1-4cb1-a957-3d0a98bfad49/41b5e626-e57f-4d16-859a-e8b9168418bb",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "pb",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/e84af4e1-8814-4d76-879e-261ed780d88b",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/41b5e626-e57f-4d16-859a-e8b9168418bb",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/41b5e626-e57f-4d16-859a-e8b9168418bb",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/not-a-uuid",
+      "status": 400,
+      "expected": 400
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/e84af4e1-8814-4d76-879e-261ed780d88b",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "gvhd",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/e84af4e1-8814-4d76-879e-261ed780d88b",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/PROJECT/e84af4e1-8814-4d76-879e-261ed780d88b",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "other_student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/f7418972-22c1-4cb1-a957-3d0a98bfad49/41b5e626-e57f-4d16-859a-e8b9168418bb",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "pb",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/f7418972-22c1-4cb1-a957-3d0a98bfad49/41b5e626-e57f-4d16-859a-e8b9168418bb",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "admin",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/expense_claim/f7418972-22c1-4cb1-a957-3d0a98bfad49/41b5e626-e57f-4d16-859a-e8b9168418bb",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task/PROJECT/6fe2b780-7917-4a91-a074-a44458179a68",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "role": "student",
+      "method": "POST",
+      "endpoint": "/api/v1/upload/attachment/task_comment/PROJECT/9dd2192a-f764-45f5-b771-c5666c829341",
+      "status": 404,
+      "expected": 404
+    }
+  ]
+}

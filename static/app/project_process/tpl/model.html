@@ -1,0 +1,95 @@
+<div class="diagram_container" id="diagram_container">
+    <div id="leftcard">
+        <div id="closecard" data-value="1">
+            <img src="{{static_url}}/assets/diagram/closeleft.svg">
+        </div>
+        <div style="margin-top: 1rem;">
+            <button class="btn btn-sm btn-light border border-secondary" title="Back" type="button" id="back">
+                <mat-icon _ngcontent-tba-c324="" role="img" svgicon="icon-plus-2"
+                    class="mat-icon notranslate mat-icon-no-color" aria-hidden="true">
+                    <svg class="text-default" style="color: #2f4f4f !important;" xmlns="http://www.w3.org/2000/svg"
+                        width="100%" height="100%" viewBox="0 0 24 24" fit="" preserveAspectRatio="xMidYMid meet"
+                        focusable="false">
+                        <use xlink:href="{{static_url}}/vendor/coreui-icons/sprites/free.svg#cil-caret-left">
+                        </use>
+                    </svg>
+                </mat-icon>
+                Back
+            </button>
+            <button tabindex="20" class="btn btn-sm btn-success text-white text-bold" title="Save" type="button"
+                id="save_project_process">
+                <mat-icon _ngcontent-tba-c324="" role="img" svgicon="icon-plus-2"
+                    class="mat-icon notranslate mat-icon-no-color" aria-hidden="true">
+                    <svg class="text-white text-bold" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                        viewBox="0 0 24 24" fit="" preserveAspectRatio="xMidYMid meet" focusable="false">
+                        <use xlink:href="{{static_url}}/vendor/coreui-icons/sprites/free.svg#cil-check-alt">
+                        </use>
+                    </svg>
+                </mat-icon>
+                Save
+            </button>
+            <button class="btn btn-sm btn-danger text-white" title="Delete" type="button" id="delete">
+                <mat-icon _ngcontent-tba-c324="" role="img" svgicon="icon-plus-2"
+                    class="mat-icon notranslate mat-icon-no-color" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fit=""
+                        preserveAspectRatio="xMidYMid meet" focusable="false">
+                        <use xlink:href="{{static_url}}/vendor/coreui-icons/sprites/free.svg#cil-x"></use>
+                    </svg>
+                </mat-icon>
+                Delete
+            </button>
+            <button class="btn btn-sm btn-light text-success border border-secondary" title="Clear_diagram"
+                type="button" id="clear_diagram">
+                <mat-icon _ngcontent-tba-c324="" role="img" data-action="reload_page"
+                    class="mat-icon notranslate mat-icon-no-color" aria-hidden="true" svgicon="icon-plus-2">
+                    <svg class="text-success text-bold" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                        viewBox="0 0 24 24" fit="" preserveAspectRatio="xMidYMid meet" focusable="false">
+                        <use href="{{static_url}}/vendor/coreui-icons/sprites/free.svg#cil-recycle">
+                        </use>
+                    </svg>
+                </mat-icon>
+                New
+            </button>
+            <button class="btn btn-sm btn-light text-success border border-secondary" title="refresh_diagram"
+                type="button" id="refresh_diagram">
+                <mat-icon _ngcontent-tba-c324="" role="img" data-action="reload_page"
+                    class="mat-icon notranslate mat-icon-no-color" aria-hidden="true" svgicon="icon-plus-2">
+                    <svg class="text-success text-bold" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"
+                        viewBox="0 0 24 24" fit="" preserveAspectRatio="xMidYMid meet" focusable="false">
+                        <use href="{{static_url}}/vendor/coreui-icons/sprites/free.svg#cil-cloud-download">
+                        </use>
+                    </svg>
+                </mat-icon>
+            </button>
+        </div>
+        <!-- <div id="project_detail"></div> -->
+        <div class="mt-2 bg-light blockelem dg-el-prototype noselect d-flex" data-handle="create-new" style="min-height: 2.5rem; border: 1px solid rgba(0, 0, 0, 0.125); border-radius: .25rem; 
+            margin-bottom: .5rem; padding: 0px !important;">
+            <div class="text-medium-emphasis create-new-temp-inner" style="display: flex; align-items: center; flex-grow: 1; 
+            justify-content: center;">
+                ADD STEP
+            </div>
+        </div>
+        <div id="search">
+            <div class="row">
+                <div class="col text-bold" id="project_detail" style="white-space: nowrap;"></div>
+                <div class="col-5 text-italic" id="version_detail"></div>
+            </div>
+        </div>
+        <!-- <div id="search">
+            <img src="{{static_url}}/assets/diagram/search.svg">
+            <input type="text" placeholder="Search blocks" id="block_list_search">
+        </div> -->
+        <div id="subnav">
+            <div id="all-task" class="navactive dg-nav-item" data-click="nav-item">All</div>
+            <div id="to-do-tasks" class="navdisabled dg-nav-item" data-click="nav-item" data-value="1">To Do</div>
+            <div id="in-progress-tasks" class="navdisabled dg-nav-item" data-click="nav-item" data-value="2">
+                Progress</div>
+            <div id="done-tasks" class="navdisabled dg-nav-item" data-click="nav-item" data-value="3">Done</div>
+        </div>
+        <div id="diagram_blocklist">
+        </div>
+    </div>
+    <div id="diagram_canvas">
+    </div>
+</div>

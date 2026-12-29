@@ -1,0 +1,23 @@
+[Unit]
+Description=workspaceupgo
+After=syslog.target
+
+[Service]
+PIDFile=/var/run/workspaceupgo-service.pid
+Type=simple
+User=ubuntu
+Group=ubuntu
+RuntimeDirectory=UpgoWorkspace
+WorkingDirectory=/opt/deploy/UpgoWorkspace/repo
+EnvironmentFile=/opt/deploy/UpgoWorkspace/repo/env/devenv
+ExecStart=/opt/deploy/UpgoWorkspace/bin/python manage.py run
+Restart=on-failure
+PrivateTmp=true
+RestartSec=5
+StandardOutput=syslog
+StandardError=syslog
+
+[Install]
+WantedBy=multi-user.target
+
+#place in to /etc/systemd/system

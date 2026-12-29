@@ -1,0 +1,14 @@
+{
+    "currency": {
+        "id": "5f6dee56-d153-4f0f-b2d0-93e819959b14",
+        "created_at": 1731061966,
+        "updated_at": 1731061966,
+        "deleted": false,
+        "deleted_at": null,
+        "code": "SGD",
+        "name": "Singapore Dollar",
+        "name_for_search": "singapore dollar",
+        "note": null,
+        "is_active": 1
+    }
+}

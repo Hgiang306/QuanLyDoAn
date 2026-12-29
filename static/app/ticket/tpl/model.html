@@ -1,0 +1,216 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Ticket</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#ticket/collection">List Ticket</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-12">
+    <div class="white-box form-horizontal form-material">
+      <h3 class="float-right">
+        <div block-bind="toolbar"></div>
+      </h3>
+      <div class="row">
+        <div class="col-lg-12">
+          <h4>Ticket Information</h4>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Title
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:name"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Priority
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  for="priority"
+                  type="text"
+                  class="form-control form-control-line"
+                  id="priority"
+                  data-bind="value:priority"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  User Assignee
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:assignee_name"
+                  disabled
+                  style="opacity: 0.7;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <h4>User Information</h4>
+            <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+              <div class="row mb-4">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">
+                    Request for
+                    <span class="text-danger">*</span>
+                  </div>
+                  <input
+                    for="project_id"
+                    type="text"
+                    class="form-control form-control-line"
+                    id="project_id"
+                  />
+                </div>
+                <!-- <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">
+                    Preferred User ID (at least 6 characters)
+                    <span class="text-danger">*</span>
+                  </div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:creator_user_id"
+                  />
+                </div> -->
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">
+                    Effective Date Of Change
+                    <span class="text-danger">*</span>
+                  </div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    id="effective_date_of_change"
+                  />
+                  <i class="fas fa-calendar-alt datetime-icon"></i>
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Description</div>
+                  <textarea
+                    class="form-control form-control-line"
+                    data-bind="value:description"
+                    rows="3"
+                  ></textarea>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+              <div class="row mb-4">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Full Name</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:creator_name"
+                    disabled
+                    style="opacity: 0.7;"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Email Address</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:creator_email"
+                    disabled
+                    style="opacity: 0.7;"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Mobile Phone</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:creator_phone"
+                    disabled
+                    style="opacity: 0.7;"
+                  />
+                </div>
+                <!-- <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">
+                    Data Access
+                    <span class="text-danger">*</span>
+                  </div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:sub_task"
+                  />
+                </div> -->
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-lg-6"></div>
+            <div class="col-lg-6">
+              <h4>Approval</h4>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 ">
+                <div class="row mb-4">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Contact Name</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:report_to_name"
+                      disabled
+                      style="opacity: 0.7;"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Date Of Approval</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      id="acceptance_time"
+                      disabled
+                      style="opacity: 0.7;"
+                    />
+                    <i class="fas fa-calendar-alt datetime-icon"></i>
+                  </div>
+                </div>
+              </div>
+              <h4>Ticket Resolution Details</h4>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 ">
+                <div class="row mb-4">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Ticket Status</div>
+                    <input
+                      for="acceptance_status"
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:acceptance_status"
+                      id="acceptance_status"
+                      disabled
+                      style="opacity: 0.7;"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

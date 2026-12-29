@@ -1,0 +1,17 @@
+<section class="v3-ms-page">
+  <div class="v3-ms-toolbar v3-hidden" id="ms-project-toolbar"><label for="ms-project">Đề tài</label><select class="v3-select" id="ms-project" data-searchable="true" data-search-placeholder="Tìm mã hoặc tên đề tài..."></select></div>
+  <p id="ms-message" class="v3-ms-message" role="status"></p>
+  <section id="ms-workflow" class="v3-ms-workflow v3-hidden" aria-label="Tiến trình các mốc đồ án">
+    <div class="v3-ms-overview">
+      <div class="v3-ms-workflow-heading"><span id="ms-progress" class="v3-ms-progress" role="status"></span></div>
+      <ol class="v3-ms-steps" id="ms-steps" aria-label="Đề cương, giữa kỳ và nộp quyển"></ol>
+    </div>
+    <div class="v3-ms-detail" id="ms-cards" aria-live="polite"></div>
+  </section>
+  <div class="v3-ms-overlay v3-hidden" id="ms-dialog" role="dialog" aria-modal="true" aria-labelledby="ms-dialog-title">
+    <form class="v3-ms-dialog" id="ms-form"><div class="v3-ms-heading"><div><h3 id="ms-dialog-title"></h3><p id="ms-dialog-description" class="v3-ms-dialog-subtitle"></p></div><button type="button" class="v3-btn v3-btn-outline" id="ms-close" aria-label="Đóng">×</button></div>
+      <div id="ms-fields"></div><p id="ms-form-error" role="alert"></p>
+      <div class="v3-ms-actions"><button type="button" class="v3-btn v3-btn-outline" id="ms-cancel">Hủy</button><button class="v3-btn v3-btn-primary" id="ms-save" type="submit">Lưu</button></div>
+    </form>
+  </div>
+</section>

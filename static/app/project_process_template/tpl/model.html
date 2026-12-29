@@ -1,0 +1,117 @@
+<div class="row bg-title">
+    <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+        <h4 class="page-title"  id="title_model"></h4>
+    </div>
+    <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+        <ol class="breadcrumb">
+            <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+            <li><a href="#group_project/collection">Planning Template Collection</a></li>
+            <li class="active" data-translate="Detail">Detail</li>
+        </ol>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <div class="white-box form-horizontal form-material">
+            <h3 class="box-title">
+                <div block-bind="toolbar"></div>
+            </h3>
+            <h4 class="box-title"></h4>
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 col-lg-offset-3 col-md-offset-3 col-sm-offset-2">
+                    <div class="row mb-4">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="text-gray">Project Type
+                                <span class="text-danger">*</span>
+                            </div>
+                            <input type="text" class="form-control form-control-line text-right"
+                                data-bind="value:project_type_id" />
+                        </div>
+                    </div>
+                    <div class="row mb-4">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="text-gray">Project Category
+                                <span class="text-danger">*</span>
+                            </div>
+                            <input type="text" class="form-control form-control-line text-right"
+                                data-bind="value:project_category_id" />
+                        </div>
+                    </div>
+                    <div class="row mb-4">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="text-gray">Code
+                                <span class="text-danger">*</span>
+                            </div>
+                            <input type="text" class="form-control form-control-line text-right"
+                                data-bind="value:code" />
+                        </div>
+                    </div>
+                    <div class="row mb-4">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="text-gray">Name
+                                <span class="text-danger">*</span>
+                            </div>
+                            <input type="text" class="form-control form-control-line text-right"
+                                data-bind="value:name" />
+                        </div>
+                    </div>
+                    <div class="row mb-4">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="text-gray">Description
+                            </div>
+                            <textarea name="" id="" cols="30" rows="3" class="form-control form-control-line text-right"
+                                data-bind="value:description"></textarea>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-xl-4 col-form-label" for="priority">
+                            Priority<span class="text-danger"></span>
+                        </label>
+                        <div class="col-xl-8">
+                            <input type="text" class="form-control" data-bind="value:priority">
+                        </div>
+                    </div>
+                    <div class="row mb-4">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <label class="title">Lock action:</label>
+                            <label class="switch large float-right">
+                                <input type="checkbox" class="form-control form-control-line" id="is_active">
+                                <span class="slider round">
+                                    <span class="on">YES</span>
+                                    <span class="off">NO</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div id="process_collection" style="display: none;">
+                        <div class="col-md-12 mt-1 d-flex justify-content-between align-items-end">
+                            <div class="text-success" style="padding-bottom: 20px;">
+                                <button class="btn btn-sm btn-info text-white" data-toggle="tooltip"
+                                    data-placement="bottom" title="Add new" type="button" id="create_process_step">
+                                    <i class="fas fa-plus mr-2"></i>
+                                    Add
+                                </button>
+                            </div>
+                            <div class="text-success ms-auto" style="padding-left: 20px;">
+                                <span class="num_results"></span>
+                            </div>
+                        </div>
+                        <table class="table table-bordered">
+                            <thead>
+                                <th>ORD</th>
+                                <th>Work content</th>
+                                <th>Start date</th>
+                                <th>End date</th>
+                                <th>Complete</th>
+                                <th>Status</th>
+                                <th>Product</th>
+                            </thead>
+                            <tbody id="plan-container"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

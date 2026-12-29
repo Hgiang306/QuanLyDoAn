@@ -1,0 +1,60 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Banner Details</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index">Pinboard</a></li>
+      <li><a href="#manage_posts">Manage Posts</a></li>
+      <li><a href="#banner/collection">Add Banner</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="bootstrap-css">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="white-box ">
+        <h3 class="box-title">
+          <div block-bind="toolbar"></div>
+        </h3>
+        <h4 class="box-title"></h4>
+        <div class="row">
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 mx-auto">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"> Banner No <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" data-bind="value:code" />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Banner Title <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" data-bind="value:title" />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Publish at <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" id="publish_at" />
+              </div>
+            </div>
+            <div class="col-md-12 mt-3">
+              <div class="form-group">
+                <label class="col-form-label">Active Status:</label>
+                <label class="switch large float-right">
+                  <input type="checkbox" class="form-control form-control-line" id="active">
+                  <span class="slider round">
+                    <span class="on">YES</span>
+                    <span class="off">NO</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

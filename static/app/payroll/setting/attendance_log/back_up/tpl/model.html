@@ -1,0 +1,77 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Attendance Log (Check In Out) Details</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#attendance_log/collection">Add Attendance Log (Check In Out)</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="top-sticky-container">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+      <div class="bg- text-left">
+        <div block-bind="toolbar"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bootstrap-css">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="white-box form-horizontal form-material">
+        <div class="row mp-5 mb-5">
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 mx-auto">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Employee">Employee</span><span class="text-danger">*</span>
+                </div>
+                <input type="text" class="form-control form-control-line" id="employee_id" />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Attendance Device
+                  <span class="text-danger">*</span>
+                </div>
+                <input type="text" class="form-control form-control-line" id="attendance_device_id" />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Event Type </div>
+                <input type="text" class="form-control form-control-line" data-bind="value:log_type" id="log_type" />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Time(log at)</div>
+                <input type="text" class="form-control form-control-line" id="log_at" />
+                <i class="fas fa-calendar-alt datetime-icon"></i>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Note">Note</span></div>
+                <textarea name="note" id="note" cols="30" rows="3" data-bind="value:note"></textarea>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Status</div>
+                <input type="text" class="form-control form-control-line" data-bind="value:active" id="active" />
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

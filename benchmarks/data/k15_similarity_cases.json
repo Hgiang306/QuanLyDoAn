@@ -1,0 +1,532 @@
+{
+  "version": "k15-authored-v1",
+  "label_status": "assistant_authored_not_teacher_reviewed",
+  "scope": "K15 only; five business families, eight frozen source topics including two demo distractors",
+  "corpus": [
+    {
+      "code": "DATN-K15-01",
+      "name": "Hệ thống chấm công nhận diện khuôn mặt Edge AI",
+      "description": "Nhận diện khuôn mặt thời gian thực trên thiết bị biên cho doanh nghiệp vừa và nhỏ."
+    },
+    {
+      "code": "DATN-K15-02",
+      "name": "Ứng dụng trí tuệ nhân tạo tại biên điểm danh nhân sự qua camera",
+      "description": "Xây dựng ứng dụng Edge AI điểm danh nhân sự qua camera IP thời gian thực."
+    },
+    {
+      "code": "DATN-K15-03",
+      "name": "Phát triển trợ lý ảo hỏi đáp học vụ bằng xử lý ngôn ngữ tự nhiên (NLP)",
+      "description": "Chatbot tư vấn quy chế đào tạo đại học áp dụng kỹ thuật NLP và tìm kiếm ngữ nghĩa."
+    },
+    {
+      "code": "DATN-K15-04",
+      "name": "Xây dựng hệ thống phát hiện xâm nhập mạng IoT sử dụng học sâu",
+      "description": "Áp dụng Deep Learning phân tích lưu lượng và phát hiện tấn công mạng Internet vạn vật."
+    },
+    {
+      "code": "DATN-K15-05",
+      "name": "Website quản lý chuỗi cung ứng nông sản sạch ứng dụng Blockchain",
+      "description": "Lưu vết nguồn gốc nông sản minh bạch bằng hợp đồng thông minh chuỗi khối."
+    },
+    {
+      "code": "DATN-K15-06",
+      "name": "Hệ thống nhận diện cảm xúc khuôn mặt bằng mạng học sâu CNN",
+      "description": "Phân loại biểu cảm khuôn mặt thời gian thực hỗ trợ đánh giá mức độ tập trung lớp học."
+    },
+    {
+      "code": "DATN-418",
+      "name": "test demo",
+      "description": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "code": "DATN-419",
+      "name": "test demo 1",
+      "description": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqq"
+    }
+  ],
+  "families": {
+    "attendance": [
+      "DATN-K15-01",
+      "DATN-K15-02"
+    ],
+    "academic_qa": [
+      "DATN-K15-03"
+    ],
+    "intrusion": [
+      "DATN-K15-04"
+    ],
+    "produce_traceability": [
+      "DATN-K15-05"
+    ],
+    "facial_emotion": [
+      "DATN-K15-06"
+    ]
+  },
+  "cases": [
+    {
+      "id": "c01",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Chấm công nhân viên bằng nhận diện khuôn mặt chạy Edge AI"
+    },
+    {
+      "id": "c02",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Điểm danh nhân sự qua camera sử dụng trí tuệ nhân tạo tại biên"
+    },
+    {
+      "id": "c03",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Trợ lý ảo hỏi đáp quy chế đào tạo đại học bằng NLP"
+    },
+    {
+      "id": "c04",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Chatbot giải đáp học vụ cho sinh viên dùng xử lý ngôn ngữ tự nhiên"
+    },
+    {
+      "id": "c05",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Phát hiện xâm nhập mạng IoT bằng Deep Learning"
+    },
+    {
+      "id": "c06",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Giám sát tấn công mạng Internet vạn vật sử dụng học sâu"
+    },
+    {
+      "id": "c07",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Truy xuất nguồn gốc nông sản sạch với Blockchain"
+    },
+    {
+      "id": "c08",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Quản lý chuỗi cung ứng nông sản bằng hợp đồng thông minh chuỗi khối"
+    },
+    {
+      "id": "c09",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "Nhận diện cảm xúc khuôn mặt sử dụng CNN"
+    },
+    {
+      "id": "c10",
+      "split": "calibration",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "Phân loại biểu cảm gương mặt bằng mạng học sâu"
+    },
+    {
+      "id": "c11",
+      "split": "calibration",
+      "label": "different",
+      "query": "CNN phân loại bệnh trên lá cây cà chua"
+    },
+    {
+      "id": "c12",
+      "split": "calibration",
+      "label": "different",
+      "query": "Chatbot tư vấn đặt món ăn cho nhà hàng"
+    },
+    {
+      "id": "c13",
+      "split": "calibration",
+      "label": "different",
+      "query": "Blockchain chuyển nhượng quyền sử dụng đất"
+    },
+    {
+      "id": "c14",
+      "split": "calibration",
+      "label": "different",
+      "query": "Phân loại rác thải bằng Edge AI và camera"
+    },
+    {
+      "id": "c15",
+      "split": "calibration",
+      "label": "different",
+      "query": "Website tính tiền lương nhân sự và thuế thu nhập"
+    },
+    {
+      "id": "c16",
+      "split": "calibration",
+      "label": "different",
+      "query": "Cảm biến IoT giám sát độ ẩm đất trồng cây"
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Ứng dụng camera Edge AI ghi nhận điểm danh nhân viên tại doanh nghiệp"
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Xây dựng phần mềm chấm công bằng gương mặt trên thiết bị biên"
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Nhận dạng khuôn mặt kết hợp trí tuệ nhân tạo tại biên để chấm công nhân sự"
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Hệ thống điểm danh tự động cho nhân viên qua camera IP thời gian thực"
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Chatbot NLP giải đáp quy chế đào tạo và học vụ đại học"
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Tư vấn học vụ sinh viên bằng trợ lý ảo xử lý ngôn ngữ tự nhiên"
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Phát triển công cụ hỏi đáp quy định đào tạo bằng chatbot NLP"
+    },
+    {
+      "id": "v08",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Ứng dụng tìm kiếm ngữ nghĩa và NLP cho trợ lý giải đáp học vụ"
+    },
+    {
+      "id": "v09",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Phân tích lưu lượng mạng IoT để phát hiện tấn công bằng Deep Learning"
+    },
+    {
+      "id": "v10",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Xây dựng phần mềm nhận diện xâm nhập trong mạng Internet vạn vật bằng học sâu"
+    },
+    {
+      "id": "v11",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Áp dụng Deep Learning giám sát và phát hiện xâm nhập IoT"
+    },
+    {
+      "id": "v12",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Hệ thống cảnh báo tấn công mạng Internet vạn vật sử dụng mô hình học sâu"
+    },
+    {
+      "id": "v13",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Chuỗi khối lưu vết nguồn gốc nông sản sạch trong chuỗi cung ứng"
+    },
+    {
+      "id": "v14",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Ứng dụng hợp đồng thông minh Blockchain minh bạch nguồn gốc nông sản"
+    },
+    {
+      "id": "v15",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Xây dựng hệ thống theo dõi chuỗi cung ứng nông sản dùng chuỗi khối"
+    },
+    {
+      "id": "v16",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Quản lý và truy xuất nông sản sạch với hợp đồng thông minh Blockchain"
+    },
+    {
+      "id": "v17",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "CNN nhận dạng biểu cảm khuôn mặt trong lớp học"
+    },
+    {
+      "id": "v18",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "Hệ thống học sâu phân loại cảm xúc gương mặt thời gian thực"
+    },
+    {
+      "id": "v19",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "Phân tích cảm xúc khuôn mặt bằng mạng CNN học sâu"
+    },
+    {
+      "id": "v20",
+      "split": "validation",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "Nhận diện biểu cảm gương mặt để đánh giá mức độ tập trung trong lớp học"
+    },
+    {
+      "id": "v21",
+      "split": "validation",
+      "label": "different",
+      "query": "Nhận diện bệnh viêm phổi trên ảnh X-quang bằng CNN"
+    },
+    {
+      "id": "v22",
+      "split": "validation",
+      "label": "different",
+      "query": "Trợ lý ảo đặt lịch khám nha khoa bằng NLP"
+    },
+    {
+      "id": "v23",
+      "split": "validation",
+      "label": "different",
+      "query": "Dùng Blockchain quản lý giao dịch mua bán bất động sản"
+    },
+    {
+      "id": "v24",
+      "split": "validation",
+      "label": "different",
+      "query": "IoT điều khiển tưới nước tự động trong nhà kính"
+    },
+    {
+      "id": "v25",
+      "split": "validation",
+      "label": "different",
+      "query": "Ứng dụng bán quần áo và thanh toán trực tuyến"
+    },
+    {
+      "id": "v26",
+      "split": "validation",
+      "label": "different",
+      "query": "Camera phát hiện cháy rừng bằng trí tuệ nhân tạo tại biên"
+    },
+    {
+      "id": "v27",
+      "split": "validation",
+      "label": "different",
+      "query": "Dự đoán giá căn hộ bằng mô hình Machine Learning"
+    },
+    {
+      "id": "v28",
+      "split": "validation",
+      "label": "different",
+      "query": "Quản lý đặt phòng khách sạn và hóa đơn điện tử"
+    },
+    {
+      "id": "v29",
+      "split": "validation",
+      "label": "different",
+      "query": "Phân loại bình luận mua hàng tích cực tiêu cực bằng xử lý ngôn ngữ tự nhiên"
+    },
+    {
+      "id": "v30",
+      "split": "validation",
+      "label": "different",
+      "query": "Lập trình trò chơi cờ vua đối kháng hai người"
+    },
+    {
+      "id": "v31",
+      "split": "validation",
+      "label": "overlap",
+      "family": "attendance",
+      "query": "Kiểm soát cửa ra vào bằng nhận diện khuôn mặt Edge AI"
+    },
+    {
+      "id": "v32",
+      "split": "validation",
+      "label": "overlap",
+      "family": "produce_traceability",
+      "query": "Blockchain truy xuất nguồn gốc thuốc trong chuỗi cung ứng dược phẩm"
+    },
+    {
+      "id": "v33",
+      "split": "validation",
+      "label": "overlap",
+      "family": "facial_emotion",
+      "query": "Đánh giá mức độ tập trung học sinh bằng nhận diện cảm xúc gương mặt"
+    },
+    {
+      "id": "v34",
+      "split": "validation",
+      "label": "overlap",
+      "family": "academic_qa",
+      "query": "Chatbot hỏi đáp lịch thi và đăng ký học phần cho sinh viên đại học"
+    },
+    {
+      "id": "h01",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Công cụ Edge AI nhận dạng gương mặt nhân viên để điểm danh tự động"
+    },
+    {
+      "id": "h02",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "attendance",
+      "query": "Chấm công tại doanh nghiệp dùng camera và trí tuệ nhân tạo tại biên"
+    },
+    {
+      "id": "h03",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Ứng dụng NLP xây dựng trợ lý ảo hỗ trợ hỏi đáp học vụ sinh viên"
+    },
+    {
+      "id": "h04",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "academic_qa",
+      "query": "Chatbot tìm kiếm ngữ nghĩa giải đáp quy chế đào tạo đại học"
+    },
+    {
+      "id": "h05",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Học sâu phân tích dữ liệu mạng Internet vạn vật nhằm phát hiện xâm nhập"
+    },
+    {
+      "id": "h06",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "intrusion",
+      "query": "Mô hình Deep Learning phát hiện tấn công trên lưu lượng mạng IoT"
+    },
+    {
+      "id": "h07",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Hợp đồng thông minh Blockchain truy xuất nông sản trong chuỗi cung ứng"
+    },
+    {
+      "id": "h08",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "produce_traceability",
+      "query": "Lưu vết nguồn gốc và quản lý chuỗi cung ứng nông sản bằng chuỗi khối"
+    },
+    {
+      "id": "h09",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "Phân loại biểu cảm gương mặt người học qua mạng CNN"
+    },
+    {
+      "id": "h10",
+      "split": "challenge",
+      "label": "duplicate",
+      "family": "facial_emotion",
+      "query": "Ứng dụng nhận diện cảm xúc khuôn mặt theo thời gian thực bằng học sâu"
+    },
+    {
+      "id": "h11",
+      "split": "challenge",
+      "label": "different",
+      "query": "Nhận diện chữ trên hóa đơn bằng OCR và camera"
+    },
+    {
+      "id": "h12",
+      "split": "challenge",
+      "label": "different",
+      "query": "Dự báo lượng điện tiêu thụ bằng Deep Learning"
+    },
+    {
+      "id": "h13",
+      "split": "challenge",
+      "label": "different",
+      "query": "Lập trình website bán sách và giỏ hàng"
+    },
+    {
+      "id": "h14",
+      "split": "challenge",
+      "label": "different",
+      "query": "Phân tích âm thanh động cơ để dự đoán hỏng máy bằng CNN"
+    },
+    {
+      "id": "h15",
+      "split": "challenge",
+      "label": "different",
+      "query": "Điều khiển đèn chiếu sáng thông minh sử dụng IoT"
+    },
+    {
+      "id": "h16",
+      "split": "challenge",
+      "label": "different",
+      "query": "NLP phân loại chủ đề tin tức báo điện tử"
+    },
+    {
+      "id": "h17",
+      "split": "challenge",
+      "label": "different",
+      "query": "Chatbot tra cứu chính sách bảo hành thiết bị điện tử"
+    },
+    {
+      "id": "h18",
+      "split": "challenge",
+      "label": "different",
+      "query": "Hệ thống Blockchain xác thực văn bằng chứng chỉ"
+    },
+    {
+      "id": "h19",
+      "split": "challenge",
+      "label": "different",
+      "query": "Tự động phân loại chất lượng quả cà chua bằng Edge AI"
+    },
+    {
+      "id": "h20",
+      "split": "challenge",
+      "label": "different",
+      "query": "Phát triển ứng dụng đặt xe du lịch trực tuyến"
+    }
+  ],
+  "challenge_note": "Challenge added after algorithm frozen; earlier validation was inspected during development. All labels remain assistant-authored and correlated by family, not independent teacher adjudication."
+}

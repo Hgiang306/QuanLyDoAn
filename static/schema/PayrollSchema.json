@@ -1,0 +1,63 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "code": {
+        "type": "string",
+        "required": true
+    },
+    "name": {
+        "type": "string",
+        "required": true
+    },
+    "name_for_search": {
+        "type": "string",
+        "required": true
+    },
+    "sheet_year": {
+        "type": "number"
+    },
+    "sheet_month": {
+        "type": "number"
+    },
+    "sheet_start_day_of_month": {
+        "type": "number",
+        "default": 1
+    },
+    "start_time": {
+        "type": "number"
+    },
+    "end_time": {
+        "type": "number"
+    },
+    "note": {
+        "type": "string"
+    },
+    "status": {
+        "type": "string",
+        "default": "pending"
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "departments": {
+        "type": "list"
+    },
+    "details": {
+        "type": "list"
+    }
+}

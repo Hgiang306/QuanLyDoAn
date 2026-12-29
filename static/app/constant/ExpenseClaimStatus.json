@@ -1,0 +1,17 @@
+[
+    {
+        "value": 1,
+        "text": "Open",
+        "elem": "open"
+    },
+    {
+        "value": 2,
+        "text": "Rejected",
+        "elem": "rejected"
+    },
+    {
+        "value": 3,
+        "text": "Approved",
+        "elem": "approved"
+    }
+]

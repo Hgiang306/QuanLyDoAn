@@ -1,0 +1,5 @@
+crontab -e
+
+5 0 * * * /bin/bash /opt/deploy/bustrip/repo/gen_bus_trip.sh >> /opt/deploy/bustrip/repo/gen_bus_trip.log 2>&1
+*/5 * * * * /bin/bash /opt/deploy/bustrip/repo/update_code_vehicle_binh_anh.sh
+25 0 * * * /bin/bash /opt/deploy/bustrip/repo/delete_old_notification.sh

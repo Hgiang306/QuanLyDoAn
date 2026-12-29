@@ -1,0 +1,53 @@
+{
+  "hardware": {
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.38",
+    "python_version": "3.8.20",
+    "cpu_cores": 8,
+    "ram_total": "3.67 GB",
+    "base_url": "http://127.0.0.1:9035",
+    "iterations": 100
+  },
+  "endpoints": [
+    {
+      "endpoint": "check_similarity",
+      "label": "Kiểm tra trùng TF-IDF (POST)",
+      "iterations": 100,
+      "errors": 0,
+      "min_ms": 70.55,
+      "mean_ms": 84.69,
+      "p50_ms": 81.56,
+      "p95_ms": 123.45,
+      "p99_ms": 130.38,
+      "max_ms": 164.6,
+      "passes_1000ms_sla": true
+    },
+    {
+      "endpoint": "weekly_reports",
+      "label": "Lọc Báo cáo tuần (GET)",
+      "iterations": 100,
+      "errors": 0,
+      "min_ms": 47.73,
+      "mean_ms": 55.92,
+      "p50_ms": 52.62,
+      "p95_ms": 89.42,
+      "p99_ms": 97.97,
+      "max_ms": 105.21,
+      "passes_1000ms_sla": true
+    },
+    {
+      "endpoint": "overview_filter",
+      "label": "Tổng hợp Tiến độ & Đợt (GET)",
+      "iterations": 100,
+      "errors": 0,
+      "min_ms": 101.51,
+      "mean_ms": 132.5,
+      "p50_ms": 122.26,
+      "p95_ms": 175.49,
+      "p99_ms": 210.02,
+      "max_ms": 319.36,
+      "passes_1000ms_sla": true
+    }
+  ],
+  "csv_path": "/mnt/d/QuanLyDoAn/.agent-tools/performance-fix/after/latency_n100.csv",
+  "chart_path": "/mnt/d/QuanLyDoAn/.agent-tools/performance-fix/after/latency_p50_p95_chart.png"
+}

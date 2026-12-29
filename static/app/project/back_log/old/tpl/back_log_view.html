@@ -1,0 +1,47 @@
+<div id="menu-container"></div>
+<div class="white-box bootstrap-css">
+	<div class="row mb-3">
+		<div class="col-md-4 col-12">
+			<input type="text" class="form-control" id="search_task" placeholder="Enter task name">
+		</div>
+		<div class="col-md-8 col-12">
+			<div class="bootstrap-css">
+				<div class="d-flex align-items-center justify-content-center mt-1">
+					<div class="ms-3 bg-default rounded-pill badge text-bold hover-pointer hover-grow1" id="add_member">
+						<i class="fas fa-user-plus"></i></div>
+					<div class="ms-3 bg-default rounded-pill badge text-bold hover-pointer hover-grow1" id="btn_epic">
+						Epic</div>
+					<div class="ms-auto" id="total_task_status"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row" id="backlog_container">
+		<div class="col-md">
+			<div data-key="sprint_container"></div>
+			<div>
+				<div class="bootstrap-css">
+					<div class="d-flex align-items-center justify-content-center flex-wrap mb-3">
+						<div class="ms-3 text-bold me-auto">Backlog
+							<span style="font-style: italic;" data-id="back_log_tasks">(0 issues)</span>
+						</div>
+						<div class="ms-3" id="back_log_task_status"></div>
+						<div class="ms-3 btn-sm btn btn-sprint" id="create_sprint">Create Sprint</div>
+					</div>
+				</div>
+
+				<div class="bootstrap-css">
+					<div class="div-table-back-log" data-key="back_log">
+						
+					</div>
+				</div>
+				<div class="bootstrap-css">
+					<div class="d-flex">
+						<div class="btn-sm btn btn-sprint" data-id="create_task"><i class="fas fa-plus mr-2"></i>Create
+							Task</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

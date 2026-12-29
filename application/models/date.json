@@ -1,0 +1,17 @@
+-- Tết Dương lịch
+('Tết Dương lịch', 'New Year\'s Day', '2025-01-01', NULL, 1, 'Nghỉ 1 ngày theo Bộ luật Lao động'),
+
+-- Tết Nguyên Đán (ước tính 5 ngày nghỉ, từ 26/01 đến 30/01/2025)
+('Tết Nguyên Đán', 'Lunar New Year Holiday', '2025-01-26', '29/12 Âm lịch', 5, 'Nghỉ 5 ngày theo Bộ luật Lao động'),
+
+-- Giỗ Tổ Hùng Vương
+('Giỗ Tổ Hùng Vương', 'Hung Kings Commemoration Day', '2025-04-10', '10/3 Âm lịch', 1, 'Nghỉ 1 ngày'),
+
+-- Ngày Chiến thắng 30/4
+('Ngày Chiến thắng', 'Reunification Day', '2025-04-30', NULL, 1, 'Nghỉ 1 ngày'),
+
+-- Quốc tế Lao động 1/5
+('Quốc tế Lao động', 'International Workers\' Day', '2025-05-01', NULL, 1, 'Nghỉ 1 ngày'),
+
+-- Quốc khánh 2/9 (nghỉ 2 ngày)
+('Quốc khánh', 'National Day', '2025-09-02', NULL, 2, 'Nghỉ 2 ngày theo Bộ luật Lao động');

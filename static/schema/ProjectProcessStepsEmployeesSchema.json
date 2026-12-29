@@ -1,0 +1,39 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "project_process_step_uid": {
+        "type": "string",
+        "primary": true
+    },
+    "employee_uid": {
+        "type": "string",
+        "primary": true
+    },
+    "extra_data": {
+        "type": "string"
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "project_process_step": {
+        "type": "dict"
+    },
+    "employee": {
+        "type": "dict"
+    }
+}

@@ -1,0 +1,161 @@
+{
+  "verified_at": "2026-12-25T09:51:54+00:00",
+  "report_chapters": 5,
+  "report_pdf_pages": 20,
+  "slides": 15,
+  "video_seconds": 107.72,
+  "video_decoded": true,
+  "scope": "Local format/content checks, not academic acceptance",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1993,
+      "sha256": "fe10064864ef2a1c2fe4dfbe9bae3623797c7606c27339e5cf95ed8ed385184f"
+    },
+    {
+      "path": "demo/01-admin-lich-moc.png",
+      "bytes": 180386,
+      "sha256": "3e10180c9a3d99ea428002d03e9170c37f6c62ccec23709d22f3529831e2db0f"
+    },
+    {
+      "path": "demo/02-sinh-vien-lich-su.png",
+      "bytes": 143124,
+      "sha256": "9e5069cf290883097b0cb2ce009837746f6b4fec25d8eba8dae5b543ad2c5faa"
+    },
+    {
+      "path": "demo/03-gvhd-du-ba-moc.png",
+      "bytes": 141058,
+      "sha256": "708f34afd19045329c31c91b1d99123487237572fcfffc3e0877846abac3c608"
+    },
+    {
+      "path": "demo/04-hoi-dong-phieu-rieng.png",
+      "bytes": 241025,
+      "sha256": "1fb12f48e4723ba45c3ecfe3d6cd4d9c5694a1832a556fe5c0bef2c1f055b3fc"
+    },
+    {
+      "path": "demo/05-admin-cong-bo.png",
+      "bytes": 172468,
+      "sha256": "161d27af479edfa7cf4606dcf4647cbe0e5760b7a19449af80d2d2c31fd59b2f"
+    },
+    {
+      "path": "demo/demo-datn.mp4",
+      "bytes": 2407080,
+      "sha256": "9cc705eb642b28322fb0550c14465dbb3f6593222cd4e6c432f1951e16ed47c6"
+    },
+    {
+      "path": "demo/demo-datn.srt",
+      "bytes": 1616,
+      "sha256": "4f5f419945c9dc8373d3cc19bb39e0c7b8f6397c38a1def943b03d1635db4f16"
+    },
+    {
+      "path": "demo/kich-ban.md",
+      "bytes": 2214,
+      "sha256": "ac72073e7b44be747e9b3f4725d842d3b5818dd644b5c4c35ca80c7155f1e804"
+    },
+    {
+      "path": "diagrams/README.md",
+      "bytes": 1473,
+      "sha256": "548eb598cef8eb4aed21e31b5432df370c23a0d5f24e82fcfd15fad9442b7a2b"
+    },
+    {
+      "path": "diagrams/architecture.png",
+      "bytes": 124779,
+      "sha256": "963c42f4f0746b9302db76b33b5041efada9ef21de2eb8da0c708aee8bc0e536"
+    },
+    {
+      "path": "diagrams/architecture.svg",
+      "bytes": 5496,
+      "sha256": "afae72208e6dc136ff17225ff55b725df4c93bcf4469679d4a9fdb2f0540dcd2"
+    },
+    {
+      "path": "diagrams/erd.mmd",
+      "bytes": 957,
+      "sha256": "80622437f3c8c0e2de3e879edb660d97396bd5ccd3a590010b487ee5a8cfa23f"
+    },
+    {
+      "path": "diagrams/erd.png",
+      "bytes": 113249,
+      "sha256": "fb952b87af2878c0897e4c0f623901c0d348de91e9e9d49a3cb39f66afbc88f1"
+    },
+    {
+      "path": "diagrams/erd.svg",
+      "bytes": 5948,
+      "sha256": "a0faf3c0fb303f88e9c9400773d35c260b8a822046b1adf03cf68212f181e396"
+    },
+    {
+      "path": "diagrams/workflow.mmd",
+      "bytes": 686,
+      "sha256": "4220899fb2e41e45fa22bd4cf50073634d21faf9ff8f366a704d6acd3f35f583"
+    },
+    {
+      "path": "diagrams/workflow.png",
+      "bytes": 95639,
+      "sha256": "10a58361da655c11907777a4910a0bd4b61ec950f69726bf7e3dce07dc84fcdd"
+    },
+    {
+      "path": "diagrams/workflow.svg",
+      "bytes": 5568,
+      "sha256": "67fea01bf68e53fe86a7d59127b4de6a62cab58ab67025b05998df72d4b59ef0"
+    },
+    {
+      "path": "huong-dan-van-hanh.md",
+      "bytes": 10609,
+      "sha256": "d8e1fb6350f1a27f1c4ae3ffd1f491ba741e0476e84440cb3562b4bf67338a5e"
+    },
+    {
+      "path": "ma-tran-nghiem-thu.md",
+      "bytes": 3966,
+      "sha256": "71d90028dc641259736418166e510ae6946aeaf1d90b4c24ce8d1d5a747c76c1"
+    },
+    {
+      "path": "report/bao-cao-datn.css",
+      "bytes": 690,
+      "sha256": "1f0d539e8e6acd8e04a78926709ffb20c82c6d986ee6f5ef938c0d40763385f3"
+    },
+    {
+      "path": "report/bao-cao-datn.docx",
+      "bytes": 742208,
+      "sha256": "13acb13520266287351b6c358550311edd910f2b5c9dde2aa2454847f98986bb"
+    },
+    {
+      "path": "report/bao-cao-datn.html",
+      "bytes": 37256,
+      "sha256": "ede510763d1cf7d514d2afcc210f0a92ec82b9b0b06847d98564b20d92f4d535"
+    },
+    {
+      "path": "report/bao-cao-datn.md",
+      "bytes": 33883,
+      "sha256": "168fedb293018100c8578de714838725e1e657afe94a67ea4bcc3060cda065e0"
+    },
+    {
+      "path": "report/bao-cao-datn.pdf",
+      "bytes": 841287,
+      "sha256": "ec471238ceffb6e4bc2395460c5d0db15db873bf2be3359890a37d515968d579"
+    },
+    {
+      "path": "slides/bao-ve-datn.css",
+      "bytes": 660,
+      "sha256": "83d66fb3817edf74601f1e8e1d80670483c8ee67b8db4fe3ba3dab4e14430238"
+    },
+    {
+      "path": "slides/bao-ve-datn.html",
+      "bytes": 6387,
+      "sha256": "9005d8fb7c7716be45e6639a216b02dc7088f2dde150528bd2397a9ed40055f3"
+    },
+    {
+      "path": "slides/bao-ve-datn.pdf",
+      "bytes": 327625,
+      "sha256": "62ea151e97fa1b8db16bf7d79512738134ee1e9bf4d1aa74859589b66a783c24"
+    },
+    {
+      "path": "slides/bao-ve-datn.pptx",
+      "bytes": 389197,
+      "sha256": "0089b2eae6e7de9ec156d2a1fe8aa1c75588b0744a5e5da8c1c4b29891e6b007"
+    },
+    {
+      "path": "slides/slides.json",
+      "bytes": 7826,
+      "sha256": "6fde1d705afd4bc2415d38ee4f48541f8527440c11016759f47a2900e0c8fa92"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+<div class="task_view bootstrap-css">
+	<div><span class="text-uppercase" data-translate="Add"></span>
+		<span class="text-uppercase" data-translate="Leave_Type"></span>
+	</div>
+	<div class="row">
+		<div class="col-12">
+			<label class="leave_type_card d-flex justify-content-start align-items-center" for="fixed_leave_type">
+				<div class="pt-3 me-3">
+					<input type="radio" name="leave_type" id="fixed_leave_type">
+				</div>
+				<div class="pt-3 me-3 float-start">
+					<div class="avatar" style="width: 3rem; height: 3rem;">
+						<img src="{{static_url}}/images/leave_type/fixed_entitlement.jpg" class="avatar-img">
+						<span class="avatar-status bg-success"></span>
+					</div>
+				</div>
+				<div class="row" style="flex-grow: 1; max-width: calc(100% - 4rem);">
+					<div class="col-12">
+						<span class="text-medium-emphasis text-dark text-bold" data-translate="Fixed_entitlement">
+							Fixed entitlement</span>
+					</div>
+					<div class="col-12 text-dark" style="overflow-wrap: break-word !important;"
+						data-translate="Fixed_entitlement_content">
+						A simple policy with a fixed amount of leaves, such as 12 days per year
+					</div>
+				</div>
+			</label>
+			<label class="leave_type_card d-flex justify-content-start align-items-center" for="experience_leave_type">
+				<div class="pt-3 me-3">
+					<input type="radio" name="leave_type" id="experience_leave_type">
+				</div>
+				<div class="pt-3 me-3 float-start ">
+					<div class="avatar" style="width: 3rem; height: 3rem;">
+						<img src="{{static_url}}/images/leave_type/experience.jpg" class="avatar-img">
+						<span class="avatar-status bg-success"></span>
+					</div>
+				</div>
+				<div class="row" style="flex-grow: 1; max-width: calc(100% - 4rem);">
+					<div class="col-12">
+						<span class="text-medium-emphasis text-dark text-bold"
+							data-translate="Experience_based_entitlement">
+							Experience based entitlement</span>
+					</div>
+					<div class="col-12 text-dark" style="overflow-wrap: break-word !important;"
+						data-translate="Experience_based_entitlement_content">
+						An advanced policy with a variable amount of leave based on the employee's years of experience
+					</div>
+				</div>
+			</label>
+			<label class="leave_type_card d-flex justify-content-start align-items-center" for="grant_leave_type">
+				<div class="pt-3 me-3">
+					<input type="radio" name="leave_type" id="grant_leave_type">
+				</div>
+				<div class="pt-3 me-3 float-start ">
+					<div class="avatar" style="width: 3rem; height: 3rem;">
+						<img src="{{static_url}}/images/leave_type/grant.jpg" class="avatar-img">
+						<span class="avatar-status bg-success"></span>
+					</div>
+				</div>
+				<div class="row" style="flex-grow: 1; max-width: calc(100% - 4rem);">
+					<div class="col-12">
+						<span class="text-medium-emphasis text-dark text-bold" data-translate="Grant_based_entitlement">
+							Grant based entitlement</span>
+					</div>
+					<div class="col-12 text-dark" style="overflow-wrap: break-word !important;"
+						data-translate="Grant_based_entitlement_content">
+						A policy that credits special leave to specific employees based on a request, such as maternity
+						leave
+					</div>
+				</div>
+			</label>
+		</div>
+	</div>
+	<div class="row mt-2">
+		<div class="col-xs-12 mb-12 center-item-div">
+			<button type="button" id="btn_close" class="btn btn-default btn-sm waves-effect waves-light">
+				<i class="fas fa-chevron-left mr-1"></i><span data-translate="Close">Close</span></button>
+			<button type="button" id="btn_apply" class="btn btn-success btn-sm waves-effect waves-light">
+				<i class="fas fa-plus mr-2"></i><span data-translate="Save">Save</span></button>
+		</div>
+	</div>
+</div>

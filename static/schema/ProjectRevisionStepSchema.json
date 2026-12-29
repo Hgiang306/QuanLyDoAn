@@ -1,0 +1,120 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "project_id": {
+        "type": "string",
+        "required": true
+    },
+    "project_process_revision_id": {
+        "type": "string",
+        "required": true
+    },
+    "code": {
+        "type": "string",
+        "required": true,
+        "length": 32
+    },
+    "name": {
+        "type": "string",
+        "required": true,
+        "length": 255
+    },
+    "name_for_search": {
+        "type": "string",
+        "length": 255
+    },
+    "parent_project_revision_step_id": {
+        "type": "string"
+    },
+    "creator_id": {
+        "type": "string"
+    },
+    "assignee_id": {
+        "type": "string"
+    },
+    "verifier_id": {
+        "type": "string"
+    },
+    "tags": {
+        "type": "json"
+    },
+    "priority": {
+        "type": "number",
+        "default": 3
+    },
+    "status": {
+        "type": "number",
+        "default": 1
+    },
+    "type": {
+        "type": "number",
+        "default": 1
+    },
+    "ordinal": {
+        "type": "number",
+        "default": 1
+    },
+    "attach_file": {
+        "type": "string",
+        "length": 255
+    },
+    "link_issue": {
+        "type": "string",
+        "length": 255
+    },
+    "original_estimate": {
+        "type": "number"
+    },
+    "start_time": {
+        "type": "number",
+        "required": true
+    },
+    "end_time": {
+        "type": "number"
+    },
+    "in_progress_time": {
+        "type": "number"
+    },
+    "done_time": {
+        "type": "number"
+    },
+    "rating": {
+        "type": "number"
+    },
+    "description": {
+        "type": "string",
+        "length": 255
+    },
+    "active": {
+        "type": "number",
+        "default": 1
+    },
+    "in_diagram": {
+        "type": "number",
+        "default": 0
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "assignee": {
+        "type": "dict"
+    },
+    "verifier": {
+        "type": "dict"
+    }
+}

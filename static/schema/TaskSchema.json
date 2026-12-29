@@ -1,0 +1,198 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "project_id": {
+        "type": "string"
+    },
+    "task_hash": {
+        "type": "string"
+    },
+    "component_id": {
+        "type": "string"
+    },
+    "component_name": {
+        "type": "string"
+    },
+    "epic_id": {
+        "type": "string"
+    },
+    "epic_name": {
+        "type": "string"
+    },
+    "sprint_id": {
+        "type": "string"
+    },
+    "sprint_name": {
+        "type": "string"
+    },
+    "code": {
+        "type": "string",
+        "required": true,
+        "length": 32
+    },
+    "code_num": {
+        "type": "number"
+    },
+    "name": {
+        "type": "string",
+        "required": true,
+        "length": 255
+    },
+    "name_for_search": {
+        "type": "string",
+        "length": 255
+    },
+    "creator_user_id": {
+        "type": "string"
+    },
+    "creator_employee_id": {
+        "type": "string"
+    },
+    "creator_name": {
+        "type": "string"
+    },
+    "creator_email": {
+        "type": "string"
+    },
+    "creator_phone": {
+        "type": "string"
+    },
+    "report_to": {
+        "type": "string"
+    },
+    "report_to_id": {
+        "type": "string"
+    },
+    "report_to_name": {
+        "type": "string",
+        "length": 255
+    },
+    "assignee_id": {
+        "type": "string"
+    },
+    "assignee_name": {
+        "type": "string"
+    },
+    "watchers": {
+        "type": "json"
+    },
+    "is_sub_task": {
+        "type": "number",
+        "default": 0
+    },
+    "parent_task_id": {
+        "type": "string"
+    },
+    "previous_task_id": {
+        "type": "string"
+    },
+    "next_task_id": {
+        "type": "string"
+    },
+    "tags": {
+        "type": "json"
+    },
+    "priority": {
+        "type": "number",
+        "default": 3
+    },
+    "status": {
+        "type": "number",
+        "default": 1
+    },
+    "type": {
+        "type": "number",
+        "default": 1
+    },
+    "ordinal": {
+        "type": "number",
+        "default": 1000
+    },
+    "sub_ordinal": {
+        "type": "number",
+        "default": -1000
+    },
+    "attachments": {
+        "type": "json",
+        "default": []
+    },
+    "link_issue": {
+        "type": "string",
+        "length": 255
+    },
+    "original_estimate": {
+        "type": "number"
+    },
+    "start_time": {
+        "type": "number"
+    },
+    "end_time": {
+        "type": "number"
+    },
+    "processing_time": {
+        "type": "number"
+    },
+    "complete_time": {
+        "type": "number"
+    },
+    "rating": {
+        "type": "number"
+    },
+    "description": {
+        "type": "string"
+    },
+    "active": {
+        "type": "number",
+        "default": 1
+    },
+    "in_diagram": {
+        "type": "number",
+        "default": 0
+    },
+    "acceptance_status": {
+        "type": "number",
+        "default": 0
+    },
+    "acceptance_time": {
+        "type": "number"
+    },
+    "cancel_reason": {
+        "type": "string"
+    },
+    "workflow_id": {
+        "type": "string"
+    },
+    "workflow_item_id": {
+        "type": "string"
+    },
+    "workflow_task_id": {
+        "type": "string"
+    },
+    "workflow_request_id": {
+        "type": "string"
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "project": {
+        "type": "dict"
+    },
+    "members_incharge": {
+        "type": "list"
+    }
+}

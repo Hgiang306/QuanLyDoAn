@@ -1,0 +1,7046 @@
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Potential Name)"
+
+IT Manager
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Number of Positions)"
+
+2
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Designation)"
+
+Developer
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(userName:Assigned Recruiter)"
+
+784990000000500518
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Assigned Recruiter)"
+
+784990000000500518
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Target Date)"
+
+08/31/2024
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Job Opening Status)"
+
+In-progress
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Industry)"
+
+Technology
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Salary)"
+
+1000
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Account Name)"
+
+My department
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(actName:Account Name)"
+
+784990000000500549
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(ownerId)"
+
+784990000000500518
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Hiring Manager)"
+
+
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Date Opened)"
+
+08/28/2024
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Job Type)"
+
+Full time
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Work Experience)"
+
+Fresher
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Required Skills)"
+
+[{"name":"Dev","level":80,"lastUsed":"2024","exp":"2","id":"784990000000500804","source":"2","auth":true}]
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(City)"
+
+Hà Nội
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Country)"
+
+Viet Nam
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(State)"
+
+
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Zip Code)"
+
+
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Remote Job)"
+
+
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(Job Description)"
+
+<span id='spandesc'><div>Job desctiption<br></div></span><br><span id='spanreq'><h3>Requirements</h3><div>Job requirement<br></div></span><br><span id='spanben'><h3>Benefits</h3><div>Benefit<br></div></span><br>
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="input_richText_property(Job Description)"
+
+1
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="operation"
+
+edit
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(id)"
+
+784990000000500799
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="ActionType"
+
+Edit
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="newModel"
+
+true
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="module"
+
+Potentials
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="layoutId"
+
+784990000000132019
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="property(module)"
+
+Potentials
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="crmcsrfparam"
+
+e1aca53f24f2db0101fd3c563c7e4a8124a98001f298ee91d93193f9f67d9474668f0a7db7b190ccba67792089efc686c23a8059cc8d499bd24a72b1d790a3ac
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="jobTemplateId"
+
+
+-----------------------------3140548703503449343156984882
+Content-Disposition: form-data; name="jobTemplateAttachment"
+
+
+-----------------------------3140548703503449343156984882--
+
+
+
+{
+	"tabId": "784990000000063058",
+	"modFields": {
+		"Departments": {
+			"field": {
+				"Department Id": "Department Id",
+				"Website": "784990000000063334",
+				"Shipping Province": "784990000000063372",
+				"Exchange Rate": "784990000000063352",
+				"ownerId": "ownerId",
+				"Source": "784990000000063358",
+				"Number of Contacts Associated": "784990000000232001",
+				"Industry": "784990000000063336",
+				"Modified By": "784990000000063342",
+				"Account Manager": "784990000000063322",
+				"Account Name": "784990000000063326",
+				"Billing Code": "784990000000063374",
+				"Department Name": "784990000000063326",
+				"Billing City": "784990000000063366",
+				"Last Mailed Time": "784990000000063356",
+				"No of Contacts Associated": "784990000000232001",
+				"Associated Tags": "784990000000063360",
+				"Shipping Street": "784990000000063364",
+				"Currency": "784990000000063350",
+				"Shipping State": "784990000000063372",
+				"Common Status": "784990000000063348",
+				"Billing Province": "784990000000063370",
+				"Parent Department": "784990000000063332",
+				"Candidate Approval Form": "Candidate Approval Form",
+				"Billing State": "784990000000063370",
+				"Department Lead": "784990000000063322",
+				"Contact Number": "784990000000063328",
+				"Is Attachment Present": "784990000000063382",
+				"Candidate Review Form": "Candidate Review Form",
+				"Shipping City": "784990000000063368",
+				"Billing Country": "784990000000063378",
+				"Shipping Code": "784990000000063376",
+				"Modified Time": "784990000000063346",
+				"Detail Page Link": "Detail Page Link",
+				"About": "784990000000063338",
+				"Created Time": "784990000000063344",
+				"Shipping Country": "784990000000063380",
+				"Billing Street": "784990000000063362",
+				"Layout": "784990000000132003",
+				"Last emailed": "784990000000063356",
+				"Parent Account": "784990000000063332",
+				"Last Activity Time": "784990000000063354",
+				"Created By": "784990000000063340",
+				"Fax": "784990000000063330"
+			},
+			"label": "Accounts",
+			"renamedModName": "Departments"
+		},
+		"User": {
+			"field": {
+				"Email": "Email",
+				"Postal Code": "Zip Code",
+				"First Name": "First Name",
+				"City": "City",
+				"Mobile": "Mobile",
+				"Province": "State",
+				"Zip Code": "Zip Code",
+				"Phone": "Phone",
+				"State": "State",
+				"Street": "Street",
+				"Country": "Country",
+				"Last Name": "Last Name",
+				"Fax": "Fax"
+			},
+			"label": "User"
+		},
+		"Organization": {
+			"field": {
+				"Organization Name": "Organization Name",
+				"Email": "Email",
+				"Postal Code": "Zip Code",
+				"Website": "Website",
+				"Organization Description": "Organization Description",
+				"City": "City",
+				"Mobile": "Mobile",
+				"Province": "State",
+				"Logo": "Logo",
+				"Zip Code": "Zip Code",
+				"Phone": "Phone",
+				"State": "State",
+				"Street": "Street",
+				"Country": "Country",
+				"Fax": "Fax"
+			},
+			"label": "Organization"
+		},
+		"Accounts": {
+			"field": {
+				"Department Id": "Department Id",
+				"Website": "784990000000063334",
+				"Shipping Province": "784990000000063372",
+				"Exchange Rate": "784990000000063352",
+				"ownerId": "ownerId",
+				"Source": "784990000000063358",
+				"Number of Contacts Associated": "784990000000232001",
+				"Industry": "784990000000063336",
+				"Modified By": "784990000000063342",
+				"Account Manager": "784990000000063322",
+				"Account Name": "784990000000063326",
+				"Billing Code": "784990000000063374",
+				"Department Name": "784990000000063326",
+				"Billing City": "784990000000063366",
+				"Last Mailed Time": "784990000000063356",
+				"No of Contacts Associated": "784990000000232001",
+				"Associated Tags": "784990000000063360",
+				"Shipping Street": "784990000000063364",
+				"Currency": "784990000000063350",
+				"Shipping State": "784990000000063372",
+				"Common Status": "784990000000063348",
+				"Billing Province": "784990000000063370",
+				"Parent Department": "784990000000063332",
+				"Candidate Approval Form": "Candidate Approval Form",
+				"Billing State": "784990000000063370",
+				"Department Lead": "784990000000063322",
+				"Contact Number": "784990000000063328",
+				"Is Attachment Present": "784990000000063382",
+				"Candidate Review Form": "Candidate Review Form",
+				"Shipping City": "784990000000063368",
+				"Billing Country": "784990000000063378",
+				"Shipping Code": "784990000000063376",
+				"Modified Time": "784990000000063346",
+				"Detail Page Link": "Detail Page Link",
+				"About": "784990000000063338",
+				"Created Time": "784990000000063344",
+				"Shipping Country": "784990000000063380",
+				"Billing Street": "784990000000063362",
+				"Layout": "784990000000132003",
+				"Last emailed": "784990000000063356",
+				"Parent Account": "784990000000063332",
+				"Last Activity Time": "784990000000063354",
+				"Created By": "784990000000063340",
+				"Fax": "784990000000063330"
+			},
+			"label": "Accounts",
+			"renamedModName": "Departments"
+		}
+	},
+	"enabledNewUI": "true",
+	"isPublished": "false",
+	"custombuttonMap": {},
+	"currentDate": "Wed Aug 28 2024 16:39:41",
+	"layout_jsonarrayObj": {
+		"isMPLAvailable": true,
+		"showLayoutOption": false,
+		"activeLayoutCnt": 1,
+		"layout_jsonarrayObj": [
+			{
+				"STATUS": true,
+				"ISSYSTEMLAYOUT": "true",
+				"LAYOUTNAME": "Standard",
+				"LAYOUTID": "784990000000132019"
+			}
+		],
+		"layoutCnt": 1,
+		"currLayoutId": "784990000000132019"
+	},
+	"recordInLeadStatusProcess": false,
+	"entityMapJson": {
+		"LOCATION": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"displaylabel": "City",
+			"decimalLength": "2",
+			"defaultvalue": "Hà Nội",
+			"showtype": "7",
+			"uitype": "1",
+			"label": "City",
+			"type": "Text",
+			"colname": "LOCATION",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063502"
+		},
+		"WORK_EXP": {
+			"val": [
+				"None",
+				"Fresher",
+				"0-1 year",
+				"1-3 years",
+				"4-5 years",
+				"5+ years"
+			],
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"picklistmap": [
+				{
+					"systemvalue": "-None-",
+					"idvalue": "784990000000063912",
+					"isclosed": "false",
+					"uservalue": "None"
+				},
+				{
+					"systemvalue": "Fresher",
+					"idvalue": "784990000000063910",
+					"isclosed": "false",
+					"uservalue": "Fresher"
+				},
+				{
+					"systemvalue": "0-1 year",
+					"idvalue": "784990000000063914",
+					"isclosed": "false",
+					"uservalue": "0-1 year"
+				},
+				{
+					"systemvalue": "1-3 years",
+					"idvalue": "784990000000063916",
+					"isclosed": "false",
+					"uservalue": "1-3 years"
+				},
+				{
+					"systemvalue": "3-5 years",
+					"idvalue": "784990000000063918",
+					"isclosed": "false",
+					"uservalue": "4-5 years"
+				},
+				{
+					"systemvalue": "5+ years",
+					"idvalue": "784990000000063920",
+					"isclosed": "false",
+					"uservalue": "5+ years"
+				}
+			],
+			"displaylabel": "Work Experience",
+			"decimalLength": "2",
+			"defaultvalue": "Fresher",
+			"showtype": "7",
+			"uitype": "2",
+			"label": "Work Experience",
+			"type": "Picklist",
+			"colname": "WORK_EXP",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063524"
+		},
+		"INDUSTRY": {
+			"val": [
+				"None",
+				"Communications",
+				"Technology",
+				"Government/Military",
+				"Manufacturing",
+				"Financial Services",
+				"IT Services",
+				"Education",
+				"Pharma",
+				"Real Estate",
+				"Consulting",
+				"Health Care",
+				"Administration",
+				"Advertising",
+				"Agriculture",
+				"Architecture & Construction",
+				"Arts & Graphics",
+				"Airline - Aviation",
+				"Accounting",
+				"Automotive",
+				"Banking",
+				"Biotechnology",
+				"Broadcasting",
+				"Business Management",
+				"Charity",
+				"Catering",
+				"Customer Service",
+				"Chemicals",
+				"Construction",
+				"Computer",
+				"Consumer",
+				"Cosmetics",
+				"Design",
+				"Defence",
+				"Electronics",
+				"Engineering",
+				"Energy and Utilities",
+				"Entertainment",
+				"Employment - Recruiting - Staffing",
+				"Environmental",
+				"Exercise - Fitness",
+				"Export/Import",
+				"Fashion",
+				"FMCG/Foods/Beverage",
+				"Fertilizers/Pesticides",
+				"Furniture",
+				"Grocery",
+				"Gas",
+				"Government & Public Sector",
+				"Gems & Jewellery",
+				"Human Resources",
+				"Hospitality",
+				"Hotels and Lodging",
+				"HVAC",
+				"Hardware",
+				"Insurance",
+				"Installation",
+				"Industrial",
+				"Internet Services",
+				"Import - Export",
+				"Legal",
+				"Logistics",
+				"Landscaping",
+				"Leisure and Sport",
+				"Library Science",
+				"Marketing",
+				"Management",
+				"Merchandising",
+				"Medical",
+				"Media",
+				"Metals",
+				"Mining",
+				"Mortgage",
+				"Marine",
+				"Maritime",
+				"Nonprofit Charitable Organizations",
+				"NGO/Social Services",
+				"Newspaper",
+				"Oil & Gas",
+				"Other",
+				"Other/Not Classified",
+				"Polymer / Plastic / Rubber",
+				"Pharma/Biotech/Clinical Research",
+				"Public Sector and Government",
+				"Printing/Packaging/Publishing",
+				"Personal and Household Services",
+				"Property & Real Estate",
+				"Paper",
+				"Pet Store",
+				"Public Relations",
+				"Retail",
+				"Retail & Wholesale",
+				"Recreation",
+				"Real Estate and Property",
+				"Recruitment/Employment Firm",
+				"Real Estate/Property Management",
+				"Restaurant/Food Services",
+				"Rental Services",
+				"Research & Development",
+				"Repair / Maintenance Services",
+				"Sales - Marketing",
+				"Science & Technology",
+				"Security/Law Enforcement",
+				"Shipping/Marine",
+				"Security and Surveillance",
+				"Sports and Physical Recreation",
+				"Staffing/Employment Agencies",
+				"Social Services",
+				"Sports Leisure & Lifestyle",
+				"Semiconductor",
+				"Services - Corporate B2B",
+				"Travel",
+				"Training",
+				"Transportation",
+				"Telecommunications",
+				"Trade and Services",
+				"Travel and Tourism",
+				"Textiles/Garments/Accessories",
+				"Tyres",
+				"Utilities",
+				"Wireless",
+				"Wood / Fibre / Paper",
+				"Waste Management",
+				"Wholesale Trade/Import-Export"
+			],
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"picklistmap": [
+				{
+					"systemvalue": "-None-",
+					"idvalue": "784990000000063860",
+					"isclosed": "false",
+					"uservalue": "None"
+				},
+				{
+					"systemvalue": "Communications",
+					"idvalue": "784990000000063862",
+					"isclosed": "false",
+					"uservalue": "Communications"
+				},
+				{
+					"systemvalue": "Technology",
+					"idvalue": "784990000000063864",
+					"isclosed": "false",
+					"uservalue": "Technology"
+				},
+				{
+					"systemvalue": "Government/Military",
+					"idvalue": "784990000000063866",
+					"isclosed": "false",
+					"uservalue": "Government/Military"
+				},
+				{
+					"systemvalue": "Manufacturing",
+					"idvalue": "784990000000063868",
+					"isclosed": "false",
+					"uservalue": "Manufacturing"
+				},
+				{
+					"systemvalue": "Financial Services",
+					"idvalue": "784990000000063870",
+					"isclosed": "false",
+					"uservalue": "Financial Services"
+				},
+				{
+					"systemvalue": "IT Services",
+					"idvalue": "784990000000063872",
+					"isclosed": "false",
+					"uservalue": "IT Services"
+				},
+				{
+					"systemvalue": "Education",
+					"idvalue": "784990000000063874",
+					"isclosed": "false",
+					"uservalue": "Education"
+				},
+				{
+					"systemvalue": "Pharma",
+					"idvalue": "784990000000063876",
+					"isclosed": "false",
+					"uservalue": "Pharma"
+				},
+				{
+					"systemvalue": "Real Estate",
+					"idvalue": "784990000000063878",
+					"isclosed": "false",
+					"uservalue": "Real Estate"
+				},
+				{
+					"systemvalue": "Consulting",
+					"idvalue": "784990000000063880",
+					"isclosed": "false",
+					"uservalue": "Consulting"
+				},
+				{
+					"systemvalue": "Health Care",
+					"idvalue": "784990000000063882",
+					"isclosed": "false",
+					"uservalue": "Health Care"
+				},
+				{
+					"systemvalue": "Administration",
+					"idvalue": "784990000000181001",
+					"isclosed": "false",
+					"uservalue": "Administration"
+				},
+				{
+					"systemvalue": "Advertising",
+					"idvalue": "784990000000181003",
+					"isclosed": "false",
+					"uservalue": "Advertising"
+				},
+				{
+					"systemvalue": "Agriculture",
+					"idvalue": "784990000000181005",
+					"isclosed": "false",
+					"uservalue": "Agriculture"
+				},
+				{
+					"systemvalue": "Architecture & Construction",
+					"idvalue": "784990000000181007",
+					"isclosed": "false",
+					"uservalue": "Architecture & Construction"
+				},
+				{
+					"systemvalue": "Arts & Graphics",
+					"idvalue": "784990000000181009",
+					"isclosed": "false",
+					"uservalue": "Arts & Graphics"
+				},
+				{
+					"systemvalue": "Airline - Aviation",
+					"idvalue": "784990000000181011",
+					"isclosed": "false",
+					"uservalue": "Airline - Aviation"
+				},
+				{
+					"systemvalue": "Accounting",
+					"idvalue": "784990000000181013",
+					"isclosed": "false",
+					"uservalue": "Accounting"
+				},
+				{
+					"systemvalue": "Automotive",
+					"idvalue": "784990000000181015",
+					"isclosed": "false",
+					"uservalue": "Automotive"
+				},
+				{
+					"systemvalue": "Banking",
+					"idvalue": "784990000000181017",
+					"isclosed": "false",
+					"uservalue": "Banking"
+				},
+				{
+					"systemvalue": "Biotechnology",
+					"idvalue": "784990000000181019",
+					"isclosed": "false",
+					"uservalue": "Biotechnology"
+				},
+				{
+					"systemvalue": "Broadcasting",
+					"idvalue": "784990000000181021",
+					"isclosed": "false",
+					"uservalue": "Broadcasting"
+				},
+				{
+					"systemvalue": "Business Management",
+					"idvalue": "784990000000181023",
+					"isclosed": "false",
+					"uservalue": "Business Management"
+				},
+				{
+					"systemvalue": "Charity",
+					"idvalue": "784990000000181025",
+					"isclosed": "false",
+					"uservalue": "Charity"
+				},
+				{
+					"systemvalue": "Catering",
+					"idvalue": "784990000000181027",
+					"isclosed": "false",
+					"uservalue": "Catering"
+				},
+				{
+					"systemvalue": "Customer Service",
+					"idvalue": "784990000000181029",
+					"isclosed": "false",
+					"uservalue": "Customer Service"
+				},
+				{
+					"systemvalue": "Chemicals",
+					"idvalue": "784990000000181031",
+					"isclosed": "false",
+					"uservalue": "Chemicals"
+				},
+				{
+					"systemvalue": "Construction",
+					"idvalue": "784990000000181033",
+					"isclosed": "false",
+					"uservalue": "Construction"
+				},
+				{
+					"systemvalue": "Computer",
+					"idvalue": "784990000000181035",
+					"isclosed": "false",
+					"uservalue": "Computer"
+				},
+				{
+					"systemvalue": "Consumer",
+					"idvalue": "784990000000181037",
+					"isclosed": "false",
+					"uservalue": "Consumer"
+				},
+				{
+					"systemvalue": "Cosmetics",
+					"idvalue": "784990000000181039",
+					"isclosed": "false",
+					"uservalue": "Cosmetics"
+				},
+				{
+					"systemvalue": "Design",
+					"idvalue": "784990000000181041",
+					"isclosed": "false",
+					"uservalue": "Design"
+				},
+				{
+					"systemvalue": "Defence",
+					"idvalue": "784990000000181043",
+					"isclosed": "false",
+					"uservalue": "Defence"
+				},
+				{
+					"systemvalue": "Electronics",
+					"idvalue": "784990000000181045",
+					"isclosed": "false",
+					"uservalue": "Electronics"
+				},
+				{
+					"systemvalue": "Engineering",
+					"idvalue": "784990000000181047",
+					"isclosed": "false",
+					"uservalue": "Engineering"
+				},
+				{
+					"systemvalue": "Energy and Utilities",
+					"idvalue": "784990000000181049",
+					"isclosed": "false",
+					"uservalue": "Energy and Utilities"
+				},
+				{
+					"systemvalue": "Entertainment",
+					"idvalue": "784990000000181051",
+					"isclosed": "false",
+					"uservalue": "Entertainment"
+				},
+				{
+					"systemvalue": "Employment - Recruiting - Staffing",
+					"idvalue": "784990000000181053",
+					"isclosed": "false",
+					"uservalue": "Employment - Recruiting - Staffing"
+				},
+				{
+					"systemvalue": "Environmental",
+					"idvalue": "784990000000181055",
+					"isclosed": "false",
+					"uservalue": "Environmental"
+				},
+				{
+					"systemvalue": "Exercise - Fitness",
+					"idvalue": "784990000000181057",
+					"isclosed": "false",
+					"uservalue": "Exercise - Fitness"
+				},
+				{
+					"systemvalue": "Export/Import",
+					"idvalue": "784990000000181059",
+					"isclosed": "false",
+					"uservalue": "Export/Import"
+				},
+				{
+					"systemvalue": "Fashion",
+					"idvalue": "784990000000181061",
+					"isclosed": "false",
+					"uservalue": "Fashion"
+				},
+				{
+					"systemvalue": "FMCG/Foods/Beverage",
+					"idvalue": "784990000000181063",
+					"isclosed": "false",
+					"uservalue": "FMCG/Foods/Beverage"
+				},
+				{
+					"systemvalue": "Fertilizers/Pesticides",
+					"idvalue": "784990000000181065",
+					"isclosed": "false",
+					"uservalue": "Fertilizers/Pesticides"
+				},
+				{
+					"systemvalue": "Furniture",
+					"idvalue": "784990000000181067",
+					"isclosed": "false",
+					"uservalue": "Furniture"
+				},
+				{
+					"systemvalue": "Grocery",
+					"idvalue": "784990000000181069",
+					"isclosed": "false",
+					"uservalue": "Grocery"
+				},
+				{
+					"systemvalue": "Gas",
+					"idvalue": "784990000000181071",
+					"isclosed": "false",
+					"uservalue": "Gas"
+				},
+				{
+					"systemvalue": "Government & Public Sector",
+					"idvalue": "784990000000181073",
+					"isclosed": "false",
+					"uservalue": "Government & Public Sector"
+				},
+				{
+					"systemvalue": "Gems & Jewellery",
+					"idvalue": "784990000000181075",
+					"isclosed": "false",
+					"uservalue": "Gems & Jewellery"
+				},
+				{
+					"systemvalue": "Human Resources",
+					"idvalue": "784990000000181077",
+					"isclosed": "false",
+					"uservalue": "Human Resources"
+				},
+				{
+					"systemvalue": "Hospitality",
+					"idvalue": "784990000000181079",
+					"isclosed": "false",
+					"uservalue": "Hospitality"
+				},
+				{
+					"systemvalue": "Hotels and Lodging",
+					"idvalue": "784990000000181081",
+					"isclosed": "false",
+					"uservalue": "Hotels and Lodging"
+				},
+				{
+					"systemvalue": "HVAC",
+					"idvalue": "784990000000181083",
+					"isclosed": "false",
+					"uservalue": "HVAC"
+				},
+				{
+					"systemvalue": "Hardware",
+					"idvalue": "784990000000181085",
+					"isclosed": "false",
+					"uservalue": "Hardware"
+				},
+				{
+					"systemvalue": "Insurance",
+					"idvalue": "784990000000181087",
+					"isclosed": "false",
+					"uservalue": "Insurance"
+				},
+				{
+					"systemvalue": "Installation",
+					"idvalue": "784990000000181089",
+					"isclosed": "false",
+					"uservalue": "Installation"
+				},
+				{
+					"systemvalue": "Industrial",
+					"idvalue": "784990000000181091",
+					"isclosed": "false",
+					"uservalue": "Industrial"
+				},
+				{
+					"systemvalue": "Internet Services",
+					"idvalue": "784990000000181093",
+					"isclosed": "false",
+					"uservalue": "Internet Services"
+				},
+				{
+					"systemvalue": "Import - Export",
+					"idvalue": "784990000000181095",
+					"isclosed": "false",
+					"uservalue": "Import - Export"
+				},
+				{
+					"systemvalue": "Legal",
+					"idvalue": "784990000000181097",
+					"isclosed": "false",
+					"uservalue": "Legal"
+				},
+				{
+					"systemvalue": "Logistics",
+					"idvalue": "784990000000181099",
+					"isclosed": "false",
+					"uservalue": "Logistics"
+				},
+				{
+					"systemvalue": "Landscaping",
+					"idvalue": "784990000000181101",
+					"isclosed": "false",
+					"uservalue": "Landscaping"
+				},
+				{
+					"systemvalue": "Leisure and Sport",
+					"idvalue": "784990000000181103",
+					"isclosed": "false",
+					"uservalue": "Leisure and Sport"
+				},
+				{
+					"systemvalue": "Library Science",
+					"idvalue": "784990000000181105",
+					"isclosed": "false",
+					"uservalue": "Library Science"
+				},
+				{
+					"systemvalue": "Marketing",
+					"idvalue": "784990000000181107",
+					"isclosed": "false",
+					"uservalue": "Marketing"
+				},
+				{
+					"systemvalue": "Management",
+					"idvalue": "784990000000181109",
+					"isclosed": "false",
+					"uservalue": "Management"
+				},
+				{
+					"systemvalue": "Merchandising",
+					"idvalue": "784990000000181111",
+					"isclosed": "false",
+					"uservalue": "Merchandising"
+				},
+				{
+					"systemvalue": "Medical",
+					"idvalue": "784990000000181113",
+					"isclosed": "false",
+					"uservalue": "Medical"
+				},
+				{
+					"systemvalue": "Media",
+					"idvalue": "784990000000181115",
+					"isclosed": "false",
+					"uservalue": "Media"
+				},
+				{
+					"systemvalue": "Metals",
+					"idvalue": "784990000000181117",
+					"isclosed": "false",
+					"uservalue": "Metals"
+				},
+				{
+					"systemvalue": "Mining",
+					"idvalue": "784990000000181119",
+					"isclosed": "false",
+					"uservalue": "Mining"
+				},
+				{
+					"systemvalue": "Mortgage",
+					"idvalue": "784990000000181121",
+					"isclosed": "false",
+					"uservalue": "Mortgage"
+				},
+				{
+					"systemvalue": "Marine",
+					"idvalue": "784990000000181123",
+					"isclosed": "false",
+					"uservalue": "Marine"
+				},
+				{
+					"systemvalue": "Maritime",
+					"idvalue": "784990000000181125",
+					"isclosed": "false",
+					"uservalue": "Maritime"
+				},
+				{
+					"systemvalue": "Nonprofit Charitable Organizations",
+					"idvalue": "784990000000181127",
+					"isclosed": "false",
+					"uservalue": "Nonprofit Charitable Organizations"
+				},
+				{
+					"systemvalue": "NGO/Social Services",
+					"idvalue": "784990000000181129",
+					"isclosed": "false",
+					"uservalue": "NGO/Social Services"
+				},
+				{
+					"systemvalue": "Newspaper",
+					"idvalue": "784990000000181131",
+					"isclosed": "false",
+					"uservalue": "Newspaper"
+				},
+				{
+					"systemvalue": "Oil & Gas",
+					"idvalue": "784990000000181133",
+					"isclosed": "false",
+					"uservalue": "Oil & Gas"
+				},
+				{
+					"systemvalue": "Other",
+					"idvalue": "784990000000181135",
+					"isclosed": "false",
+					"uservalue": "Other"
+				},
+				{
+					"systemvalue": "Other/Not Classified",
+					"idvalue": "784990000000181137",
+					"isclosed": "false",
+					"uservalue": "Other/Not Classified"
+				},
+				{
+					"systemvalue": "Polymer / Plastic / Rubber",
+					"idvalue": "784990000000181139",
+					"isclosed": "false",
+					"uservalue": "Polymer / Plastic / Rubber"
+				},
+				{
+					"systemvalue": "Pharma/Biotech/Clinical Research",
+					"idvalue": "784990000000181141",
+					"isclosed": "false",
+					"uservalue": "Pharma/Biotech/Clinical Research"
+				},
+				{
+					"systemvalue": "Public Sector and Government",
+					"idvalue": "784990000000181143",
+					"isclosed": "false",
+					"uservalue": "Public Sector and Government"
+				},
+				{
+					"systemvalue": "Printing/Packaging/Publishing",
+					"idvalue": "784990000000181145",
+					"isclosed": "false",
+					"uservalue": "Printing/Packaging/Publishing"
+				},
+				{
+					"systemvalue": "Personal and Household Services",
+					"idvalue": "784990000000181147",
+					"isclosed": "false",
+					"uservalue": "Personal and Household Services"
+				},
+				{
+					"systemvalue": "Property & Real Estate",
+					"idvalue": "784990000000181149",
+					"isclosed": "false",
+					"uservalue": "Property & Real Estate"
+				},
+				{
+					"systemvalue": "Paper",
+					"idvalue": "784990000000181151",
+					"isclosed": "false",
+					"uservalue": "Paper"
+				},
+				{
+					"systemvalue": "Pet Store",
+					"idvalue": "784990000000181153",
+					"isclosed": "false",
+					"uservalue": "Pet Store"
+				},
+				{
+					"systemvalue": "Public Relations",
+					"idvalue": "784990000000181155",
+					"isclosed": "false",
+					"uservalue": "Public Relations"
+				},
+				{
+					"systemvalue": "Retail",
+					"idvalue": "784990000000181157",
+					"isclosed": "false",
+					"uservalue": "Retail"
+				},
+				{
+					"systemvalue": "Retail & Wholesale",
+					"idvalue": "784990000000181159",
+					"isclosed": "false",
+					"uservalue": "Retail & Wholesale"
+				},
+				{
+					"systemvalue": "Recreation",
+					"idvalue": "784990000000181161",
+					"isclosed": "false",
+					"uservalue": "Recreation"
+				},
+				{
+					"systemvalue": "Real Estate and Property",
+					"idvalue": "784990000000181163",
+					"isclosed": "false",
+					"uservalue": "Real Estate and Property"
+				},
+				{
+					"systemvalue": "Recruitment/Employment Firm",
+					"idvalue": "784990000000181165",
+					"isclosed": "false",
+					"uservalue": "Recruitment/Employment Firm"
+				},
+				{
+					"systemvalue": "Real Estate/Property Management",
+					"idvalue": "784990000000181167",
+					"isclosed": "false",
+					"uservalue": "Real Estate/Property Management"
+				},
+				{
+					"systemvalue": "Restaurant/Food Services",
+					"idvalue": "784990000000181169",
+					"isclosed": "false",
+					"uservalue": "Restaurant/Food Services"
+				},
+				{
+					"systemvalue": "Rental Services",
+					"idvalue": "784990000000181171",
+					"isclosed": "false",
+					"uservalue": "Rental Services"
+				},
+				{
+					"systemvalue": "Research & Development",
+					"idvalue": "784990000000181173",
+					"isclosed": "false",
+					"uservalue": "Research & Development"
+				},
+				{
+					"systemvalue": "Repair / Maintenance Services",
+					"idvalue": "784990000000181175",
+					"isclosed": "false",
+					"uservalue": "Repair / Maintenance Services"
+				},
+				{
+					"systemvalue": "Sales - Marketing",
+					"idvalue": "784990000000181177",
+					"isclosed": "false",
+					"uservalue": "Sales - Marketing"
+				},
+				{
+					"systemvalue": "Science & Technology",
+					"idvalue": "784990000000181179",
+					"isclosed": "false",
+					"uservalue": "Science & Technology"
+				},
+				{
+					"systemvalue": "Security/Law Enforcement",
+					"idvalue": "784990000000181181",
+					"isclosed": "false",
+					"uservalue": "Security/Law Enforcement"
+				},
+				{
+					"systemvalue": "Shipping/Marine",
+					"idvalue": "784990000000181183",
+					"isclosed": "false",
+					"uservalue": "Shipping/Marine"
+				},
+				{
+					"systemvalue": "Security and Surveillance",
+					"idvalue": "784990000000181185",
+					"isclosed": "false",
+					"uservalue": "Security and Surveillance"
+				},
+				{
+					"systemvalue": "Sports and Physical Recreation",
+					"idvalue": "784990000000181187",
+					"isclosed": "false",
+					"uservalue": "Sports and Physical Recreation"
+				},
+				{
+					"systemvalue": "Staffing/Employment Agencies",
+					"idvalue": "784990000000181189",
+					"isclosed": "false",
+					"uservalue": "Staffing/Employment Agencies"
+				},
+				{
+					"systemvalue": "Social Services",
+					"idvalue": "784990000000181191",
+					"isclosed": "false",
+					"uservalue": "Social Services"
+				},
+				{
+					"systemvalue": "Sports Leisure & Lifestyle",
+					"idvalue": "784990000000181193",
+					"isclosed": "false",
+					"uservalue": "Sports Leisure & Lifestyle"
+				},
+				{
+					"systemvalue": "Semiconductor",
+					"idvalue": "784990000000181195",
+					"isclosed": "false",
+					"uservalue": "Semiconductor"
+				},
+				{
+					"systemvalue": "Services - Corporate B2B",
+					"idvalue": "784990000000181197",
+					"isclosed": "false",
+					"uservalue": "Services - Corporate B2B"
+				},
+				{
+					"systemvalue": "Travel",
+					"idvalue": "784990000000181199",
+					"isclosed": "false",
+					"uservalue": "Travel"
+				},
+				{
+					"systemvalue": "Training",
+					"idvalue": "784990000000181201",
+					"isclosed": "false",
+					"uservalue": "Training"
+				},
+				{
+					"systemvalue": "Transportation",
+					"idvalue": "784990000000181203",
+					"isclosed": "false",
+					"uservalue": "Transportation"
+				},
+				{
+					"systemvalue": "Telecommunications",
+					"idvalue": "784990000000181205",
+					"isclosed": "false",
+					"uservalue": "Telecommunications"
+				},
+				{
+					"systemvalue": "Trade and Services",
+					"idvalue": "784990000000181207",
+					"isclosed": "false",
+					"uservalue": "Trade and Services"
+				},
+				{
+					"systemvalue": "Travel and Tourism",
+					"idvalue": "784990000000181209",
+					"isclosed": "false",
+					"uservalue": "Travel and Tourism"
+				},
+				{
+					"systemvalue": "Textiles/Garments/Accessories",
+					"idvalue": "784990000000181211",
+					"isclosed": "false",
+					"uservalue": "Textiles/Garments/Accessories"
+				},
+				{
+					"systemvalue": "Tyres",
+					"idvalue": "784990000000181213",
+					"isclosed": "false",
+					"uservalue": "Tyres"
+				},
+				{
+					"systemvalue": "Utilities",
+					"idvalue": "784990000000181215",
+					"isclosed": "false",
+					"uservalue": "Utilities"
+				},
+				{
+					"systemvalue": "Wireless",
+					"idvalue": "784990000000181217",
+					"isclosed": "false",
+					"uservalue": "Wireless"
+				},
+				{
+					"systemvalue": "Wood / Fibre / Paper",
+					"idvalue": "784990000000181219",
+					"isclosed": "false",
+					"uservalue": "Wood / Fibre / Paper"
+				},
+				{
+					"systemvalue": "Waste Management",
+					"idvalue": "784990000000181221",
+					"isclosed": "false",
+					"uservalue": "Waste Management"
+				},
+				{
+					"systemvalue": "Wholesale Trade/Import-Export",
+					"idvalue": "784990000000181223",
+					"isclosed": "false",
+					"uservalue": "Wholesale Trade/Import-Export"
+				}
+			],
+			"displaylabel": "Industry",
+			"decimalLength": "2",
+			"defaultvalue": "Technology",
+			"showtype": "7",
+			"uitype": "2",
+			"label": "Industry",
+			"type": "Picklist",
+			"colname": "INDUSTRY",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063508"
+		},
+		"UPPER_SALARY": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"displaylabel": "Salary",
+			"decimalLength": "2",
+			"defaultvalue": "1000",
+			"showtype": "7",
+			"uitype": "1",
+			"label": "Salary",
+			"type": "Text",
+			"colname": "UPPER_SALARY",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063526"
+		},
+		"JO_DESIGNATION": {
+			"val": [
+				"None",
+				"Developer",
+				"Product Manager",
+				"Product Lead",
+				"Technical Manager",
+				"Web Designer"
+			],
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"picklistmap": [
+				{
+					"systemvalue": "-None-",
+					"idvalue": "784990000000063886",
+					"isclosed": "false",
+					"uservalue": "None"
+				},
+				{
+					"systemvalue": "Developer",
+					"idvalue": "784990000000063884",
+					"isclosed": "false",
+					"uservalue": "Developer"
+				},
+				{
+					"systemvalue": "Product Manager",
+					"idvalue": "784990000000063888",
+					"isclosed": "false",
+					"uservalue": "Product Manager"
+				},
+				{
+					"systemvalue": "Product Lead",
+					"idvalue": "784990000000063890",
+					"isclosed": "false",
+					"uservalue": "Product Lead"
+				},
+				{
+					"systemvalue": "Technical Manager",
+					"idvalue": "784990000000063892",
+					"isclosed": "false",
+					"uservalue": "Technical Manager"
+				},
+				{
+					"systemvalue": "Web Designer",
+					"idvalue": "784990000000063894",
+					"isclosed": "false",
+					"uservalue": "Web Designer"
+				}
+			],
+			"displaylabel": "Title",
+			"decimalLength": "2",
+			"defaultvalue": "Developer",
+			"showtype": "7",
+			"uitype": "2",
+			"label": "Designation",
+			"type": "Picklist",
+			"colname": "JO_DESIGNATION",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063480"
+		},
+		"POTENTIALTYPE": {
+			"val": [
+				"None",
+				{
+					"default": "true",
+					"content": "Full time"
+				},
+				"Part time",
+				"Temporary",
+				"Contract",
+				"Any",
+				"Permanent",
+				"Training",
+				"Volunteer",
+				"Seasonal",
+				"Freelance"
+			],
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"picklistmap": [
+				{
+					"systemvalue": "-None-",
+					"idvalue": "784990000000063850",
+					"isclosed": "false",
+					"uservalue": "None"
+				},
+				{
+					"systemvalue": "Full time",
+					"idvalue": "784990000000063848",
+					"isclosed": "false",
+					"uservalue": "Full time"
+				},
+				{
+					"systemvalue": "Part time",
+					"idvalue": "784990000000063852",
+					"isclosed": "false",
+					"uservalue": "Part time"
+				},
+				{
+					"systemvalue": "Temporary",
+					"idvalue": "784990000000063854",
+					"isclosed": "false",
+					"uservalue": "Temporary"
+				},
+				{
+					"systemvalue": "Contract",
+					"idvalue": "784990000000063856",
+					"isclosed": "false",
+					"uservalue": "Contract"
+				},
+				{
+					"systemvalue": "Any",
+					"idvalue": "784990000000181227",
+					"isclosed": "false",
+					"uservalue": "Any"
+				},
+				{
+					"systemvalue": "Permanent",
+					"idvalue": "784990000000063858",
+					"isclosed": "false",
+					"uservalue": "Permanent"
+				},
+				{
+					"systemvalue": "Training",
+					"idvalue": "784990000000181229",
+					"isclosed": "false",
+					"uservalue": "Training"
+				},
+				{
+					"systemvalue": "Volunteer",
+					"idvalue": "784990000000181231",
+					"isclosed": "false",
+					"uservalue": "Volunteer"
+				},
+				{
+					"systemvalue": "Seasonal",
+					"idvalue": "784990000000181233",
+					"isclosed": "false",
+					"uservalue": "Seasonal"
+				},
+				{
+					"systemvalue": "Freelance",
+					"idvalue": "784990000000181235",
+					"isclosed": "false",
+					"uservalue": "Freelance"
+				}
+			],
+			"displaylabel": "Job Type",
+			"decimalLength": "2",
+			"defaultvalue": "Full time",
+			"showtype": "7",
+			"uitype": "2",
+			"label": "Job Type",
+			"type": "Picklist",
+			"colname": "POTENTIALTYPE",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063470"
+		},
+		"ZIPCODE": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "30",
+			"displaylabel": "Postal Code",
+			"decimalLength": "2",
+			"defaultvalue": "",
+			"showtype": "7",
+			"uitype": "1",
+			"label": "Zip Code",
+			"type": "Text",
+			"colname": "ZIPCODE",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000169001"
+		},
+		"SKILLSET": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "6000",
+			"displaylabel": "Required Skills",
+			"decimalLength": "2",
+			"defaultvalue": [
+				{
+					"lastUsed": "2024",
+					"modified_time": "2024-08-28T16:35:34+07:00",
+					"level": 80,
+					"module": "Leads",
+					"name": "Dev",
+					"modified_by": "Cuong Nguyen",
+					"entityId": "784990000000500799",
+					"id": "784990000000500804",
+					"source": "2",
+					"exp": "2"
+				}
+			],
+			"showtype": "7",
+			"uitype": "600",
+			"label": "Required Skills",
+			"type": "Medium Text",
+			"tooltipcontent": "zr.job.skills.info",
+			"colname": "SKILLSET",
+			"readonly": "false",
+			"isQcreate": "true",
+			"isSystemMandate": "false",
+			"tooltiptype": "1",
+			"isEncField": "false",
+			"isReferred": "0",
+			"crm_lead_details_value": "Dev",
+			"istabular": "false",
+			"fieldid": "784990000000439005"
+		},
+		"ISREMOTE": {
+			"isterms": "false",
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "10",
+			"displaylabel": "Remote Job",
+			"decimalLength": "2",
+			"defaultvalue": "false",
+			"showtype": "7",
+			"uitype": "301",
+			"label": "Remote Job",
+			"type": "Boolean",
+			"colname": "ISREMOTE",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000310007"
+		},
+		"STATE": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"displaylabel": "Province",
+			"decimalLength": "2",
+			"defaultvalue": "",
+			"showtype": "7",
+			"uitype": "1",
+			"label": "State",
+			"type": "Text",
+			"colname": "STATE",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063504"
+		},
+		"NUMSENT": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "7",
+			"displaylabel": "Number of Positions",
+			"decimalLength": "2",
+			"defaultvalue": "2",
+			"showtype": "7",
+			"uitype": "32",
+			"label": "Number of Positions",
+			"type": "Integer",
+			"colname": "NUMSENT",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063510"
+		},
+		"SMOWNERID": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"displaylabel": "Hiring Manager",
+			"decimalLength": "2",
+			"defaultvalue": "Cuong Nguyen",
+			"showtype": "7",
+			"uitype": "8",
+			"label": "Hiring Manager",
+			"defaultid": "784990000000500518",
+			"type": "Lookup",
+			"colname": "SMOWNERID",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063468"
+		},
+		"CLOSINGDATE": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "50",
+			"displaylabel": "Target Date",
+			"decimalLength": "2",
+			"defaultvalue": "Sat Aug 31 2024 00:00:00",
+			"showtype": "7",
+			"uitype": "24",
+			"label": "Target Date",
+			"type": "Date",
+			"colname": "CLOSINGDATE",
+			"readonly": "false",
+			"isQcreate": "true",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063494"
+		},
+		"STATUS": {
+			"val": [
+				{
+					"default": "true",
+					"content": "In-progress"
+				},
+				"Waiting for approval",
+				"On-Hold",
+				"Filled",
+				"Cancelled",
+				"Declined",
+				"Inactive"
+			],
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"picklistmap": [
+				{
+					"systemvalue": "In-progress",
+					"idvalue": "784990000000063896",
+					"isclosed": "false",
+					"uservalue": "In-progress"
+				},
+				{
+					"systemvalue": "Waiting for approval",
+					"idvalue": "784990000000063900",
+					"isclosed": "false",
+					"uservalue": "Waiting for approval"
+				},
+				{
+					"systemvalue": "On-Hold",
+					"idvalue": "784990000000063902",
+					"isclosed": "false",
+					"uservalue": "On-Hold"
+				},
+				{
+					"systemvalue": "Filled",
+					"idvalue": "784990000000063904",
+					"isclosed": "true",
+					"uservalue": "Filled"
+				},
+				{
+					"systemvalue": "Cancelled",
+					"idvalue": "784990000000063906",
+					"isclosed": "true",
+					"uservalue": "Cancelled"
+				},
+				{
+					"systemvalue": "Declined",
+					"idvalue": "784990000000063908",
+					"isclosed": "true",
+					"uservalue": "Declined"
+				},
+				{
+					"systemvalue": "Inactive",
+					"idvalue": "784990000000082003",
+					"isclosed": "true",
+					"uservalue": "Inactive"
+				}
+			],
+			"displaylabel": "Job Opening Status",
+			"decimalLength": "2",
+			"defaultvalue": "In-progress",
+			"showtype": "7",
+			"uitype": "2",
+			"label": "Job Opening Status",
+			"type": "Picklist",
+			"colname": "STATUS",
+			"readonly": "true",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063490"
+		},
+		"COUNTRY": {
+			"val": [
+				"None",
+				"France, Metropolitan",
+				"Grenada",
+				"Georgia",
+				"French Guiana",
+				"Gabon",
+				"United Kingdom",
+				"Falkland Islands",
+				"Fiji",
+				"Federated States of Micronesia",
+				"Finland",
+				"France",
+				"Faroe Islands",
+				"Guyana",
+				"Guinea-Bissau",
+				"Samoa",
+				"Guinea",
+				"Gambia",
+				"Greenland",
+				"Gibraltar",
+				"Ghana",
+				"Guam",
+				"Guatemala",
+				"S. Georgia and S. Sandwich Islands",
+				"Greece",
+				"Equatorial Guinea",
+				"Wallis and Futuna",
+				"Guadeloupe",
+				"Virgin Islands (U.S.)",
+				"Algeria",
+				"Virgin Islands (British)",
+				"Vanuatu",
+				"Viet Nam",
+				"Ecuador",
+				"Germany",
+				"Uzbekistan",
+				"Uruguay",
+				"Denmark",
+				"Djibouti",
+				"Venezuela",
+				"Dominica",
+				"Saint Vincent and the Grenadines",
+				"Dominican Republic",
+				"Vatican City State (Holy See)",
+				"Uganda",
+				"United States",
+				"Western Sahara",
+				"Egypt",
+				"Tanzania",
+				"Estonia",
+				"Trinidad and Tobago",
+				"Taiwan",
+				"Tuvalu",
+				"Ukraine",
+				"Ethiopia",
+				"Spain",
+				"Eritrea",
+				"Tonga",
+				"Tunisia",
+				"Turkmenistan",
+				"Caribbean Nations",
+				"Timor-Leste",
+				"Canada",
+				"Turkey",
+				"Belize",
+				"East Timor",
+				"Togo",
+				"Botswana",
+				"French Southern Territories",
+				"Bouvet Island",
+				"Belarus",
+				"Chad",
+				"Tokelau",
+				"Bahamas",
+				"Tajikistan",
+				"Brazil",
+				"Thailand",
+				"Bhutan",
+				"Brunei Darussalam",
+				"Bolivia",
+				"Benin",
+				"Turks and Caicos Islands",
+				"Bermuda",
+				"Burkina Faso",
+				"El Salvador",
+				"Bulgaria",
+				"Bahrain",
+				"Sao Tome and Principe",
+				"Burundi",
+				"Syria",
+				"Barbados",
+				"Swaziland",
+				"Bangladesh",
+				"Belgium",
+				"Sierra Leone",
+				"Slovak Republic",
+				"Senegal",
+				"San Marino",
+				"Somalia",
+				"Suriname",
+				"Czech Republic",
+				"Sudan",
+				"Cyprus",
+				"Seychelles",
+				"Christmas Island",
+				"Sweden",
+				"Saint Helena",
+				"Cape Verde",
+				"Singapore",
+				"Cuba",
+				"Svalbard and Jan Mayen",
+				"Slovenia",
+				"Costa Rica",
+				"Colombia",
+				"Cameroon",
+				"China",
+				"Cook Islands",
+				"Saudi Arabia",
+				"Chile",
+				"Solomon Islands",
+				"Cote D'Ivoire (Ivory Coast)",
+				"Congo",
+				"Switzerland",
+				"Russian Federation",
+				"Central African Republic",
+				"Rwanda",
+				"Cocos (Keeling) Islands",
+				"Democratic Republic of the Congo",
+				"Romania",
+				"Reunion",
+				"Azerbaijan",
+				"Bosnia and Herzegovina",
+				"Austria",
+				"American Samoa",
+				"Argentina",
+				"Antarctica",
+				"Aland Islands",
+				"Aruba",
+				"Qatar",
+				"Australia",
+				"Albania",
+				"Anguilla",
+				"Angola",
+				"Paraguay",
+				"Armenia",
+				"Netherlands Antilles",
+				"Portugal",
+				"Andorra",
+				"Palau",
+				"Antigua and Barbuda",
+				"United Arab Emirates",
+				"Puerto Rico",
+				"Afghanistan",
+				"Palestinian Territory",
+				"Niue",
+				"Nauru",
+				"Nepal",
+				"Norway",
+				"New Zealand",
+				"Sultanate of Oman",
+				"Peru",
+				"French Polynesia",
+				"Papua New Guinea",
+				"Panama",
+				"Poland",
+				"Saint Pierre and Miquelon",
+				"Pitcairn",
+				"Philippines",
+				"Pakistan",
+				"Lesotho",
+				"Liberia",
+				"Latvia",
+				"Luxembourg",
+				"Lithuania",
+				"Libya",
+				"Monaco",
+				"Moldova",
+				"Morocco",
+				"Madagascar",
+				"Marshall Islands",
+				"Macedonia",
+				"Mali",
+				"Mongolia",
+				"Myanmar",
+				"Northern Mariana Islands",
+				"Macao",
+				"Mauritania",
+				"Martinique",
+				"Malta",
+				"Montserrat",
+				"Maldives",
+				"Mauritius",
+				"Mexico",
+				"Malawi",
+				"Mozambique",
+				"Malaysia",
+				"Namibia",
+				"New Caledonia",
+				"Niger",
+				"Norfolk Island",
+				"Nigeria",
+				"Nicaragua",
+				"Netherlands",
+				"Japan",
+				"Jordan",
+				"Jamaica",
+				"Kiribati",
+				"Cambodia",
+				"Kyrgyzstan",
+				"Kenya",
+				"Kuwait",
+				"Cayman Islands",
+				"Kazakhstan",
+				"Korea (North)",
+				"Korea",
+				"Comoros",
+				"Saint Kitts and Nevis",
+				"Liechtenstein",
+				"Sri Lanka",
+				"Laos",
+				"Saint Lucia",
+				"Lebanon",
+				"Croatia",
+				"Haiti",
+				"Hungary",
+				"Hong Kong",
+				"South Africa",
+				"Honduras",
+				"Heard Island and McDonald Islands",
+				"Zimbabwe",
+				"Indonesia",
+				"Ireland",
+				"Zambia",
+				"Iraq",
+				"Iran",
+				"Yemen",
+				"Iceland",
+				"Italy",
+				"Israel",
+				"India",
+				"British Indian Ocean Territory",
+				"Yugoslavia",
+				"Mayotte",
+				"Serbia",
+				"South Sudan",
+				"Montenegro"
+			],
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "120",
+			"picklistmap": [
+				{
+					"systemvalue": "-None-",
+					"idvalue": "784990000000118001",
+					"isclosed": "false",
+					"uservalue": "None"
+				},
+				{
+					"systemvalue": "FX",
+					"idvalue": "784990000000118003",
+					"isclosed": "false",
+					"uservalue": "France, Metropolitan"
+				},
+				{
+					"systemvalue": "GD",
+					"idvalue": "784990000000118005",
+					"isclosed": "false",
+					"uservalue": "Grenada"
+				},
+				{
+					"systemvalue": "GE",
+					"idvalue": "784990000000118007",
+					"isclosed": "false",
+					"uservalue": "Georgia"
+				},
+				{
+					"systemvalue": "GF",
+					"idvalue": "784990000000118009",
+					"isclosed": "false",
+					"uservalue": "French Guiana"
+				},
+				{
+					"systemvalue": "GA",
+					"idvalue": "784990000000118011",
+					"isclosed": "false",
+					"uservalue": "Gabon"
+				},
+				{
+					"systemvalue": "GB",
+					"idvalue": "784990000000118013",
+					"isclosed": "false",
+					"uservalue": "United Kingdom"
+				},
+				{
+					"systemvalue": "FK",
+					"idvalue": "784990000000118015",
+					"isclosed": "false",
+					"uservalue": "Falkland Islands"
+				},
+				{
+					"systemvalue": "FJ",
+					"idvalue": "784990000000118017",
+					"isclosed": "false",
+					"uservalue": "Fiji"
+				},
+				{
+					"systemvalue": "FM",
+					"idvalue": "784990000000118019",
+					"isclosed": "false",
+					"uservalue": "Federated States of Micronesia"
+				},
+				{
+					"systemvalue": "FI",
+					"idvalue": "784990000000118021",
+					"isclosed": "false",
+					"uservalue": "Finland"
+				},
+				{
+					"systemvalue": "FR",
+					"idvalue": "784990000000118023",
+					"isclosed": "false",
+					"uservalue": "France"
+				},
+				{
+					"systemvalue": "FO",
+					"idvalue": "784990000000118025",
+					"isclosed": "false",
+					"uservalue": "Faroe Islands"
+				},
+				{
+					"systemvalue": "GY",
+					"idvalue": "784990000000118027",
+					"isclosed": "false",
+					"uservalue": "Guyana"
+				},
+				{
+					"systemvalue": "GW",
+					"idvalue": "784990000000118029",
+					"isclosed": "false",
+					"uservalue": "Guinea-Bissau"
+				},
+				{
+					"systemvalue": "WS",
+					"idvalue": "784990000000118031",
+					"isclosed": "false",
+					"uservalue": "Samoa"
+				},
+				{
+					"systemvalue": "GN",
+					"idvalue": "784990000000118033",
+					"isclosed": "false",
+					"uservalue": "Guinea"
+				},
+				{
+					"systemvalue": "GM",
+					"idvalue": "784990000000118035",
+					"isclosed": "false",
+					"uservalue": "Gambia"
+				},
+				{
+					"systemvalue": "GL",
+					"idvalue": "784990000000118037",
+					"isclosed": "false",
+					"uservalue": "Greenland"
+				},
+				{
+					"systemvalue": "GI",
+					"idvalue": "784990000000118039",
+					"isclosed": "false",
+					"uservalue": "Gibraltar"
+				},
+				{
+					"systemvalue": "GH",
+					"idvalue": "784990000000118041",
+					"isclosed": "false",
+					"uservalue": "Ghana"
+				},
+				{
+					"systemvalue": "GU",
+					"idvalue": "784990000000118043",
+					"isclosed": "false",
+					"uservalue": "Guam"
+				},
+				{
+					"systemvalue": "GT",
+					"idvalue": "784990000000118045",
+					"isclosed": "false",
+					"uservalue": "Guatemala"
+				},
+				{
+					"systemvalue": "GS",
+					"idvalue": "784990000000118047",
+					"isclosed": "false",
+					"uservalue": "S. Georgia and S. Sandwich Islands"
+				},
+				{
+					"systemvalue": "GR",
+					"idvalue": "784990000000118049",
+					"isclosed": "false",
+					"uservalue": "Greece"
+				},
+				{
+					"systemvalue": "GQ",
+					"idvalue": "784990000000118051",
+					"isclosed": "false",
+					"uservalue": "Equatorial Guinea"
+				},
+				{
+					"systemvalue": "WF",
+					"idvalue": "784990000000118053",
+					"isclosed": "false",
+					"uservalue": "Wallis and Futuna"
+				},
+				{
+					"systemvalue": "GP",
+					"idvalue": "784990000000118055",
+					"isclosed": "false",
+					"uservalue": "Guadeloupe"
+				},
+				{
+					"systemvalue": "VI",
+					"idvalue": "784990000000118057",
+					"isclosed": "false",
+					"uservalue": "Virgin Islands (U.S.)"
+				},
+				{
+					"systemvalue": "DZ",
+					"idvalue": "784990000000118059",
+					"isclosed": "false",
+					"uservalue": "Algeria"
+				},
+				{
+					"systemvalue": "VG",
+					"idvalue": "784990000000118061",
+					"isclosed": "false",
+					"uservalue": "Virgin Islands (British)"
+				},
+				{
+					"systemvalue": "VU",
+					"idvalue": "784990000000118063",
+					"isclosed": "false",
+					"uservalue": "Vanuatu"
+				},
+				{
+					"systemvalue": "VN",
+					"idvalue": "784990000000118065",
+					"isclosed": "false",
+					"uservalue": "Viet Nam"
+				},
+				{
+					"systemvalue": "EC",
+					"idvalue": "784990000000118067",
+					"isclosed": "false",
+					"uservalue": "Ecuador"
+				},
+				{
+					"systemvalue": "DE",
+					"idvalue": "784990000000118069",
+					"isclosed": "false",
+					"uservalue": "Germany"
+				},
+				{
+					"systemvalue": "UZ",
+					"idvalue": "784990000000118071",
+					"isclosed": "false",
+					"uservalue": "Uzbekistan"
+				},
+				{
+					"systemvalue": "UY",
+					"idvalue": "784990000000118073",
+					"isclosed": "false",
+					"uservalue": "Uruguay"
+				},
+				{
+					"systemvalue": "DK",
+					"idvalue": "784990000000118075",
+					"isclosed": "false",
+					"uservalue": "Denmark"
+				},
+				{
+					"systemvalue": "DJ",
+					"idvalue": "784990000000118077",
+					"isclosed": "false",
+					"uservalue": "Djibouti"
+				},
+				{
+					"systemvalue": "VE",
+					"idvalue": "784990000000118079",
+					"isclosed": "false",
+					"uservalue": "Venezuela"
+				},
+				{
+					"systemvalue": "DM",
+					"idvalue": "784990000000118081",
+					"isclosed": "false",
+					"uservalue": "Dominica"
+				},
+				{
+					"systemvalue": "VC",
+					"idvalue": "784990000000118083",
+					"isclosed": "false",
+					"uservalue": "Saint Vincent and the Grenadines"
+				},
+				{
+					"systemvalue": "DO",
+					"idvalue": "784990000000118085",
+					"isclosed": "false",
+					"uservalue": "Dominican Republic"
+				},
+				{
+					"systemvalue": "VA",
+					"idvalue": "784990000000118087",
+					"isclosed": "false",
+					"uservalue": "Vatican City State (Holy See)"
+				},
+				{
+					"systemvalue": "UG",
+					"idvalue": "784990000000118089",
+					"isclosed": "false",
+					"uservalue": "Uganda"
+				},
+				{
+					"systemvalue": "US",
+					"idvalue": "784990000000118091",
+					"isclosed": "false",
+					"uservalue": "United States"
+				},
+				{
+					"systemvalue": "EH",
+					"idvalue": "784990000000118093",
+					"isclosed": "false",
+					"uservalue": "Western Sahara"
+				},
+				{
+					"systemvalue": "EG",
+					"idvalue": "784990000000118095",
+					"isclosed": "false",
+					"uservalue": "Egypt"
+				},
+				{
+					"systemvalue": "TZ",
+					"idvalue": "784990000000118097",
+					"isclosed": "false",
+					"uservalue": "Tanzania"
+				},
+				{
+					"systemvalue": "EE",
+					"idvalue": "784990000000118099",
+					"isclosed": "false",
+					"uservalue": "Estonia"
+				},
+				{
+					"systemvalue": "TT",
+					"idvalue": "784990000000118101",
+					"isclosed": "false",
+					"uservalue": "Trinidad and Tobago"
+				},
+				{
+					"systemvalue": "TW",
+					"idvalue": "784990000000118103",
+					"isclosed": "false",
+					"uservalue": "Taiwan"
+				},
+				{
+					"systemvalue": "TV",
+					"idvalue": "784990000000118105",
+					"isclosed": "false",
+					"uservalue": "Tuvalu"
+				},
+				{
+					"systemvalue": "UA",
+					"idvalue": "784990000000118107",
+					"isclosed": "false",
+					"uservalue": "Ukraine"
+				},
+				{
+					"systemvalue": "ET",
+					"idvalue": "784990000000118109",
+					"isclosed": "false",
+					"uservalue": "Ethiopia"
+				},
+				{
+					"systemvalue": "ES",
+					"idvalue": "784990000000118111",
+					"isclosed": "false",
+					"uservalue": "Spain"
+				},
+				{
+					"systemvalue": "ER",
+					"idvalue": "784990000000118113",
+					"isclosed": "false",
+					"uservalue": "Eritrea"
+				},
+				{
+					"systemvalue": "TO",
+					"idvalue": "784990000000118115",
+					"isclosed": "false",
+					"uservalue": "Tonga"
+				},
+				{
+					"systemvalue": "TN",
+					"idvalue": "784990000000118117",
+					"isclosed": "false",
+					"uservalue": "Tunisia"
+				},
+				{
+					"systemvalue": "TM",
+					"idvalue": "784990000000118119",
+					"isclosed": "false",
+					"uservalue": "Turkmenistan"
+				},
+				{
+					"systemvalue": "CB",
+					"idvalue": "784990000000118121",
+					"isclosed": "false",
+					"uservalue": "Caribbean Nations"
+				},
+				{
+					"systemvalue": "TL",
+					"idvalue": "784990000000118123",
+					"isclosed": "false",
+					"uservalue": "Timor-Leste"
+				},
+				{
+					"systemvalue": "CA",
+					"idvalue": "784990000000118125",
+					"isclosed": "false",
+					"uservalue": "Canada"
+				},
+				{
+					"systemvalue": "TR",
+					"idvalue": "784990000000118127",
+					"isclosed": "false",
+					"uservalue": "Turkey"
+				},
+				{
+					"systemvalue": "BZ",
+					"idvalue": "784990000000118129",
+					"isclosed": "false",
+					"uservalue": "Belize"
+				},
+				{
+					"systemvalue": "TP",
+					"idvalue": "784990000000118131",
+					"isclosed": "false",
+					"uservalue": "East Timor"
+				},
+				{
+					"systemvalue": "TG",
+					"idvalue": "784990000000118133",
+					"isclosed": "false",
+					"uservalue": "Togo"
+				},
+				{
+					"systemvalue": "BW",
+					"idvalue": "784990000000118135",
+					"isclosed": "false",
+					"uservalue": "Botswana"
+				},
+				{
+					"systemvalue": "TF",
+					"idvalue": "784990000000118137",
+					"isclosed": "false",
+					"uservalue": "French Southern Territories"
+				},
+				{
+					"systemvalue": "BV",
+					"idvalue": "784990000000118139",
+					"isclosed": "false",
+					"uservalue": "Bouvet Island"
+				},
+				{
+					"systemvalue": "BY",
+					"idvalue": "784990000000118141",
+					"isclosed": "false",
+					"uservalue": "Belarus"
+				},
+				{
+					"systemvalue": "TD",
+					"idvalue": "784990000000118143",
+					"isclosed": "false",
+					"uservalue": "Chad"
+				},
+				{
+					"systemvalue": "TK",
+					"idvalue": "784990000000118145",
+					"isclosed": "false",
+					"uservalue": "Tokelau"
+				},
+				{
+					"systemvalue": "BS",
+					"idvalue": "784990000000118147",
+					"isclosed": "false",
+					"uservalue": "Bahamas"
+				},
+				{
+					"systemvalue": "TJ",
+					"idvalue": "784990000000118149",
+					"isclosed": "false",
+					"uservalue": "Tajikistan"
+				},
+				{
+					"systemvalue": "BR",
+					"idvalue": "784990000000118151",
+					"isclosed": "false",
+					"uservalue": "Brazil"
+				},
+				{
+					"systemvalue": "TH",
+					"idvalue": "784990000000118153",
+					"isclosed": "false",
+					"uservalue": "Thailand"
+				},
+				{
+					"systemvalue": "BT",
+					"idvalue": "784990000000118155",
+					"isclosed": "false",
+					"uservalue": "Bhutan"
+				},
+				{
+					"systemvalue": "BN",
+					"idvalue": "784990000000118157",
+					"isclosed": "false",
+					"uservalue": "Brunei Darussalam"
+				},
+				{
+					"systemvalue": "BO",
+					"idvalue": "784990000000118159",
+					"isclosed": "false",
+					"uservalue": "Bolivia"
+				},
+				{
+					"systemvalue": "BJ",
+					"idvalue": "784990000000118161",
+					"isclosed": "false",
+					"uservalue": "Benin"
+				},
+				{
+					"systemvalue": "TC",
+					"idvalue": "784990000000118163",
+					"isclosed": "false",
+					"uservalue": "Turks and Caicos Islands"
+				},
+				{
+					"systemvalue": "BM",
+					"idvalue": "784990000000118165",
+					"isclosed": "false",
+					"uservalue": "Bermuda"
+				},
+				{
+					"systemvalue": "BF",
+					"idvalue": "784990000000118167",
+					"isclosed": "false",
+					"uservalue": "Burkina Faso"
+				},
+				{
+					"systemvalue": "SV",
+					"idvalue": "784990000000118169",
+					"isclosed": "false",
+					"uservalue": "El Salvador"
+				},
+				{
+					"systemvalue": "BG",
+					"idvalue": "784990000000118171",
+					"isclosed": "false",
+					"uservalue": "Bulgaria"
+				},
+				{
+					"systemvalue": "BH",
+					"idvalue": "784990000000118173",
+					"isclosed": "false",
+					"uservalue": "Bahrain"
+				},
+				{
+					"systemvalue": "ST",
+					"idvalue": "784990000000118175",
+					"isclosed": "false",
+					"uservalue": "Sao Tome and Principe"
+				},
+				{
+					"systemvalue": "BI",
+					"idvalue": "784990000000118177",
+					"isclosed": "false",
+					"uservalue": "Burundi"
+				},
+				{
+					"systemvalue": "SY",
+					"idvalue": "784990000000118179",
+					"isclosed": "false",
+					"uservalue": "Syria"
+				},
+				{
+					"systemvalue": "BB",
+					"idvalue": "784990000000118181",
+					"isclosed": "false",
+					"uservalue": "Barbados"
+				},
+				{
+					"systemvalue": "SZ",
+					"idvalue": "784990000000118183",
+					"isclosed": "false",
+					"uservalue": "Swaziland"
+				},
+				{
+					"systemvalue": "BD",
+					"idvalue": "784990000000118185",
+					"isclosed": "false",
+					"uservalue": "Bangladesh"
+				},
+				{
+					"systemvalue": "BE",
+					"idvalue": "784990000000118187",
+					"isclosed": "false",
+					"uservalue": "Belgium"
+				},
+				{
+					"systemvalue": "SL",
+					"idvalue": "784990000000118189",
+					"isclosed": "false",
+					"uservalue": "Sierra Leone"
+				},
+				{
+					"systemvalue": "SK",
+					"idvalue": "784990000000118191",
+					"isclosed": "false",
+					"uservalue": "Slovak Republic"
+				},
+				{
+					"systemvalue": "SN",
+					"idvalue": "784990000000118193",
+					"isclosed": "false",
+					"uservalue": "Senegal"
+				},
+				{
+					"systemvalue": "SM",
+					"idvalue": "784990000000118195",
+					"isclosed": "false",
+					"uservalue": "San Marino"
+				},
+				{
+					"systemvalue": "SO",
+					"idvalue": "784990000000118197",
+					"isclosed": "false",
+					"uservalue": "Somalia"
+				},
+				{
+					"systemvalue": "SR",
+					"idvalue": "784990000000118199",
+					"isclosed": "false",
+					"uservalue": "Suriname"
+				},
+				{
+					"systemvalue": "CZ",
+					"idvalue": "784990000000118201",
+					"isclosed": "false",
+					"uservalue": "Czech Republic"
+				},
+				{
+					"systemvalue": "SD",
+					"idvalue": "784990000000118203",
+					"isclosed": "false",
+					"uservalue": "Sudan"
+				},
+				{
+					"systemvalue": "CY",
+					"idvalue": "784990000000118205",
+					"isclosed": "false",
+					"uservalue": "Cyprus"
+				},
+				{
+					"systemvalue": "SC",
+					"idvalue": "784990000000118207",
+					"isclosed": "false",
+					"uservalue": "Seychelles"
+				},
+				{
+					"systemvalue": "CX",
+					"idvalue": "784990000000118209",
+					"isclosed": "false",
+					"uservalue": "Christmas Island"
+				},
+				{
+					"systemvalue": "SE",
+					"idvalue": "784990000000118211",
+					"isclosed": "false",
+					"uservalue": "Sweden"
+				},
+				{
+					"systemvalue": "SH",
+					"idvalue": "784990000000118213",
+					"isclosed": "false",
+					"uservalue": "Saint Helena"
+				},
+				{
+					"systemvalue": "CV",
+					"idvalue": "784990000000118215",
+					"isclosed": "false",
+					"uservalue": "Cape Verde"
+				},
+				{
+					"systemvalue": "SG",
+					"idvalue": "784990000000118217",
+					"isclosed": "false",
+					"uservalue": "Singapore"
+				},
+				{
+					"systemvalue": "CU",
+					"idvalue": "784990000000118219",
+					"isclosed": "false",
+					"uservalue": "Cuba"
+				},
+				{
+					"systemvalue": "SJ",
+					"idvalue": "784990000000118221",
+					"isclosed": "false",
+					"uservalue": "Svalbard and Jan Mayen"
+				},
+				{
+					"systemvalue": "SI",
+					"idvalue": "784990000000118223",
+					"isclosed": "false",
+					"uservalue": "Slovenia"
+				},
+				{
+					"systemvalue": "CR",
+					"idvalue": "784990000000118227",
+					"isclosed": "false",
+					"uservalue": "Costa Rica"
+				},
+				{
+					"systemvalue": "CO",
+					"idvalue": "784990000000118229",
+					"isclosed": "false",
+					"uservalue": "Colombia"
+				},
+				{
+					"systemvalue": "CM",
+					"idvalue": "784990000000118231",
+					"isclosed": "false",
+					"uservalue": "Cameroon"
+				},
+				{
+					"systemvalue": "CN",
+					"idvalue": "784990000000118233",
+					"isclosed": "false",
+					"uservalue": "China"
+				},
+				{
+					"systemvalue": "CK",
+					"idvalue": "784990000000118235",
+					"isclosed": "false",
+					"uservalue": "Cook Islands"
+				},
+				{
+					"systemvalue": "SA",
+					"idvalue": "784990000000118237",
+					"isclosed": "false",
+					"uservalue": "Saudi Arabia"
+				},
+				{
+					"systemvalue": "CL",
+					"idvalue": "784990000000118239",
+					"isclosed": "false",
+					"uservalue": "Chile"
+				},
+				{
+					"systemvalue": "SB",
+					"idvalue": "784990000000118241",
+					"isclosed": "false",
+					"uservalue": "Solomon Islands"
+				},
+				{
+					"systemvalue": "CI",
+					"idvalue": "784990000000118243",
+					"isclosed": "false",
+					"uservalue": "Cote D'Ivoire (Ivory Coast)"
+				},
+				{
+					"systemvalue": "CG",
+					"idvalue": "784990000000118245",
+					"isclosed": "false",
+					"uservalue": "Congo"
+				},
+				{
+					"systemvalue": "CH",
+					"idvalue": "784990000000118247",
+					"isclosed": "false",
+					"uservalue": "Switzerland"
+				},
+				{
+					"systemvalue": "RU",
+					"idvalue": "784990000000118249",
+					"isclosed": "false",
+					"uservalue": "Russian Federation"
+				},
+				{
+					"systemvalue": "CF",
+					"idvalue": "784990000000118251",
+					"isclosed": "false",
+					"uservalue": "Central African Republic"
+				},
+				{
+					"systemvalue": "RW",
+					"idvalue": "784990000000118253",
+					"isclosed": "false",
+					"uservalue": "Rwanda"
+				},
+				{
+					"systemvalue": "CC",
+					"idvalue": "784990000000118255",
+					"isclosed": "false",
+					"uservalue": "Cocos (Keeling) Islands"
+				},
+				{
+					"systemvalue": "CD",
+					"idvalue": "784990000000118257",
+					"isclosed": "false",
+					"uservalue": "Democratic Republic of the Congo"
+				},
+				{
+					"systemvalue": "RO",
+					"idvalue": "784990000000118259",
+					"isclosed": "false",
+					"uservalue": "Romania"
+				},
+				{
+					"systemvalue": "RE",
+					"idvalue": "784990000000118261",
+					"isclosed": "false",
+					"uservalue": "Reunion"
+				},
+				{
+					"systemvalue": "AZ",
+					"idvalue": "784990000000118263",
+					"isclosed": "false",
+					"uservalue": "Azerbaijan"
+				},
+				{
+					"systemvalue": "BA",
+					"idvalue": "784990000000118265",
+					"isclosed": "false",
+					"uservalue": "Bosnia and Herzegovina"
+				},
+				{
+					"systemvalue": "AT",
+					"idvalue": "784990000000118267",
+					"isclosed": "false",
+					"uservalue": "Austria"
+				},
+				{
+					"systemvalue": "AS",
+					"idvalue": "784990000000118269",
+					"isclosed": "false",
+					"uservalue": "American Samoa"
+				},
+				{
+					"systemvalue": "AR",
+					"idvalue": "784990000000118271",
+					"isclosed": "false",
+					"uservalue": "Argentina"
+				},
+				{
+					"systemvalue": "AQ",
+					"idvalue": "784990000000118273",
+					"isclosed": "false",
+					"uservalue": "Antarctica"
+				},
+				{
+					"systemvalue": "AX",
+					"idvalue": "784990000000118275",
+					"isclosed": "false",
+					"uservalue": "Aland Islands"
+				},
+				{
+					"systemvalue": "AW",
+					"idvalue": "784990000000118277",
+					"isclosed": "false",
+					"uservalue": "Aruba"
+				},
+				{
+					"systemvalue": "QA",
+					"idvalue": "784990000000118279",
+					"isclosed": "false",
+					"uservalue": "Qatar"
+				},
+				{
+					"systemvalue": "AU",
+					"idvalue": "784990000000118281",
+					"isclosed": "false",
+					"uservalue": "Australia"
+				},
+				{
+					"systemvalue": "AL",
+					"idvalue": "784990000000118283",
+					"isclosed": "false",
+					"uservalue": "Albania"
+				},
+				{
+					"systemvalue": "AI",
+					"idvalue": "784990000000118285",
+					"isclosed": "false",
+					"uservalue": "Anguilla"
+				},
+				{
+					"systemvalue": "AO",
+					"idvalue": "784990000000118287",
+					"isclosed": "false",
+					"uservalue": "Angola"
+				},
+				{
+					"systemvalue": "PY",
+					"idvalue": "784990000000118289",
+					"isclosed": "false",
+					"uservalue": "Paraguay"
+				},
+				{
+					"systemvalue": "AM",
+					"idvalue": "784990000000118291",
+					"isclosed": "false",
+					"uservalue": "Armenia"
+				},
+				{
+					"systemvalue": "AN",
+					"idvalue": "784990000000118293",
+					"isclosed": "false",
+					"uservalue": "Netherlands Antilles"
+				},
+				{
+					"systemvalue": "PT",
+					"idvalue": "784990000000118295",
+					"isclosed": "false",
+					"uservalue": "Portugal"
+				},
+				{
+					"systemvalue": "AD",
+					"idvalue": "784990000000118297",
+					"isclosed": "false",
+					"uservalue": "Andorra"
+				},
+				{
+					"systemvalue": "PW",
+					"idvalue": "784990000000118299",
+					"isclosed": "false",
+					"uservalue": "Palau"
+				},
+				{
+					"systemvalue": "AG",
+					"idvalue": "784990000000118301",
+					"isclosed": "false",
+					"uservalue": "Antigua and Barbuda"
+				},
+				{
+					"systemvalue": "AE",
+					"idvalue": "784990000000118303",
+					"isclosed": "false",
+					"uservalue": "United Arab Emirates"
+				},
+				{
+					"systemvalue": "PR",
+					"idvalue": "784990000000118305",
+					"isclosed": "false",
+					"uservalue": "Puerto Rico"
+				},
+				{
+					"systemvalue": "AF",
+					"idvalue": "784990000000118307",
+					"isclosed": "false",
+					"uservalue": "Afghanistan"
+				},
+				{
+					"systemvalue": "PS",
+					"idvalue": "784990000000118309",
+					"isclosed": "false",
+					"uservalue": "Palestinian Territory"
+				},
+				{
+					"systemvalue": "NU",
+					"idvalue": "784990000000118311",
+					"isclosed": "false",
+					"uservalue": "Niue"
+				},
+				{
+					"systemvalue": "NR",
+					"idvalue": "784990000000118313",
+					"isclosed": "false",
+					"uservalue": "Nauru"
+				},
+				{
+					"systemvalue": "NP",
+					"idvalue": "784990000000118315",
+					"isclosed": "false",
+					"uservalue": "Nepal"
+				},
+				{
+					"systemvalue": "NO",
+					"idvalue": "784990000000118317",
+					"isclosed": "false",
+					"uservalue": "Norway"
+				},
+				{
+					"systemvalue": "NZ",
+					"idvalue": "784990000000118319",
+					"isclosed": "false",
+					"uservalue": "New Zealand"
+				},
+				{
+					"systemvalue": "OM",
+					"idvalue": "784990000000118321",
+					"isclosed": "false",
+					"uservalue": "Sultanate of Oman"
+				},
+				{
+					"systemvalue": "PE",
+					"idvalue": "784990000000118323",
+					"isclosed": "false",
+					"uservalue": "Peru"
+				},
+				{
+					"systemvalue": "PF",
+					"idvalue": "784990000000118325",
+					"isclosed": "false",
+					"uservalue": "French Polynesia"
+				},
+				{
+					"systemvalue": "PG",
+					"idvalue": "784990000000118327",
+					"isclosed": "false",
+					"uservalue": "Papua New Guinea"
+				},
+				{
+					"systemvalue": "PA",
+					"idvalue": "784990000000118329",
+					"isclosed": "false",
+					"uservalue": "Panama"
+				},
+				{
+					"systemvalue": "PL",
+					"idvalue": "784990000000118331",
+					"isclosed": "false",
+					"uservalue": "Poland"
+				},
+				{
+					"systemvalue": "PM",
+					"idvalue": "784990000000118333",
+					"isclosed": "false",
+					"uservalue": "Saint Pierre and Miquelon"
+				},
+				{
+					"systemvalue": "PN",
+					"idvalue": "784990000000118335",
+					"isclosed": "false",
+					"uservalue": "Pitcairn"
+				},
+				{
+					"systemvalue": "PH",
+					"idvalue": "784990000000118337",
+					"isclosed": "false",
+					"uservalue": "Philippines"
+				},
+				{
+					"systemvalue": "PK",
+					"idvalue": "784990000000118339",
+					"isclosed": "false",
+					"uservalue": "Pakistan"
+				},
+				{
+					"systemvalue": "LS",
+					"idvalue": "784990000000118341",
+					"isclosed": "false",
+					"uservalue": "Lesotho"
+				},
+				{
+					"systemvalue": "LR",
+					"idvalue": "784990000000118343",
+					"isclosed": "false",
+					"uservalue": "Liberia"
+				},
+				{
+					"systemvalue": "LV",
+					"idvalue": "784990000000118345",
+					"isclosed": "false",
+					"uservalue": "Latvia"
+				},
+				{
+					"systemvalue": "LU",
+					"idvalue": "784990000000118347",
+					"isclosed": "false",
+					"uservalue": "Luxembourg"
+				},
+				{
+					"systemvalue": "LT",
+					"idvalue": "784990000000118349",
+					"isclosed": "false",
+					"uservalue": "Lithuania"
+				},
+				{
+					"systemvalue": "LY",
+					"idvalue": "784990000000118351",
+					"isclosed": "false",
+					"uservalue": "Libya"
+				},
+				{
+					"systemvalue": "MC",
+					"idvalue": "784990000000118353",
+					"isclosed": "false",
+					"uservalue": "Monaco"
+				},
+				{
+					"systemvalue": "MD",
+					"idvalue": "784990000000118355",
+					"isclosed": "false",
+					"uservalue": "Moldova"
+				},
+				{
+					"systemvalue": "MA",
+					"idvalue": "784990000000118357",
+					"isclosed": "false",
+					"uservalue": "Morocco"
+				},
+				{
+					"systemvalue": "MG",
+					"idvalue": "784990000000118359",
+					"isclosed": "false",
+					"uservalue": "Madagascar"
+				},
+				{
+					"systemvalue": "MH",
+					"idvalue": "784990000000118361",
+					"isclosed": "false",
+					"uservalue": "Marshall Islands"
+				},
+				{
+					"systemvalue": "MK",
+					"idvalue": "784990000000118363",
+					"isclosed": "false",
+					"uservalue": "Macedonia"
+				},
+				{
+					"systemvalue": "ML",
+					"idvalue": "784990000000118365",
+					"isclosed": "false",
+					"uservalue": "Mali"
+				},
+				{
+					"systemvalue": "MN",
+					"idvalue": "784990000000118367",
+					"isclosed": "false",
+					"uservalue": "Mongolia"
+				},
+				{
+					"systemvalue": "MM",
+					"idvalue": "784990000000118369",
+					"isclosed": "false",
+					"uservalue": "Myanmar"
+				},
+				{
+					"systemvalue": "MP",
+					"idvalue": "784990000000118371",
+					"isclosed": "false",
+					"uservalue": "Northern Mariana Islands"
+				},
+				{
+					"systemvalue": "MO",
+					"idvalue": "784990000000118373",
+					"isclosed": "false",
+					"uservalue": "Macao"
+				},
+				{
+					"systemvalue": "MR",
+					"idvalue": "784990000000118375",
+					"isclosed": "false",
+					"uservalue": "Mauritania"
+				},
+				{
+					"systemvalue": "MQ",
+					"idvalue": "784990000000118377",
+					"isclosed": "false",
+					"uservalue": "Martinique"
+				},
+				{
+					"systemvalue": "MT",
+					"idvalue": "784990000000118379",
+					"isclosed": "false",
+					"uservalue": "Malta"
+				},
+				{
+					"systemvalue": "MS",
+					"idvalue": "784990000000118381",
+					"isclosed": "false",
+					"uservalue": "Montserrat"
+				},
+				{
+					"systemvalue": "MV",
+					"idvalue": "784990000000118383",
+					"isclosed": "false",
+					"uservalue": "Maldives"
+				},
+				{
+					"systemvalue": "MU",
+					"idvalue": "784990000000118385",
+					"isclosed": "false",
+					"uservalue": "Mauritius"
+				},
+				{
+					"systemvalue": "MX",
+					"idvalue": "784990000000118387",
+					"isclosed": "false",
+					"uservalue": "Mexico"
+				},
+				{
+					"systemvalue": "MW",
+					"idvalue": "784990000000118389",
+					"isclosed": "false",
+					"uservalue": "Malawi"
+				},
+				{
+					"systemvalue": "MZ",
+					"idvalue": "784990000000118391",
+					"isclosed": "false",
+					"uservalue": "Mozambique"
+				},
+				{
+					"systemvalue": "MY",
+					"idvalue": "784990000000118393",
+					"isclosed": "false",
+					"uservalue": "Malaysia"
+				},
+				{
+					"systemvalue": "NA",
+					"idvalue": "784990000000118395",
+					"isclosed": "false",
+					"uservalue": "Namibia"
+				},
+				{
+					"systemvalue": "NC",
+					"idvalue": "784990000000118397",
+					"isclosed": "false",
+					"uservalue": "New Caledonia"
+				},
+				{
+					"systemvalue": "NE",
+					"idvalue": "784990000000118399",
+					"isclosed": "false",
+					"uservalue": "Niger"
+				},
+				{
+					"systemvalue": "NF",
+					"idvalue": "784990000000118401",
+					"isclosed": "false",
+					"uservalue": "Norfolk Island"
+				},
+				{
+					"systemvalue": "NG",
+					"idvalue": "784990000000118403",
+					"isclosed": "false",
+					"uservalue": "Nigeria"
+				},
+				{
+					"systemvalue": "NI",
+					"idvalue": "784990000000118405",
+					"isclosed": "false",
+					"uservalue": "Nicaragua"
+				},
+				{
+					"systemvalue": "NL",
+					"idvalue": "784990000000118407",
+					"isclosed": "false",
+					"uservalue": "Netherlands"
+				},
+				{
+					"systemvalue": "JP",
+					"idvalue": "784990000000118409",
+					"isclosed": "false",
+					"uservalue": "Japan"
+				},
+				{
+					"systemvalue": "JO",
+					"idvalue": "784990000000118411",
+					"isclosed": "false",
+					"uservalue": "Jordan"
+				},
+				{
+					"systemvalue": "JM",
+					"idvalue": "784990000000118413",
+					"isclosed": "false",
+					"uservalue": "Jamaica"
+				},
+				{
+					"systemvalue": "KI",
+					"idvalue": "784990000000118415",
+					"isclosed": "false",
+					"uservalue": "Kiribati"
+				},
+				{
+					"systemvalue": "KH",
+					"idvalue": "784990000000118417",
+					"isclosed": "false",
+					"uservalue": "Cambodia"
+				},
+				{
+					"systemvalue": "KG",
+					"idvalue": "784990000000118419",
+					"isclosed": "false",
+					"uservalue": "Kyrgyzstan"
+				},
+				{
+					"systemvalue": "KE",
+					"idvalue": "784990000000118421",
+					"isclosed": "false",
+					"uservalue": "Kenya"
+				},
+				{
+					"systemvalue": "KW",
+					"idvalue": "784990000000118423",
+					"isclosed": "false",
+					"uservalue": "Kuwait"
+				},
+				{
+					"systemvalue": "KY",
+					"idvalue": "784990000000118425",
+					"isclosed": "false",
+					"uservalue": "Cayman Islands"
+				},
+				{
+					"systemvalue": "KZ",
+					"idvalue": "784990000000118427",
+					"isclosed": "false",
+					"uservalue": "Kazakhstan"
+				},
+				{
+					"systemvalue": "KP",
+					"idvalue": "784990000000118429",
+					"isclosed": "false",
+					"uservalue": "Korea (North)"
+				},
+				{
+					"systemvalue": "KR",
+					"idvalue": "784990000000118431",
+					"isclosed": "false",
+					"uservalue": "Korea"
+				},
+				{
+					"systemvalue": "KM",
+					"idvalue": "784990000000118433",
+					"isclosed": "false",
+					"uservalue": "Comoros"
+				},
+				{
+					"systemvalue": "KN",
+					"idvalue": "784990000000118435",
+					"isclosed": "false",
+					"uservalue": "Saint Kitts and Nevis"
+				},
+				{
+					"systemvalue": "LI",
+					"idvalue": "784990000000118437",
+					"isclosed": "false",
+					"uservalue": "Liechtenstein"
+				},
+				{
+					"systemvalue": "LK",
+					"idvalue": "784990000000118439",
+					"isclosed": "false",
+					"uservalue": "Sri Lanka"
+				},
+				{
+					"systemvalue": "LA",
+					"idvalue": "784990000000118441",
+					"isclosed": "false",
+					"uservalue": "Laos"
+				},
+				{
+					"systemvalue": "LC",
+					"idvalue": "784990000000118443",
+					"isclosed": "false",
+					"uservalue": "Saint Lucia"
+				},
+				{
+					"systemvalue": "LB",
+					"idvalue": "784990000000118445",
+					"isclosed": "false",
+					"uservalue": "Lebanon"
+				},
+				{
+					"systemvalue": "HR",
+					"idvalue": "784990000000118447",
+					"isclosed": "false",
+					"uservalue": "Croatia"
+				},
+				{
+					"systemvalue": "HT",
+					"idvalue": "784990000000118449",
+					"isclosed": "false",
+					"uservalue": "Haiti"
+				},
+				{
+					"systemvalue": "HU",
+					"idvalue": "784990000000118451",
+					"isclosed": "false",
+					"uservalue": "Hungary"
+				},
+				{
+					"systemvalue": "HK",
+					"idvalue": "784990000000118453",
+					"isclosed": "false",
+					"uservalue": "Hong Kong"
+				},
+				{
+					"systemvalue": "ZA",
+					"idvalue": "784990000000118455",
+					"isclosed": "false",
+					"uservalue": "South Africa"
+				},
+				{
+					"systemvalue": "HN",
+					"idvalue": "784990000000118457",
+					"isclosed": "false",
+					"uservalue": "Honduras"
+				},
+				{
+					"systemvalue": "HM",
+					"idvalue": "784990000000118459",
+					"isclosed": "false",
+					"uservalue": "Heard Island and McDonald Islands"
+				},
+				{
+					"systemvalue": "ZW",
+					"idvalue": "784990000000118461",
+					"isclosed": "false",
+					"uservalue": "Zimbabwe"
+				},
+				{
+					"systemvalue": "ID",
+					"idvalue": "784990000000118463",
+					"isclosed": "false",
+					"uservalue": "Indonesia"
+				},
+				{
+					"systemvalue": "IE",
+					"idvalue": "784990000000118465",
+					"isclosed": "false",
+					"uservalue": "Ireland"
+				},
+				{
+					"systemvalue": "ZM",
+					"idvalue": "784990000000118467",
+					"isclosed": "false",
+					"uservalue": "Zambia"
+				},
+				{
+					"systemvalue": "IQ",
+					"idvalue": "784990000000118469",
+					"isclosed": "false",
+					"uservalue": "Iraq"
+				},
+				{
+					"systemvalue": "IR",
+					"idvalue": "784990000000118471",
+					"isclosed": "false",
+					"uservalue": "Iran"
+				},
+				{
+					"systemvalue": "YE",
+					"idvalue": "784990000000118473",
+					"isclosed": "false",
+					"uservalue": "Yemen"
+				},
+				{
+					"systemvalue": "IS",
+					"idvalue": "784990000000118475",
+					"isclosed": "false",
+					"uservalue": "Iceland"
+				},
+				{
+					"systemvalue": "IT",
+					"idvalue": "784990000000118477",
+					"isclosed": "false",
+					"uservalue": "Italy"
+				},
+				{
+					"systemvalue": "IL",
+					"idvalue": "784990000000118479",
+					"isclosed": "false",
+					"uservalue": "Israel"
+				},
+				{
+					"systemvalue": "IN",
+					"idvalue": "784990000000118481",
+					"isclosed": "false",
+					"uservalue": "India"
+				},
+				{
+					"systemvalue": "IO",
+					"idvalue": "784990000000118483",
+					"isclosed": "false",
+					"uservalue": "British Indian Ocean Territory"
+				},
+				{
+					"systemvalue": "YU",
+					"idvalue": "784990000000118485",
+					"isclosed": "false",
+					"uservalue": "Yugoslavia"
+				},
+				{
+					"systemvalue": "YT",
+					"idvalue": "784990000000118487",
+					"isclosed": "false",
+					"uservalue": "Mayotte"
+				},
+				{
+					"systemvalue": "RS",
+					"idvalue": "784990000000121005",
+					"isclosed": "false",
+					"uservalue": "Serbia"
+				},
+				{
+					"systemvalue": "SS",
+					"idvalue": "784990000000340001",
+					"isclosed": "false",
+					"uservalue": "South Sudan"
+				},
+				{
+					"systemvalue": "ME",
+					"idvalue": "784990000000121007",
+					"isclosed": "false",
+					"uservalue": "Montenegro"
+				}
+			],
+			"displaylabel": "Country",
+			"decimalLength": "2",
+			"defaultvalue": "Viet Nam",
+			"showtype": "7",
+			"uitype": "2",
+			"label": "Country",
+			"type": "Picklist",
+			"colname": "COUNTRY",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063506"
+		},
+		"POTENTIALNAME": {
+			"isUniqueField": "false",
+			"mandate": "true",
+			"customfield": "false",
+			"maxlength": "250",
+			"displaylabel": "Posting Title",
+			"decimalLength": "2",
+			"defaultvalue": "IT Manager",
+			"showtype": "7",
+			"uitype": "1",
+			"label": "Potential Name",
+			"type": "Text",
+			"colname": "POTENTIALNAME",
+			"readonly": "false",
+			"isQcreate": "true",
+			"isSystemMandate": "true",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063482"
+		},
+		"DESCRIPTION": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "32000",
+			"enabledNewUI": "true",
+			"displaylabel": "Job Description",
+			"decimalLength": "2",
+			"defaultvalue": "<span id=\"spandesc\"><div>Job desctiption<br /></div></span><br /><span id=\"spanreq\"><h3>Requirements</h3><div>Job requirement<br /></div></span><br /><span id=\"spanben\"><h3>Benefits</h3><div>Benefit<br /></div></span><br />",
+			"showtype": "7",
+			"uitype": "5501",
+			"label": "Job Description",
+			"type": "RichText",
+			"colname": "DESCRIPTION",
+			"readonly": "false",
+			"isQcreate": "true",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063536"
+		},
+		"ACCOUNTID": {
+			"isUniqueField": "false",
+			"mandate": "true",
+			"customfield": "false",
+			"maxlength": "200",
+			"displaylabel": "Department Name",
+			"decimalLength": "2",
+			"defaultvalue": "My department",
+			"showtype": "7",
+			"uitype": "4",
+			"label": "Account Name",
+			"defaultid": "784990000000500549",
+			"type": "Lookup",
+			"colname": "ACCOUNTID",
+			"readonly": "false",
+			"isQcreate": "true",
+			"phone": "null",
+			"isSystemMandate": "true",
+			"lookupmodule": "Accounts",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"email": "null",
+			"fieldid": "784990000000063496"
+		},
+		"DATEOPENED": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "25",
+			"displaylabel": "Date Opened",
+			"decimalLength": "2",
+			"defaultvalue": "Wed Aug 28 2024 00:00:00",
+			"showtype": "7",
+			"uitype": "24",
+			"label": "Date Opened",
+			"type": "Date",
+			"colname": "DATEOPENED",
+			"readonly": "false",
+			"isQcreate": "false",
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063492"
+		},
+		"RECRUITERID": {
+			"isUniqueField": "false",
+			"mandate": "false",
+			"customfield": "false",
+			"maxlength": "100",
+			"displaylabel": "Assigned Recruiter(s)",
+			"decimalLength": "2",
+			"defaultvalue": "Cuong Nguyen",
+			"showtype": "7",
+			"uitype": "80",
+			"label": "Assigned Recruiter",
+			"defaultid": "784990000000500518",
+			"type": "Lookup",
+			"colname": "RECRUITERID",
+			"readonly": "false",
+			"isQcreate": "true",
+			"arlink": [
+				{
+					"name": "Cuong Nguyen",
+					"id": "784990000000500518"
+				}
+			],
+			"isSystemMandate": "false",
+			"isEncField": "false",
+			"isReferred": "0",
+			"istabular": "false",
+			"fieldid": "784990000000063500"
+		}
+	},
+	"jobTemplateAvailable": "true",
+	"version": 2,
+	"DISPLAY_NAME": "Cuong Nguyen",
+	"buttonPosition": "cbedit",
+	"AllParentFields": [],
+	"changeLayoutPermission": true,
+	"Potentials": {
+		"fieldDependency": "{}",
+		"section": [
+			{
+				"layout": "2",
+				"gentype": "1",
+				"FL": [
+					{
+						"isUniqueField": "false",
+						"mandate": "true",
+						"customfield": "false",
+						"maxlength": "250",
+						"displaylabel": "Posting Title",
+						"decimalLength": "2",
+						"defaultvalue": "IT Manager",
+						"showtype": "7",
+						"uitype": "1",
+						"label": "Potential Name",
+						"type": "Text",
+						"colname": "POTENTIALNAME",
+						"readonly": "false",
+						"isQcreate": "true",
+						"isSystemMandate": "true",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063482"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "true",
+						"customfield": "false",
+						"maxlength": "200",
+						"displaylabel": "Department Name",
+						"decimalLength": "2",
+						"defaultvalue": "My department",
+						"showtype": "7",
+						"uitype": "4",
+						"label": "Account Name",
+						"defaultid": "784990000000500549",
+						"type": "Lookup",
+						"colname": "ACCOUNTID",
+						"readonly": "false",
+						"isQcreate": "true",
+						"phone": "null",
+						"isSystemMandate": "true",
+						"lookupmodule": "Accounts",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"email": "null",
+						"fieldid": "784990000000063496"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "7",
+						"displaylabel": "Number of Positions",
+						"decimalLength": "2",
+						"defaultvalue": "2",
+						"showtype": "7",
+						"uitype": "32",
+						"label": "Number of Positions",
+						"type": "Integer",
+						"colname": "NUMSENT",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063510"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"displaylabel": "Hiring Manager",
+						"decimalLength": "2",
+						"defaultvalue": "Cuong Nguyen",
+						"showtype": "7",
+						"uitype": "8",
+						"label": "Hiring Manager",
+						"defaultid": "784990000000500518",
+						"type": "Lookup",
+						"colname": "SMOWNERID",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063468"
+					},
+					{
+						"val": [
+							"None",
+							"Developer",
+							"Product Manager",
+							"Product Lead",
+							"Technical Manager",
+							"Web Designer"
+						],
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"picklistmap": [
+							{
+								"systemvalue": "-None-",
+								"idvalue": "784990000000063886",
+								"isclosed": "false",
+								"uservalue": "None"
+							},
+							{
+								"systemvalue": "Developer",
+								"idvalue": "784990000000063884",
+								"isclosed": "false",
+								"uservalue": "Developer"
+							},
+							{
+								"systemvalue": "Product Manager",
+								"idvalue": "784990000000063888",
+								"isclosed": "false",
+								"uservalue": "Product Manager"
+							},
+							{
+								"systemvalue": "Product Lead",
+								"idvalue": "784990000000063890",
+								"isclosed": "false",
+								"uservalue": "Product Lead"
+							},
+							{
+								"systemvalue": "Technical Manager",
+								"idvalue": "784990000000063892",
+								"isclosed": "false",
+								"uservalue": "Technical Manager"
+							},
+							{
+								"systemvalue": "Web Designer",
+								"idvalue": "784990000000063894",
+								"isclosed": "false",
+								"uservalue": "Web Designer"
+							}
+						],
+						"displaylabel": "Title",
+						"decimalLength": "2",
+						"defaultvalue": "Developer",
+						"showtype": "7",
+						"uitype": "2",
+						"label": "Designation",
+						"type": "Picklist",
+						"colname": "JO_DESIGNATION",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063480"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "25",
+						"displaylabel": "Date Opened",
+						"decimalLength": "2",
+						"defaultvalue": "Wed Aug 28 2024 00:00:00",
+						"showtype": "7",
+						"uitype": "24",
+						"label": "Date Opened",
+						"type": "Date",
+						"colname": "DATEOPENED",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063492"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "100",
+						"displaylabel": "Assigned Recruiter(s)",
+						"decimalLength": "2",
+						"defaultvalue": "Cuong Nguyen",
+						"showtype": "7",
+						"uitype": "80",
+						"label": "Assigned Recruiter",
+						"defaultid": "784990000000500518",
+						"type": "Lookup",
+						"colname": "RECRUITERID",
+						"readonly": "false",
+						"isQcreate": "true",
+						"arlink": [
+							{
+								"name": "Cuong Nguyen",
+								"id": "784990000000500518"
+							}
+						],
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063500"
+					},
+					{
+						"val": [
+							"None",
+							{
+								"default": "true",
+								"content": "Full time"
+							},
+							"Part time",
+							"Temporary",
+							"Contract",
+							"Any",
+							"Permanent",
+							"Training",
+							"Volunteer",
+							"Seasonal",
+							"Freelance"
+						],
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"picklistmap": [
+							{
+								"systemvalue": "-None-",
+								"idvalue": "784990000000063850",
+								"isclosed": "false",
+								"uservalue": "None"
+							},
+							{
+								"systemvalue": "Full time",
+								"idvalue": "784990000000063848",
+								"isclosed": "false",
+								"uservalue": "Full time"
+							},
+							{
+								"systemvalue": "Part time",
+								"idvalue": "784990000000063852",
+								"isclosed": "false",
+								"uservalue": "Part time"
+							},
+							{
+								"systemvalue": "Temporary",
+								"idvalue": "784990000000063854",
+								"isclosed": "false",
+								"uservalue": "Temporary"
+							},
+							{
+								"systemvalue": "Contract",
+								"idvalue": "784990000000063856",
+								"isclosed": "false",
+								"uservalue": "Contract"
+							},
+							{
+								"systemvalue": "Any",
+								"idvalue": "784990000000181227",
+								"isclosed": "false",
+								"uservalue": "Any"
+							},
+							{
+								"systemvalue": "Permanent",
+								"idvalue": "784990000000063858",
+								"isclosed": "false",
+								"uservalue": "Permanent"
+							},
+							{
+								"systemvalue": "Training",
+								"idvalue": "784990000000181229",
+								"isclosed": "false",
+								"uservalue": "Training"
+							},
+							{
+								"systemvalue": "Volunteer",
+								"idvalue": "784990000000181231",
+								"isclosed": "false",
+								"uservalue": "Volunteer"
+							},
+							{
+								"systemvalue": "Seasonal",
+								"idvalue": "784990000000181233",
+								"isclosed": "false",
+								"uservalue": "Seasonal"
+							},
+							{
+								"systemvalue": "Freelance",
+								"idvalue": "784990000000181235",
+								"isclosed": "false",
+								"uservalue": "Freelance"
+							}
+						],
+						"displaylabel": "Job Type",
+						"decimalLength": "2",
+						"defaultvalue": "Full time",
+						"showtype": "7",
+						"uitype": "2",
+						"label": "Job Type",
+						"type": "Picklist",
+						"colname": "POTENTIALTYPE",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063470"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "50",
+						"displaylabel": "Target Date",
+						"decimalLength": "2",
+						"defaultvalue": "Sat Aug 31 2024 00:00:00",
+						"showtype": "7",
+						"uitype": "24",
+						"label": "Target Date",
+						"type": "Date",
+						"colname": "CLOSINGDATE",
+						"readonly": "false",
+						"isQcreate": "true",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063494"
+					},
+					{
+						"val": [
+							"None",
+							"Fresher",
+							"0-1 year",
+							"1-3 years",
+							"4-5 years",
+							"5+ years"
+						],
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"picklistmap": [
+							{
+								"systemvalue": "-None-",
+								"idvalue": "784990000000063912",
+								"isclosed": "false",
+								"uservalue": "None"
+							},
+							{
+								"systemvalue": "Fresher",
+								"idvalue": "784990000000063910",
+								"isclosed": "false",
+								"uservalue": "Fresher"
+							},
+							{
+								"systemvalue": "0-1 year",
+								"idvalue": "784990000000063914",
+								"isclosed": "false",
+								"uservalue": "0-1 year"
+							},
+							{
+								"systemvalue": "1-3 years",
+								"idvalue": "784990000000063916",
+								"isclosed": "false",
+								"uservalue": "1-3 years"
+							},
+							{
+								"systemvalue": "3-5 years",
+								"idvalue": "784990000000063918",
+								"isclosed": "false",
+								"uservalue": "4-5 years"
+							},
+							{
+								"systemvalue": "5+ years",
+								"idvalue": "784990000000063920",
+								"isclosed": "false",
+								"uservalue": "5+ years"
+							}
+						],
+						"displaylabel": "Work Experience",
+						"decimalLength": "2",
+						"defaultvalue": "Fresher",
+						"showtype": "7",
+						"uitype": "2",
+						"label": "Work Experience",
+						"type": "Picklist",
+						"colname": "WORK_EXP",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063524"
+					},
+					{
+						"val": [
+							{
+								"default": "true",
+								"content": "In-progress"
+							},
+							"Waiting for approval",
+							"On-Hold",
+							"Filled",
+							"Cancelled",
+							"Declined",
+							"Inactive"
+						],
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"picklistmap": [
+							{
+								"systemvalue": "In-progress",
+								"idvalue": "784990000000063896",
+								"isclosed": "false",
+								"uservalue": "In-progress"
+							},
+							{
+								"systemvalue": "Waiting for approval",
+								"idvalue": "784990000000063900",
+								"isclosed": "false",
+								"uservalue": "Waiting for approval"
+							},
+							{
+								"systemvalue": "On-Hold",
+								"idvalue": "784990000000063902",
+								"isclosed": "false",
+								"uservalue": "On-Hold"
+							},
+							{
+								"systemvalue": "Filled",
+								"idvalue": "784990000000063904",
+								"isclosed": "true",
+								"uservalue": "Filled"
+							},
+							{
+								"systemvalue": "Cancelled",
+								"idvalue": "784990000000063906",
+								"isclosed": "true",
+								"uservalue": "Cancelled"
+							},
+							{
+								"systemvalue": "Declined",
+								"idvalue": "784990000000063908",
+								"isclosed": "true",
+								"uservalue": "Declined"
+							},
+							{
+								"systemvalue": "Inactive",
+								"idvalue": "784990000000082003",
+								"isclosed": "true",
+								"uservalue": "Inactive"
+							}
+						],
+						"displaylabel": "Job Opening Status",
+						"decimalLength": "2",
+						"defaultvalue": "In-progress",
+						"showtype": "7",
+						"uitype": "2",
+						"label": "Job Opening Status",
+						"type": "Picklist",
+						"colname": "STATUS",
+						"readonly": "true",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063490"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "6000",
+						"displaylabel": "Required Skills",
+						"decimalLength": "2",
+						"defaultvalue": [
+							{
+								"lastUsed": "2024",
+								"modified_time": "2024-08-28T16:35:34+07:00",
+								"level": 80,
+								"module": "Leads",
+								"name": "Dev",
+								"modified_by": "Cuong Nguyen",
+								"entityId": "784990000000500799",
+								"id": "784990000000500804",
+								"source": "2",
+								"exp": "2"
+							}
+						],
+						"showtype": "7",
+						"uitype": "600",
+						"label": "Required Skills",
+						"type": "Medium Text",
+						"tooltipcontent": "zr.job.skills.info",
+						"colname": "SKILLSET",
+						"readonly": "false",
+						"isQcreate": "true",
+						"isSystemMandate": "false",
+						"tooltiptype": "1",
+						"isEncField": "false",
+						"isReferred": "0",
+						"crm_lead_details_value": "Dev",
+						"istabular": "false",
+						"fieldid": "784990000000439005"
+					},
+					{
+						"val": [
+							"None",
+							"Communications",
+							"Technology",
+							"Government/Military",
+							"Manufacturing",
+							"Financial Services",
+							"IT Services",
+							"Education",
+							"Pharma",
+							"Real Estate",
+							"Consulting",
+							"Health Care",
+							"Administration",
+							"Advertising",
+							"Agriculture",
+							"Architecture & Construction",
+							"Arts & Graphics",
+							"Airline - Aviation",
+							"Accounting",
+							"Automotive",
+							"Banking",
+							"Biotechnology",
+							"Broadcasting",
+							"Business Management",
+							"Charity",
+							"Catering",
+							"Customer Service",
+							"Chemicals",
+							"Construction",
+							"Computer",
+							"Consumer",
+							"Cosmetics",
+							"Design",
+							"Defence",
+							"Electronics",
+							"Engineering",
+							"Energy and Utilities",
+							"Entertainment",
+							"Employment - Recruiting - Staffing",
+							"Environmental",
+							"Exercise - Fitness",
+							"Export/Import",
+							"Fashion",
+							"FMCG/Foods/Beverage",
+							"Fertilizers/Pesticides",
+							"Furniture",
+							"Grocery",
+							"Gas",
+							"Government & Public Sector",
+							"Gems & Jewellery",
+							"Human Resources",
+							"Hospitality",
+							"Hotels and Lodging",
+							"HVAC",
+							"Hardware",
+							"Insurance",
+							"Installation",
+							"Industrial",
+							"Internet Services",
+							"Import - Export",
+							"Legal",
+							"Logistics",
+							"Landscaping",
+							"Leisure and Sport",
+							"Library Science",
+							"Marketing",
+							"Management",
+							"Merchandising",
+							"Medical",
+							"Media",
+							"Metals",
+							"Mining",
+							"Mortgage",
+							"Marine",
+							"Maritime",
+							"Nonprofit Charitable Organizations",
+							"NGO/Social Services",
+							"Newspaper",
+							"Oil & Gas",
+							"Other",
+							"Other/Not Classified",
+							"Polymer / Plastic / Rubber",
+							"Pharma/Biotech/Clinical Research",
+							"Public Sector and Government",
+							"Printing/Packaging/Publishing",
+							"Personal and Household Services",
+							"Property & Real Estate",
+							"Paper",
+							"Pet Store",
+							"Public Relations",
+							"Retail",
+							"Retail & Wholesale",
+							"Recreation",
+							"Real Estate and Property",
+							"Recruitment/Employment Firm",
+							"Real Estate/Property Management",
+							"Restaurant/Food Services",
+							"Rental Services",
+							"Research & Development",
+							"Repair / Maintenance Services",
+							"Sales - Marketing",
+							"Science & Technology",
+							"Security/Law Enforcement",
+							"Shipping/Marine",
+							"Security and Surveillance",
+							"Sports and Physical Recreation",
+							"Staffing/Employment Agencies",
+							"Social Services",
+							"Sports Leisure & Lifestyle",
+							"Semiconductor",
+							"Services - Corporate B2B",
+							"Travel",
+							"Training",
+							"Transportation",
+							"Telecommunications",
+							"Trade and Services",
+							"Travel and Tourism",
+							"Textiles/Garments/Accessories",
+							"Tyres",
+							"Utilities",
+							"Wireless",
+							"Wood / Fibre / Paper",
+							"Waste Management",
+							"Wholesale Trade/Import-Export"
+						],
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"picklistmap": [
+							{
+								"systemvalue": "-None-",
+								"idvalue": "784990000000063860",
+								"isclosed": "false",
+								"uservalue": "None"
+							},
+							{
+								"systemvalue": "Communications",
+								"idvalue": "784990000000063862",
+								"isclosed": "false",
+								"uservalue": "Communications"
+							},
+							{
+								"systemvalue": "Technology",
+								"idvalue": "784990000000063864",
+								"isclosed": "false",
+								"uservalue": "Technology"
+							},
+							{
+								"systemvalue": "Government/Military",
+								"idvalue": "784990000000063866",
+								"isclosed": "false",
+								"uservalue": "Government/Military"
+							},
+							{
+								"systemvalue": "Manufacturing",
+								"idvalue": "784990000000063868",
+								"isclosed": "false",
+								"uservalue": "Manufacturing"
+							},
+							{
+								"systemvalue": "Financial Services",
+								"idvalue": "784990000000063870",
+								"isclosed": "false",
+								"uservalue": "Financial Services"
+							},
+							{
+								"systemvalue": "IT Services",
+								"idvalue": "784990000000063872",
+								"isclosed": "false",
+								"uservalue": "IT Services"
+							},
+							{
+								"systemvalue": "Education",
+								"idvalue": "784990000000063874",
+								"isclosed": "false",
+								"uservalue": "Education"
+							},
+							{
+								"systemvalue": "Pharma",
+								"idvalue": "784990000000063876",
+								"isclosed": "false",
+								"uservalue": "Pharma"
+							},
+							{
+								"systemvalue": "Real Estate",
+								"idvalue": "784990000000063878",
+								"isclosed": "false",
+								"uservalue": "Real Estate"
+							},
+							{
+								"systemvalue": "Consulting",
+								"idvalue": "784990000000063880",
+								"isclosed": "false",
+								"uservalue": "Consulting"
+							},
+							{
+								"systemvalue": "Health Care",
+								"idvalue": "784990000000063882",
+								"isclosed": "false",
+								"uservalue": "Health Care"
+							},
+							{
+								"systemvalue": "Administration",
+								"idvalue": "784990000000181001",
+								"isclosed": "false",
+								"uservalue": "Administration"
+							},
+							{
+								"systemvalue": "Advertising",
+								"idvalue": "784990000000181003",
+								"isclosed": "false",
+								"uservalue": "Advertising"
+							},
+							{
+								"systemvalue": "Agriculture",
+								"idvalue": "784990000000181005",
+								"isclosed": "false",
+								"uservalue": "Agriculture"
+							},
+							{
+								"systemvalue": "Architecture & Construction",
+								"idvalue": "784990000000181007",
+								"isclosed": "false",
+								"uservalue": "Architecture & Construction"
+							},
+							{
+								"systemvalue": "Arts & Graphics",
+								"idvalue": "784990000000181009",
+								"isclosed": "false",
+								"uservalue": "Arts & Graphics"
+							},
+							{
+								"systemvalue": "Airline - Aviation",
+								"idvalue": "784990000000181011",
+								"isclosed": "false",
+								"uservalue": "Airline - Aviation"
+							},
+							{
+								"systemvalue": "Accounting",
+								"idvalue": "784990000000181013",
+								"isclosed": "false",
+								"uservalue": "Accounting"
+							},
+							{
+								"systemvalue": "Automotive",
+								"idvalue": "784990000000181015",
+								"isclosed": "false",
+								"uservalue": "Automotive"
+							},
+							{
+								"systemvalue": "Banking",
+								"idvalue": "784990000000181017",
+								"isclosed": "false",
+								"uservalue": "Banking"
+							},
+							{
+								"systemvalue": "Biotechnology",
+								"idvalue": "784990000000181019",
+								"isclosed": "false",
+								"uservalue": "Biotechnology"
+							},
+							{
+								"systemvalue": "Broadcasting",
+								"idvalue": "784990000000181021",
+								"isclosed": "false",
+								"uservalue": "Broadcasting"
+							},
+							{
+								"systemvalue": "Business Management",
+								"idvalue": "784990000000181023",
+								"isclosed": "false",
+								"uservalue": "Business Management"
+							},
+							{
+								"systemvalue": "Charity",
+								"idvalue": "784990000000181025",
+								"isclosed": "false",
+								"uservalue": "Charity"
+							},
+							{
+								"systemvalue": "Catering",
+								"idvalue": "784990000000181027",
+								"isclosed": "false",
+								"uservalue": "Catering"
+							},
+							{
+								"systemvalue": "Customer Service",
+								"idvalue": "784990000000181029",
+								"isclosed": "false",
+								"uservalue": "Customer Service"
+							},
+							{
+								"systemvalue": "Chemicals",
+								"idvalue": "784990000000181031",
+								"isclosed": "false",
+								"uservalue": "Chemicals"
+							},
+							{
+								"systemvalue": "Construction",
+								"idvalue": "784990000000181033",
+								"isclosed": "false",
+								"uservalue": "Construction"
+							},
+							{
+								"systemvalue": "Computer",
+								"idvalue": "784990000000181035",
+								"isclosed": "false",
+								"uservalue": "Computer"
+							},
+							{
+								"systemvalue": "Consumer",
+								"idvalue": "784990000000181037",
+								"isclosed": "false",
+								"uservalue": "Consumer"
+							},
+							{
+								"systemvalue": "Cosmetics",
+								"idvalue": "784990000000181039",
+								"isclosed": "false",
+								"uservalue": "Cosmetics"
+							},
+							{
+								"systemvalue": "Design",
+								"idvalue": "784990000000181041",
+								"isclosed": "false",
+								"uservalue": "Design"
+							},
+							{
+								"systemvalue": "Defence",
+								"idvalue": "784990000000181043",
+								"isclosed": "false",
+								"uservalue": "Defence"
+							},
+							{
+								"systemvalue": "Electronics",
+								"idvalue": "784990000000181045",
+								"isclosed": "false",
+								"uservalue": "Electronics"
+							},
+							{
+								"systemvalue": "Engineering",
+								"idvalue": "784990000000181047",
+								"isclosed": "false",
+								"uservalue": "Engineering"
+							},
+							{
+								"systemvalue": "Energy and Utilities",
+								"idvalue": "784990000000181049",
+								"isclosed": "false",
+								"uservalue": "Energy and Utilities"
+							},
+							{
+								"systemvalue": "Entertainment",
+								"idvalue": "784990000000181051",
+								"isclosed": "false",
+								"uservalue": "Entertainment"
+							},
+							{
+								"systemvalue": "Employment - Recruiting - Staffing",
+								"idvalue": "784990000000181053",
+								"isclosed": "false",
+								"uservalue": "Employment - Recruiting - Staffing"
+							},
+							{
+								"systemvalue": "Environmental",
+								"idvalue": "784990000000181055",
+								"isclosed": "false",
+								"uservalue": "Environmental"
+							},
+							{
+								"systemvalue": "Exercise - Fitness",
+								"idvalue": "784990000000181057",
+								"isclosed": "false",
+								"uservalue": "Exercise - Fitness"
+							},
+							{
+								"systemvalue": "Export/Import",
+								"idvalue": "784990000000181059",
+								"isclosed": "false",
+								"uservalue": "Export/Import"
+							},
+							{
+								"systemvalue": "Fashion",
+								"idvalue": "784990000000181061",
+								"isclosed": "false",
+								"uservalue": "Fashion"
+							},
+							{
+								"systemvalue": "FMCG/Foods/Beverage",
+								"idvalue": "784990000000181063",
+								"isclosed": "false",
+								"uservalue": "FMCG/Foods/Beverage"
+							},
+							{
+								"systemvalue": "Fertilizers/Pesticides",
+								"idvalue": "784990000000181065",
+								"isclosed": "false",
+								"uservalue": "Fertilizers/Pesticides"
+							},
+							{
+								"systemvalue": "Furniture",
+								"idvalue": "784990000000181067",
+								"isclosed": "false",
+								"uservalue": "Furniture"
+							},
+							{
+								"systemvalue": "Grocery",
+								"idvalue": "784990000000181069",
+								"isclosed": "false",
+								"uservalue": "Grocery"
+							},
+							{
+								"systemvalue": "Gas",
+								"idvalue": "784990000000181071",
+								"isclosed": "false",
+								"uservalue": "Gas"
+							},
+							{
+								"systemvalue": "Government & Public Sector",
+								"idvalue": "784990000000181073",
+								"isclosed": "false",
+								"uservalue": "Government & Public Sector"
+							},
+							{
+								"systemvalue": "Gems & Jewellery",
+								"idvalue": "784990000000181075",
+								"isclosed": "false",
+								"uservalue": "Gems & Jewellery"
+							},
+							{
+								"systemvalue": "Human Resources",
+								"idvalue": "784990000000181077",
+								"isclosed": "false",
+								"uservalue": "Human Resources"
+							},
+							{
+								"systemvalue": "Hospitality",
+								"idvalue": "784990000000181079",
+								"isclosed": "false",
+								"uservalue": "Hospitality"
+							},
+							{
+								"systemvalue": "Hotels and Lodging",
+								"idvalue": "784990000000181081",
+								"isclosed": "false",
+								"uservalue": "Hotels and Lodging"
+							},
+							{
+								"systemvalue": "HVAC",
+								"idvalue": "784990000000181083",
+								"isclosed": "false",
+								"uservalue": "HVAC"
+							},
+							{
+								"systemvalue": "Hardware",
+								"idvalue": "784990000000181085",
+								"isclosed": "false",
+								"uservalue": "Hardware"
+							},
+							{
+								"systemvalue": "Insurance",
+								"idvalue": "784990000000181087",
+								"isclosed": "false",
+								"uservalue": "Insurance"
+							},
+							{
+								"systemvalue": "Installation",
+								"idvalue": "784990000000181089",
+								"isclosed": "false",
+								"uservalue": "Installation"
+							},
+							{
+								"systemvalue": "Industrial",
+								"idvalue": "784990000000181091",
+								"isclosed": "false",
+								"uservalue": "Industrial"
+							},
+							{
+								"systemvalue": "Internet Services",
+								"idvalue": "784990000000181093",
+								"isclosed": "false",
+								"uservalue": "Internet Services"
+							},
+							{
+								"systemvalue": "Import - Export",
+								"idvalue": "784990000000181095",
+								"isclosed": "false",
+								"uservalue": "Import - Export"
+							},
+							{
+								"systemvalue": "Legal",
+								"idvalue": "784990000000181097",
+								"isclosed": "false",
+								"uservalue": "Legal"
+							},
+							{
+								"systemvalue": "Logistics",
+								"idvalue": "784990000000181099",
+								"isclosed": "false",
+								"uservalue": "Logistics"
+							},
+							{
+								"systemvalue": "Landscaping",
+								"idvalue": "784990000000181101",
+								"isclosed": "false",
+								"uservalue": "Landscaping"
+							},
+							{
+								"systemvalue": "Leisure and Sport",
+								"idvalue": "784990000000181103",
+								"isclosed": "false",
+								"uservalue": "Leisure and Sport"
+							},
+							{
+								"systemvalue": "Library Science",
+								"idvalue": "784990000000181105",
+								"isclosed": "false",
+								"uservalue": "Library Science"
+							},
+							{
+								"systemvalue": "Marketing",
+								"idvalue": "784990000000181107",
+								"isclosed": "false",
+								"uservalue": "Marketing"
+							},
+							{
+								"systemvalue": "Management",
+								"idvalue": "784990000000181109",
+								"isclosed": "false",
+								"uservalue": "Management"
+							},
+							{
+								"systemvalue": "Merchandising",
+								"idvalue": "784990000000181111",
+								"isclosed": "false",
+								"uservalue": "Merchandising"
+							},
+							{
+								"systemvalue": "Medical",
+								"idvalue": "784990000000181113",
+								"isclosed": "false",
+								"uservalue": "Medical"
+							},
+							{
+								"systemvalue": "Media",
+								"idvalue": "784990000000181115",
+								"isclosed": "false",
+								"uservalue": "Media"
+							},
+							{
+								"systemvalue": "Metals",
+								"idvalue": "784990000000181117",
+								"isclosed": "false",
+								"uservalue": "Metals"
+							},
+							{
+								"systemvalue": "Mining",
+								"idvalue": "784990000000181119",
+								"isclosed": "false",
+								"uservalue": "Mining"
+							},
+							{
+								"systemvalue": "Mortgage",
+								"idvalue": "784990000000181121",
+								"isclosed": "false",
+								"uservalue": "Mortgage"
+							},
+							{
+								"systemvalue": "Marine",
+								"idvalue": "784990000000181123",
+								"isclosed": "false",
+								"uservalue": "Marine"
+							},
+							{
+								"systemvalue": "Maritime",
+								"idvalue": "784990000000181125",
+								"isclosed": "false",
+								"uservalue": "Maritime"
+							},
+							{
+								"systemvalue": "Nonprofit Charitable Organizations",
+								"idvalue": "784990000000181127",
+								"isclosed": "false",
+								"uservalue": "Nonprofit Charitable Organizations"
+							},
+							{
+								"systemvalue": "NGO/Social Services",
+								"idvalue": "784990000000181129",
+								"isclosed": "false",
+								"uservalue": "NGO/Social Services"
+							},
+							{
+								"systemvalue": "Newspaper",
+								"idvalue": "784990000000181131",
+								"isclosed": "false",
+								"uservalue": "Newspaper"
+							},
+							{
+								"systemvalue": "Oil & Gas",
+								"idvalue": "784990000000181133",
+								"isclosed": "false",
+								"uservalue": "Oil & Gas"
+							},
+							{
+								"systemvalue": "Other",
+								"idvalue": "784990000000181135",
+								"isclosed": "false",
+								"uservalue": "Other"
+							},
+							{
+								"systemvalue": "Other/Not Classified",
+								"idvalue": "784990000000181137",
+								"isclosed": "false",
+								"uservalue": "Other/Not Classified"
+							},
+							{
+								"systemvalue": "Polymer / Plastic / Rubber",
+								"idvalue": "784990000000181139",
+								"isclosed": "false",
+								"uservalue": "Polymer / Plastic / Rubber"
+							},
+							{
+								"systemvalue": "Pharma/Biotech/Clinical Research",
+								"idvalue": "784990000000181141",
+								"isclosed": "false",
+								"uservalue": "Pharma/Biotech/Clinical Research"
+							},
+							{
+								"systemvalue": "Public Sector and Government",
+								"idvalue": "784990000000181143",
+								"isclosed": "false",
+								"uservalue": "Public Sector and Government"
+							},
+							{
+								"systemvalue": "Printing/Packaging/Publishing",
+								"idvalue": "784990000000181145",
+								"isclosed": "false",
+								"uservalue": "Printing/Packaging/Publishing"
+							},
+							{
+								"systemvalue": "Personal and Household Services",
+								"idvalue": "784990000000181147",
+								"isclosed": "false",
+								"uservalue": "Personal and Household Services"
+							},
+							{
+								"systemvalue": "Property & Real Estate",
+								"idvalue": "784990000000181149",
+								"isclosed": "false",
+								"uservalue": "Property & Real Estate"
+							},
+							{
+								"systemvalue": "Paper",
+								"idvalue": "784990000000181151",
+								"isclosed": "false",
+								"uservalue": "Paper"
+							},
+							{
+								"systemvalue": "Pet Store",
+								"idvalue": "784990000000181153",
+								"isclosed": "false",
+								"uservalue": "Pet Store"
+							},
+							{
+								"systemvalue": "Public Relations",
+								"idvalue": "784990000000181155",
+								"isclosed": "false",
+								"uservalue": "Public Relations"
+							},
+							{
+								"systemvalue": "Retail",
+								"idvalue": "784990000000181157",
+								"isclosed": "false",
+								"uservalue": "Retail"
+							},
+							{
+								"systemvalue": "Retail & Wholesale",
+								"idvalue": "784990000000181159",
+								"isclosed": "false",
+								"uservalue": "Retail & Wholesale"
+							},
+							{
+								"systemvalue": "Recreation",
+								"idvalue": "784990000000181161",
+								"isclosed": "false",
+								"uservalue": "Recreation"
+							},
+							{
+								"systemvalue": "Real Estate and Property",
+								"idvalue": "784990000000181163",
+								"isclosed": "false",
+								"uservalue": "Real Estate and Property"
+							},
+							{
+								"systemvalue": "Recruitment/Employment Firm",
+								"idvalue": "784990000000181165",
+								"isclosed": "false",
+								"uservalue": "Recruitment/Employment Firm"
+							},
+							{
+								"systemvalue": "Real Estate/Property Management",
+								"idvalue": "784990000000181167",
+								"isclosed": "false",
+								"uservalue": "Real Estate/Property Management"
+							},
+							{
+								"systemvalue": "Restaurant/Food Services",
+								"idvalue": "784990000000181169",
+								"isclosed": "false",
+								"uservalue": "Restaurant/Food Services"
+							},
+							{
+								"systemvalue": "Rental Services",
+								"idvalue": "784990000000181171",
+								"isclosed": "false",
+								"uservalue": "Rental Services"
+							},
+							{
+								"systemvalue": "Research & Development",
+								"idvalue": "784990000000181173",
+								"isclosed": "false",
+								"uservalue": "Research & Development"
+							},
+							{
+								"systemvalue": "Repair / Maintenance Services",
+								"idvalue": "784990000000181175",
+								"isclosed": "false",
+								"uservalue": "Repair / Maintenance Services"
+							},
+							{
+								"systemvalue": "Sales - Marketing",
+								"idvalue": "784990000000181177",
+								"isclosed": "false",
+								"uservalue": "Sales - Marketing"
+							},
+							{
+								"systemvalue": "Science & Technology",
+								"idvalue": "784990000000181179",
+								"isclosed": "false",
+								"uservalue": "Science & Technology"
+							},
+							{
+								"systemvalue": "Security/Law Enforcement",
+								"idvalue": "784990000000181181",
+								"isclosed": "false",
+								"uservalue": "Security/Law Enforcement"
+							},
+							{
+								"systemvalue": "Shipping/Marine",
+								"idvalue": "784990000000181183",
+								"isclosed": "false",
+								"uservalue": "Shipping/Marine"
+							},
+							{
+								"systemvalue": "Security and Surveillance",
+								"idvalue": "784990000000181185",
+								"isclosed": "false",
+								"uservalue": "Security and Surveillance"
+							},
+							{
+								"systemvalue": "Sports and Physical Recreation",
+								"idvalue": "784990000000181187",
+								"isclosed": "false",
+								"uservalue": "Sports and Physical Recreation"
+							},
+							{
+								"systemvalue": "Staffing/Employment Agencies",
+								"idvalue": "784990000000181189",
+								"isclosed": "false",
+								"uservalue": "Staffing/Employment Agencies"
+							},
+							{
+								"systemvalue": "Social Services",
+								"idvalue": "784990000000181191",
+								"isclosed": "false",
+								"uservalue": "Social Services"
+							},
+							{
+								"systemvalue": "Sports Leisure & Lifestyle",
+								"idvalue": "784990000000181193",
+								"isclosed": "false",
+								"uservalue": "Sports Leisure & Lifestyle"
+							},
+							{
+								"systemvalue": "Semiconductor",
+								"idvalue": "784990000000181195",
+								"isclosed": "false",
+								"uservalue": "Semiconductor"
+							},
+							{
+								"systemvalue": "Services - Corporate B2B",
+								"idvalue": "784990000000181197",
+								"isclosed": "false",
+								"uservalue": "Services - Corporate B2B"
+							},
+							{
+								"systemvalue": "Travel",
+								"idvalue": "784990000000181199",
+								"isclosed": "false",
+								"uservalue": "Travel"
+							},
+							{
+								"systemvalue": "Training",
+								"idvalue": "784990000000181201",
+								"isclosed": "false",
+								"uservalue": "Training"
+							},
+							{
+								"systemvalue": "Transportation",
+								"idvalue": "784990000000181203",
+								"isclosed": "false",
+								"uservalue": "Transportation"
+							},
+							{
+								"systemvalue": "Telecommunications",
+								"idvalue": "784990000000181205",
+								"isclosed": "false",
+								"uservalue": "Telecommunications"
+							},
+							{
+								"systemvalue": "Trade and Services",
+								"idvalue": "784990000000181207",
+								"isclosed": "false",
+								"uservalue": "Trade and Services"
+							},
+							{
+								"systemvalue": "Travel and Tourism",
+								"idvalue": "784990000000181209",
+								"isclosed": "false",
+								"uservalue": "Travel and Tourism"
+							},
+							{
+								"systemvalue": "Textiles/Garments/Accessories",
+								"idvalue": "784990000000181211",
+								"isclosed": "false",
+								"uservalue": "Textiles/Garments/Accessories"
+							},
+							{
+								"systemvalue": "Tyres",
+								"idvalue": "784990000000181213",
+								"isclosed": "false",
+								"uservalue": "Tyres"
+							},
+							{
+								"systemvalue": "Utilities",
+								"idvalue": "784990000000181215",
+								"isclosed": "false",
+								"uservalue": "Utilities"
+							},
+							{
+								"systemvalue": "Wireless",
+								"idvalue": "784990000000181217",
+								"isclosed": "false",
+								"uservalue": "Wireless"
+							},
+							{
+								"systemvalue": "Wood / Fibre / Paper",
+								"idvalue": "784990000000181219",
+								"isclosed": "false",
+								"uservalue": "Wood / Fibre / Paper"
+							},
+							{
+								"systemvalue": "Waste Management",
+								"idvalue": "784990000000181221",
+								"isclosed": "false",
+								"uservalue": "Waste Management"
+							},
+							{
+								"systemvalue": "Wholesale Trade/Import-Export",
+								"idvalue": "784990000000181223",
+								"isclosed": "false",
+								"uservalue": "Wholesale Trade/Import-Export"
+							}
+						],
+						"displaylabel": "Industry",
+						"decimalLength": "2",
+						"defaultvalue": "Technology",
+						"showtype": "7",
+						"uitype": "2",
+						"label": "Industry",
+						"type": "Picklist",
+						"colname": "INDUSTRY",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063508"
+					},
+					"",
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"displaylabel": "Salary",
+						"decimalLength": "2",
+						"defaultvalue": "1000",
+						"showtype": "7",
+						"uitype": "1",
+						"label": "Salary",
+						"type": "Text",
+						"colname": "UPPER_SALARY",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063526"
+					}
+				],
+				"displaylabel": "Job Opening Information",
+				"name": "Potential Information",
+				"sectionid": "1"
+			},
+			{
+				"layout": "2",
+				"gentype": "1",
+				"FL": [
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"displaylabel": "City",
+						"decimalLength": "2",
+						"defaultvalue": "Hà Nội",
+						"showtype": "7",
+						"uitype": "1",
+						"label": "City",
+						"type": "Text",
+						"colname": "LOCATION",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063502"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"displaylabel": "Province",
+						"decimalLength": "2",
+						"defaultvalue": "",
+						"showtype": "7",
+						"uitype": "1",
+						"label": "State",
+						"type": "Text",
+						"colname": "STATE",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063504"
+					},
+					{
+						"val": [
+							"None",
+							"France, Metropolitan",
+							"Grenada",
+							"Georgia",
+							"French Guiana",
+							"Gabon",
+							"United Kingdom",
+							"Falkland Islands",
+							"Fiji",
+							"Federated States of Micronesia",
+							"Finland",
+							"France",
+							"Faroe Islands",
+							"Guyana",
+							"Guinea-Bissau",
+							"Samoa",
+							"Guinea",
+							"Gambia",
+							"Greenland",
+							"Gibraltar",
+							"Ghana",
+							"Guam",
+							"Guatemala",
+							"S. Georgia and S. Sandwich Islands",
+							"Greece",
+							"Equatorial Guinea",
+							"Wallis and Futuna",
+							"Guadeloupe",
+							"Virgin Islands (U.S.)",
+							"Algeria",
+							"Virgin Islands (British)",
+							"Vanuatu",
+							"Viet Nam",
+							"Ecuador",
+							"Germany",
+							"Uzbekistan",
+							"Uruguay",
+							"Denmark",
+							"Djibouti",
+							"Venezuela",
+							"Dominica",
+							"Saint Vincent and the Grenadines",
+							"Dominican Republic",
+							"Vatican City State (Holy See)",
+							"Uganda",
+							"United States",
+							"Western Sahara",
+							"Egypt",
+							"Tanzania",
+							"Estonia",
+							"Trinidad and Tobago",
+							"Taiwan",
+							"Tuvalu",
+							"Ukraine",
+							"Ethiopia",
+							"Spain",
+							"Eritrea",
+							"Tonga",
+							"Tunisia",
+							"Turkmenistan",
+							"Caribbean Nations",
+							"Timor-Leste",
+							"Canada",
+							"Turkey",
+							"Belize",
+							"East Timor",
+							"Togo",
+							"Botswana",
+							"French Southern Territories",
+							"Bouvet Island",
+							"Belarus",
+							"Chad",
+							"Tokelau",
+							"Bahamas",
+							"Tajikistan",
+							"Brazil",
+							"Thailand",
+							"Bhutan",
+							"Brunei Darussalam",
+							"Bolivia",
+							"Benin",
+							"Turks and Caicos Islands",
+							"Bermuda",
+							"Burkina Faso",
+							"El Salvador",
+							"Bulgaria",
+							"Bahrain",
+							"Sao Tome and Principe",
+							"Burundi",
+							"Syria",
+							"Barbados",
+							"Swaziland",
+							"Bangladesh",
+							"Belgium",
+							"Sierra Leone",
+							"Slovak Republic",
+							"Senegal",
+							"San Marino",
+							"Somalia",
+							"Suriname",
+							"Czech Republic",
+							"Sudan",
+							"Cyprus",
+							"Seychelles",
+							"Christmas Island",
+							"Sweden",
+							"Saint Helena",
+							"Cape Verde",
+							"Singapore",
+							"Cuba",
+							"Svalbard and Jan Mayen",
+							"Slovenia",
+							"Costa Rica",
+							"Colombia",
+							"Cameroon",
+							"China",
+							"Cook Islands",
+							"Saudi Arabia",
+							"Chile",
+							"Solomon Islands",
+							"Cote D'Ivoire (Ivory Coast)",
+							"Congo",
+							"Switzerland",
+							"Russian Federation",
+							"Central African Republic",
+							"Rwanda",
+							"Cocos (Keeling) Islands",
+							"Democratic Republic of the Congo",
+							"Romania",
+							"Reunion",
+							"Azerbaijan",
+							"Bosnia and Herzegovina",
+							"Austria",
+							"American Samoa",
+							"Argentina",
+							"Antarctica",
+							"Aland Islands",
+							"Aruba",
+							"Qatar",
+							"Australia",
+							"Albania",
+							"Anguilla",
+							"Angola",
+							"Paraguay",
+							"Armenia",
+							"Netherlands Antilles",
+							"Portugal",
+							"Andorra",
+							"Palau",
+							"Antigua and Barbuda",
+							"United Arab Emirates",
+							"Puerto Rico",
+							"Afghanistan",
+							"Palestinian Territory",
+							"Niue",
+							"Nauru",
+							"Nepal",
+							"Norway",
+							"New Zealand",
+							"Sultanate of Oman",
+							"Peru",
+							"French Polynesia",
+							"Papua New Guinea",
+							"Panama",
+							"Poland",
+							"Saint Pierre and Miquelon",
+							"Pitcairn",
+							"Philippines",
+							"Pakistan",
+							"Lesotho",
+							"Liberia",
+							"Latvia",
+							"Luxembourg",
+							"Lithuania",
+							"Libya",
+							"Monaco",
+							"Moldova",
+							"Morocco",
+							"Madagascar",
+							"Marshall Islands",
+							"Macedonia",
+							"Mali",
+							"Mongolia",
+							"Myanmar",
+							"Northern Mariana Islands",
+							"Macao",
+							"Mauritania",
+							"Martinique",
+							"Malta",
+							"Montserrat",
+							"Maldives",
+							"Mauritius",
+							"Mexico",
+							"Malawi",
+							"Mozambique",
+							"Malaysia",
+							"Namibia",
+							"New Caledonia",
+							"Niger",
+							"Norfolk Island",
+							"Nigeria",
+							"Nicaragua",
+							"Netherlands",
+							"Japan",
+							"Jordan",
+							"Jamaica",
+							"Kiribati",
+							"Cambodia",
+							"Kyrgyzstan",
+							"Kenya",
+							"Kuwait",
+							"Cayman Islands",
+							"Kazakhstan",
+							"Korea (North)",
+							"Korea",
+							"Comoros",
+							"Saint Kitts and Nevis",
+							"Liechtenstein",
+							"Sri Lanka",
+							"Laos",
+							"Saint Lucia",
+							"Lebanon",
+							"Croatia",
+							"Haiti",
+							"Hungary",
+							"Hong Kong",
+							"South Africa",
+							"Honduras",
+							"Heard Island and McDonald Islands",
+							"Zimbabwe",
+							"Indonesia",
+							"Ireland",
+							"Zambia",
+							"Iraq",
+							"Iran",
+							"Yemen",
+							"Iceland",
+							"Italy",
+							"Israel",
+							"India",
+							"British Indian Ocean Territory",
+							"Yugoslavia",
+							"Mayotte",
+							"Serbia",
+							"South Sudan",
+							"Montenegro"
+						],
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "120",
+						"picklistmap": [
+							{
+								"systemvalue": "-None-",
+								"idvalue": "784990000000118001",
+								"isclosed": "false",
+								"uservalue": "None"
+							},
+							{
+								"systemvalue": "FX",
+								"idvalue": "784990000000118003",
+								"isclosed": "false",
+								"uservalue": "France, Metropolitan"
+							},
+							{
+								"systemvalue": "GD",
+								"idvalue": "784990000000118005",
+								"isclosed": "false",
+								"uservalue": "Grenada"
+							},
+							{
+								"systemvalue": "GE",
+								"idvalue": "784990000000118007",
+								"isclosed": "false",
+								"uservalue": "Georgia"
+							},
+							{
+								"systemvalue": "GF",
+								"idvalue": "784990000000118009",
+								"isclosed": "false",
+								"uservalue": "French Guiana"
+							},
+							{
+								"systemvalue": "GA",
+								"idvalue": "784990000000118011",
+								"isclosed": "false",
+								"uservalue": "Gabon"
+							},
+							{
+								"systemvalue": "GB",
+								"idvalue": "784990000000118013",
+								"isclosed": "false",
+								"uservalue": "United Kingdom"
+							},
+							{
+								"systemvalue": "FK",
+								"idvalue": "784990000000118015",
+								"isclosed": "false",
+								"uservalue": "Falkland Islands"
+							},
+							{
+								"systemvalue": "FJ",
+								"idvalue": "784990000000118017",
+								"isclosed": "false",
+								"uservalue": "Fiji"
+							},
+							{
+								"systemvalue": "FM",
+								"idvalue": "784990000000118019",
+								"isclosed": "false",
+								"uservalue": "Federated States of Micronesia"
+							},
+							{
+								"systemvalue": "FI",
+								"idvalue": "784990000000118021",
+								"isclosed": "false",
+								"uservalue": "Finland"
+							},
+							{
+								"systemvalue": "FR",
+								"idvalue": "784990000000118023",
+								"isclosed": "false",
+								"uservalue": "France"
+							},
+							{
+								"systemvalue": "FO",
+								"idvalue": "784990000000118025",
+								"isclosed": "false",
+								"uservalue": "Faroe Islands"
+							},
+							{
+								"systemvalue": "GY",
+								"idvalue": "784990000000118027",
+								"isclosed": "false",
+								"uservalue": "Guyana"
+							},
+							{
+								"systemvalue": "GW",
+								"idvalue": "784990000000118029",
+								"isclosed": "false",
+								"uservalue": "Guinea-Bissau"
+							},
+							{
+								"systemvalue": "WS",
+								"idvalue": "784990000000118031",
+								"isclosed": "false",
+								"uservalue": "Samoa"
+							},
+							{
+								"systemvalue": "GN",
+								"idvalue": "784990000000118033",
+								"isclosed": "false",
+								"uservalue": "Guinea"
+							},
+							{
+								"systemvalue": "GM",
+								"idvalue": "784990000000118035",
+								"isclosed": "false",
+								"uservalue": "Gambia"
+							},
+							{
+								"systemvalue": "GL",
+								"idvalue": "784990000000118037",
+								"isclosed": "false",
+								"uservalue": "Greenland"
+							},
+							{
+								"systemvalue": "GI",
+								"idvalue": "784990000000118039",
+								"isclosed": "false",
+								"uservalue": "Gibraltar"
+							},
+							{
+								"systemvalue": "GH",
+								"idvalue": "784990000000118041",
+								"isclosed": "false",
+								"uservalue": "Ghana"
+							},
+							{
+								"systemvalue": "GU",
+								"idvalue": "784990000000118043",
+								"isclosed": "false",
+								"uservalue": "Guam"
+							},
+							{
+								"systemvalue": "GT",
+								"idvalue": "784990000000118045",
+								"isclosed": "false",
+								"uservalue": "Guatemala"
+							},
+							{
+								"systemvalue": "GS",
+								"idvalue": "784990000000118047",
+								"isclosed": "false",
+								"uservalue": "S. Georgia and S. Sandwich Islands"
+							},
+							{
+								"systemvalue": "GR",
+								"idvalue": "784990000000118049",
+								"isclosed": "false",
+								"uservalue": "Greece"
+							},
+							{
+								"systemvalue": "GQ",
+								"idvalue": "784990000000118051",
+								"isclosed": "false",
+								"uservalue": "Equatorial Guinea"
+							},
+							{
+								"systemvalue": "WF",
+								"idvalue": "784990000000118053",
+								"isclosed": "false",
+								"uservalue": "Wallis and Futuna"
+							},
+							{
+								"systemvalue": "GP",
+								"idvalue": "784990000000118055",
+								"isclosed": "false",
+								"uservalue": "Guadeloupe"
+							},
+							{
+								"systemvalue": "VI",
+								"idvalue": "784990000000118057",
+								"isclosed": "false",
+								"uservalue": "Virgin Islands (U.S.)"
+							},
+							{
+								"systemvalue": "DZ",
+								"idvalue": "784990000000118059",
+								"isclosed": "false",
+								"uservalue": "Algeria"
+							},
+							{
+								"systemvalue": "VG",
+								"idvalue": "784990000000118061",
+								"isclosed": "false",
+								"uservalue": "Virgin Islands (British)"
+							},
+							{
+								"systemvalue": "VU",
+								"idvalue": "784990000000118063",
+								"isclosed": "false",
+								"uservalue": "Vanuatu"
+							},
+							{
+								"systemvalue": "VN",
+								"idvalue": "784990000000118065",
+								"isclosed": "false",
+								"uservalue": "Viet Nam"
+							},
+							{
+								"systemvalue": "EC",
+								"idvalue": "784990000000118067",
+								"isclosed": "false",
+								"uservalue": "Ecuador"
+							},
+							{
+								"systemvalue": "DE",
+								"idvalue": "784990000000118069",
+								"isclosed": "false",
+								"uservalue": "Germany"
+							},
+							{
+								"systemvalue": "UZ",
+								"idvalue": "784990000000118071",
+								"isclosed": "false",
+								"uservalue": "Uzbekistan"
+							},
+							{
+								"systemvalue": "UY",
+								"idvalue": "784990000000118073",
+								"isclosed": "false",
+								"uservalue": "Uruguay"
+							},
+							{
+								"systemvalue": "DK",
+								"idvalue": "784990000000118075",
+								"isclosed": "false",
+								"uservalue": "Denmark"
+							},
+							{
+								"systemvalue": "DJ",
+								"idvalue": "784990000000118077",
+								"isclosed": "false",
+								"uservalue": "Djibouti"
+							},
+							{
+								"systemvalue": "VE",
+								"idvalue": "784990000000118079",
+								"isclosed": "false",
+								"uservalue": "Venezuela"
+							},
+							{
+								"systemvalue": "DM",
+								"idvalue": "784990000000118081",
+								"isclosed": "false",
+								"uservalue": "Dominica"
+							},
+							{
+								"systemvalue": "VC",
+								"idvalue": "784990000000118083",
+								"isclosed": "false",
+								"uservalue": "Saint Vincent and the Grenadines"
+							},
+							{
+								"systemvalue": "DO",
+								"idvalue": "784990000000118085",
+								"isclosed": "false",
+								"uservalue": "Dominican Republic"
+							},
+							{
+								"systemvalue": "VA",
+								"idvalue": "784990000000118087",
+								"isclosed": "false",
+								"uservalue": "Vatican City State (Holy See)"
+							},
+							{
+								"systemvalue": "UG",
+								"idvalue": "784990000000118089",
+								"isclosed": "false",
+								"uservalue": "Uganda"
+							},
+							{
+								"systemvalue": "US",
+								"idvalue": "784990000000118091",
+								"isclosed": "false",
+								"uservalue": "United States"
+							},
+							{
+								"systemvalue": "EH",
+								"idvalue": "784990000000118093",
+								"isclosed": "false",
+								"uservalue": "Western Sahara"
+							},
+							{
+								"systemvalue": "EG",
+								"idvalue": "784990000000118095",
+								"isclosed": "false",
+								"uservalue": "Egypt"
+							},
+							{
+								"systemvalue": "TZ",
+								"idvalue": "784990000000118097",
+								"isclosed": "false",
+								"uservalue": "Tanzania"
+							},
+							{
+								"systemvalue": "EE",
+								"idvalue": "784990000000118099",
+								"isclosed": "false",
+								"uservalue": "Estonia"
+							},
+							{
+								"systemvalue": "TT",
+								"idvalue": "784990000000118101",
+								"isclosed": "false",
+								"uservalue": "Trinidad and Tobago"
+							},
+							{
+								"systemvalue": "TW",
+								"idvalue": "784990000000118103",
+								"isclosed": "false",
+								"uservalue": "Taiwan"
+							},
+							{
+								"systemvalue": "TV",
+								"idvalue": "784990000000118105",
+								"isclosed": "false",
+								"uservalue": "Tuvalu"
+							},
+							{
+								"systemvalue": "UA",
+								"idvalue": "784990000000118107",
+								"isclosed": "false",
+								"uservalue": "Ukraine"
+							},
+							{
+								"systemvalue": "ET",
+								"idvalue": "784990000000118109",
+								"isclosed": "false",
+								"uservalue": "Ethiopia"
+							},
+							{
+								"systemvalue": "ES",
+								"idvalue": "784990000000118111",
+								"isclosed": "false",
+								"uservalue": "Spain"
+							},
+							{
+								"systemvalue": "ER",
+								"idvalue": "784990000000118113",
+								"isclosed": "false",
+								"uservalue": "Eritrea"
+							},
+							{
+								"systemvalue": "TO",
+								"idvalue": "784990000000118115",
+								"isclosed": "false",
+								"uservalue": "Tonga"
+							},
+							{
+								"systemvalue": "TN",
+								"idvalue": "784990000000118117",
+								"isclosed": "false",
+								"uservalue": "Tunisia"
+							},
+							{
+								"systemvalue": "TM",
+								"idvalue": "784990000000118119",
+								"isclosed": "false",
+								"uservalue": "Turkmenistan"
+							},
+							{
+								"systemvalue": "CB",
+								"idvalue": "784990000000118121",
+								"isclosed": "false",
+								"uservalue": "Caribbean Nations"
+							},
+							{
+								"systemvalue": "TL",
+								"idvalue": "784990000000118123",
+								"isclosed": "false",
+								"uservalue": "Timor-Leste"
+							},
+							{
+								"systemvalue": "CA",
+								"idvalue": "784990000000118125",
+								"isclosed": "false",
+								"uservalue": "Canada"
+							},
+							{
+								"systemvalue": "TR",
+								"idvalue": "784990000000118127",
+								"isclosed": "false",
+								"uservalue": "Turkey"
+							},
+							{
+								"systemvalue": "BZ",
+								"idvalue": "784990000000118129",
+								"isclosed": "false",
+								"uservalue": "Belize"
+							},
+							{
+								"systemvalue": "TP",
+								"idvalue": "784990000000118131",
+								"isclosed": "false",
+								"uservalue": "East Timor"
+							},
+							{
+								"systemvalue": "TG",
+								"idvalue": "784990000000118133",
+								"isclosed": "false",
+								"uservalue": "Togo"
+							},
+							{
+								"systemvalue": "BW",
+								"idvalue": "784990000000118135",
+								"isclosed": "false",
+								"uservalue": "Botswana"
+							},
+							{
+								"systemvalue": "TF",
+								"idvalue": "784990000000118137",
+								"isclosed": "false",
+								"uservalue": "French Southern Territories"
+							},
+							{
+								"systemvalue": "BV",
+								"idvalue": "784990000000118139",
+								"isclosed": "false",
+								"uservalue": "Bouvet Island"
+							},
+							{
+								"systemvalue": "BY",
+								"idvalue": "784990000000118141",
+								"isclosed": "false",
+								"uservalue": "Belarus"
+							},
+							{
+								"systemvalue": "TD",
+								"idvalue": "784990000000118143",
+								"isclosed": "false",
+								"uservalue": "Chad"
+							},
+							{
+								"systemvalue": "TK",
+								"idvalue": "784990000000118145",
+								"isclosed": "false",
+								"uservalue": "Tokelau"
+							},
+							{
+								"systemvalue": "BS",
+								"idvalue": "784990000000118147",
+								"isclosed": "false",
+								"uservalue": "Bahamas"
+							},
+							{
+								"systemvalue": "TJ",
+								"idvalue": "784990000000118149",
+								"isclosed": "false",
+								"uservalue": "Tajikistan"
+							},
+							{
+								"systemvalue": "BR",
+								"idvalue": "784990000000118151",
+								"isclosed": "false",
+								"uservalue": "Brazil"
+							},
+							{
+								"systemvalue": "TH",
+								"idvalue": "784990000000118153",
+								"isclosed": "false",
+								"uservalue": "Thailand"
+							},
+							{
+								"systemvalue": "BT",
+								"idvalue": "784990000000118155",
+								"isclosed": "false",
+								"uservalue": "Bhutan"
+							},
+							{
+								"systemvalue": "BN",
+								"idvalue": "784990000000118157",
+								"isclosed": "false",
+								"uservalue": "Brunei Darussalam"
+							},
+							{
+								"systemvalue": "BO",
+								"idvalue": "784990000000118159",
+								"isclosed": "false",
+								"uservalue": "Bolivia"
+							},
+							{
+								"systemvalue": "BJ",
+								"idvalue": "784990000000118161",
+								"isclosed": "false",
+								"uservalue": "Benin"
+							},
+							{
+								"systemvalue": "TC",
+								"idvalue": "784990000000118163",
+								"isclosed": "false",
+								"uservalue": "Turks and Caicos Islands"
+							},
+							{
+								"systemvalue": "BM",
+								"idvalue": "784990000000118165",
+								"isclosed": "false",
+								"uservalue": "Bermuda"
+							},
+							{
+								"systemvalue": "BF",
+								"idvalue": "784990000000118167",
+								"isclosed": "false",
+								"uservalue": "Burkina Faso"
+							},
+							{
+								"systemvalue": "SV",
+								"idvalue": "784990000000118169",
+								"isclosed": "false",
+								"uservalue": "El Salvador"
+							},
+							{
+								"systemvalue": "BG",
+								"idvalue": "784990000000118171",
+								"isclosed": "false",
+								"uservalue": "Bulgaria"
+							},
+							{
+								"systemvalue": "BH",
+								"idvalue": "784990000000118173",
+								"isclosed": "false",
+								"uservalue": "Bahrain"
+							},
+							{
+								"systemvalue": "ST",
+								"idvalue": "784990000000118175",
+								"isclosed": "false",
+								"uservalue": "Sao Tome and Principe"
+							},
+							{
+								"systemvalue": "BI",
+								"idvalue": "784990000000118177",
+								"isclosed": "false",
+								"uservalue": "Burundi"
+							},
+							{
+								"systemvalue": "SY",
+								"idvalue": "784990000000118179",
+								"isclosed": "false",
+								"uservalue": "Syria"
+							},
+							{
+								"systemvalue": "BB",
+								"idvalue": "784990000000118181",
+								"isclosed": "false",
+								"uservalue": "Barbados"
+							},
+							{
+								"systemvalue": "SZ",
+								"idvalue": "784990000000118183",
+								"isclosed": "false",
+								"uservalue": "Swaziland"
+							},
+							{
+								"systemvalue": "BD",
+								"idvalue": "784990000000118185",
+								"isclosed": "false",
+								"uservalue": "Bangladesh"
+							},
+							{
+								"systemvalue": "BE",
+								"idvalue": "784990000000118187",
+								"isclosed": "false",
+								"uservalue": "Belgium"
+							},
+							{
+								"systemvalue": "SL",
+								"idvalue": "784990000000118189",
+								"isclosed": "false",
+								"uservalue": "Sierra Leone"
+							},
+							{
+								"systemvalue": "SK",
+								"idvalue": "784990000000118191",
+								"isclosed": "false",
+								"uservalue": "Slovak Republic"
+							},
+							{
+								"systemvalue": "SN",
+								"idvalue": "784990000000118193",
+								"isclosed": "false",
+								"uservalue": "Senegal"
+							},
+							{
+								"systemvalue": "SM",
+								"idvalue": "784990000000118195",
+								"isclosed": "false",
+								"uservalue": "San Marino"
+							},
+							{
+								"systemvalue": "SO",
+								"idvalue": "784990000000118197",
+								"isclosed": "false",
+								"uservalue": "Somalia"
+							},
+							{
+								"systemvalue": "SR",
+								"idvalue": "784990000000118199",
+								"isclosed": "false",
+								"uservalue": "Suriname"
+							},
+							{
+								"systemvalue": "CZ",
+								"idvalue": "784990000000118201",
+								"isclosed": "false",
+								"uservalue": "Czech Republic"
+							},
+							{
+								"systemvalue": "SD",
+								"idvalue": "784990000000118203",
+								"isclosed": "false",
+								"uservalue": "Sudan"
+							},
+							{
+								"systemvalue": "CY",
+								"idvalue": "784990000000118205",
+								"isclosed": "false",
+								"uservalue": "Cyprus"
+							},
+							{
+								"systemvalue": "SC",
+								"idvalue": "784990000000118207",
+								"isclosed": "false",
+								"uservalue": "Seychelles"
+							},
+							{
+								"systemvalue": "CX",
+								"idvalue": "784990000000118209",
+								"isclosed": "false",
+								"uservalue": "Christmas Island"
+							},
+							{
+								"systemvalue": "SE",
+								"idvalue": "784990000000118211",
+								"isclosed": "false",
+								"uservalue": "Sweden"
+							},
+							{
+								"systemvalue": "SH",
+								"idvalue": "784990000000118213",
+								"isclosed": "false",
+								"uservalue": "Saint Helena"
+							},
+							{
+								"systemvalue": "CV",
+								"idvalue": "784990000000118215",
+								"isclosed": "false",
+								"uservalue": "Cape Verde"
+							},
+							{
+								"systemvalue": "SG",
+								"idvalue": "784990000000118217",
+								"isclosed": "false",
+								"uservalue": "Singapore"
+							},
+							{
+								"systemvalue": "CU",
+								"idvalue": "784990000000118219",
+								"isclosed": "false",
+								"uservalue": "Cuba"
+							},
+							{
+								"systemvalue": "SJ",
+								"idvalue": "784990000000118221",
+								"isclosed": "false",
+								"uservalue": "Svalbard and Jan Mayen"
+							},
+							{
+								"systemvalue": "SI",
+								"idvalue": "784990000000118223",
+								"isclosed": "false",
+								"uservalue": "Slovenia"
+							},
+							{
+								"systemvalue": "CR",
+								"idvalue": "784990000000118227",
+								"isclosed": "false",
+								"uservalue": "Costa Rica"
+							},
+							{
+								"systemvalue": "CO",
+								"idvalue": "784990000000118229",
+								"isclosed": "false",
+								"uservalue": "Colombia"
+							},
+							{
+								"systemvalue": "CM",
+								"idvalue": "784990000000118231",
+								"isclosed": "false",
+								"uservalue": "Cameroon"
+							},
+							{
+								"systemvalue": "CN",
+								"idvalue": "784990000000118233",
+								"isclosed": "false",
+								"uservalue": "China"
+							},
+							{
+								"systemvalue": "CK",
+								"idvalue": "784990000000118235",
+								"isclosed": "false",
+								"uservalue": "Cook Islands"
+							},
+							{
+								"systemvalue": "SA",
+								"idvalue": "784990000000118237",
+								"isclosed": "false",
+								"uservalue": "Saudi Arabia"
+							},
+							{
+								"systemvalue": "CL",
+								"idvalue": "784990000000118239",
+								"isclosed": "false",
+								"uservalue": "Chile"
+							},
+							{
+								"systemvalue": "SB",
+								"idvalue": "784990000000118241",
+								"isclosed": "false",
+								"uservalue": "Solomon Islands"
+							},
+							{
+								"systemvalue": "CI",
+								"idvalue": "784990000000118243",
+								"isclosed": "false",
+								"uservalue": "Cote D'Ivoire (Ivory Coast)"
+							},
+							{
+								"systemvalue": "CG",
+								"idvalue": "784990000000118245",
+								"isclosed": "false",
+								"uservalue": "Congo"
+							},
+							{
+								"systemvalue": "CH",
+								"idvalue": "784990000000118247",
+								"isclosed": "false",
+								"uservalue": "Switzerland"
+							},
+							{
+								"systemvalue": "RU",
+								"idvalue": "784990000000118249",
+								"isclosed": "false",
+								"uservalue": "Russian Federation"
+							},
+							{
+								"systemvalue": "CF",
+								"idvalue": "784990000000118251",
+								"isclosed": "false",
+								"uservalue": "Central African Republic"
+							},
+							{
+								"systemvalue": "RW",
+								"idvalue": "784990000000118253",
+								"isclosed": "false",
+								"uservalue": "Rwanda"
+							},
+							{
+								"systemvalue": "CC",
+								"idvalue": "784990000000118255",
+								"isclosed": "false",
+								"uservalue": "Cocos (Keeling) Islands"
+							},
+							{
+								"systemvalue": "CD",
+								"idvalue": "784990000000118257",
+								"isclosed": "false",
+								"uservalue": "Democratic Republic of the Congo"
+							},
+							{
+								"systemvalue": "RO",
+								"idvalue": "784990000000118259",
+								"isclosed": "false",
+								"uservalue": "Romania"
+							},
+							{
+								"systemvalue": "RE",
+								"idvalue": "784990000000118261",
+								"isclosed": "false",
+								"uservalue": "Reunion"
+							},
+							{
+								"systemvalue": "AZ",
+								"idvalue": "784990000000118263",
+								"isclosed": "false",
+								"uservalue": "Azerbaijan"
+							},
+							{
+								"systemvalue": "BA",
+								"idvalue": "784990000000118265",
+								"isclosed": "false",
+								"uservalue": "Bosnia and Herzegovina"
+							},
+							{
+								"systemvalue": "AT",
+								"idvalue": "784990000000118267",
+								"isclosed": "false",
+								"uservalue": "Austria"
+							},
+							{
+								"systemvalue": "AS",
+								"idvalue": "784990000000118269",
+								"isclosed": "false",
+								"uservalue": "American Samoa"
+							},
+							{
+								"systemvalue": "AR",
+								"idvalue": "784990000000118271",
+								"isclosed": "false",
+								"uservalue": "Argentina"
+							},
+							{
+								"systemvalue": "AQ",
+								"idvalue": "784990000000118273",
+								"isclosed": "false",
+								"uservalue": "Antarctica"
+							},
+							{
+								"systemvalue": "AX",
+								"idvalue": "784990000000118275",
+								"isclosed": "false",
+								"uservalue": "Aland Islands"
+							},
+							{
+								"systemvalue": "AW",
+								"idvalue": "784990000000118277",
+								"isclosed": "false",
+								"uservalue": "Aruba"
+							},
+							{
+								"systemvalue": "QA",
+								"idvalue": "784990000000118279",
+								"isclosed": "false",
+								"uservalue": "Qatar"
+							},
+							{
+								"systemvalue": "AU",
+								"idvalue": "784990000000118281",
+								"isclosed": "false",
+								"uservalue": "Australia"
+							},
+							{
+								"systemvalue": "AL",
+								"idvalue": "784990000000118283",
+								"isclosed": "false",
+								"uservalue": "Albania"
+							},
+							{
+								"systemvalue": "AI",
+								"idvalue": "784990000000118285",
+								"isclosed": "false",
+								"uservalue": "Anguilla"
+							},
+							{
+								"systemvalue": "AO",
+								"idvalue": "784990000000118287",
+								"isclosed": "false",
+								"uservalue": "Angola"
+							},
+							{
+								"systemvalue": "PY",
+								"idvalue": "784990000000118289",
+								"isclosed": "false",
+								"uservalue": "Paraguay"
+							},
+							{
+								"systemvalue": "AM",
+								"idvalue": "784990000000118291",
+								"isclosed": "false",
+								"uservalue": "Armenia"
+							},
+							{
+								"systemvalue": "AN",
+								"idvalue": "784990000000118293",
+								"isclosed": "false",
+								"uservalue": "Netherlands Antilles"
+							},
+							{
+								"systemvalue": "PT",
+								"idvalue": "784990000000118295",
+								"isclosed": "false",
+								"uservalue": "Portugal"
+							},
+							{
+								"systemvalue": "AD",
+								"idvalue": "784990000000118297",
+								"isclosed": "false",
+								"uservalue": "Andorra"
+							},
+							{
+								"systemvalue": "PW",
+								"idvalue": "784990000000118299",
+								"isclosed": "false",
+								"uservalue": "Palau"
+							},
+							{
+								"systemvalue": "AG",
+								"idvalue": "784990000000118301",
+								"isclosed": "false",
+								"uservalue": "Antigua and Barbuda"
+							},
+							{
+								"systemvalue": "AE",
+								"idvalue": "784990000000118303",
+								"isclosed": "false",
+								"uservalue": "United Arab Emirates"
+							},
+							{
+								"systemvalue": "PR",
+								"idvalue": "784990000000118305",
+								"isclosed": "false",
+								"uservalue": "Puerto Rico"
+							},
+							{
+								"systemvalue": "AF",
+								"idvalue": "784990000000118307",
+								"isclosed": "false",
+								"uservalue": "Afghanistan"
+							},
+							{
+								"systemvalue": "PS",
+								"idvalue": "784990000000118309",
+								"isclosed": "false",
+								"uservalue": "Palestinian Territory"
+							},
+							{
+								"systemvalue": "NU",
+								"idvalue": "784990000000118311",
+								"isclosed": "false",
+								"uservalue": "Niue"
+							},
+							{
+								"systemvalue": "NR",
+								"idvalue": "784990000000118313",
+								"isclosed": "false",
+								"uservalue": "Nauru"
+							},
+							{
+								"systemvalue": "NP",
+								"idvalue": "784990000000118315",
+								"isclosed": "false",
+								"uservalue": "Nepal"
+							},
+							{
+								"systemvalue": "NO",
+								"idvalue": "784990000000118317",
+								"isclosed": "false",
+								"uservalue": "Norway"
+							},
+							{
+								"systemvalue": "NZ",
+								"idvalue": "784990000000118319",
+								"isclosed": "false",
+								"uservalue": "New Zealand"
+							},
+							{
+								"systemvalue": "OM",
+								"idvalue": "784990000000118321",
+								"isclosed": "false",
+								"uservalue": "Sultanate of Oman"
+							},
+							{
+								"systemvalue": "PE",
+								"idvalue": "784990000000118323",
+								"isclosed": "false",
+								"uservalue": "Peru"
+							},
+							{
+								"systemvalue": "PF",
+								"idvalue": "784990000000118325",
+								"isclosed": "false",
+								"uservalue": "French Polynesia"
+							},
+							{
+								"systemvalue": "PG",
+								"idvalue": "784990000000118327",
+								"isclosed": "false",
+								"uservalue": "Papua New Guinea"
+							},
+							{
+								"systemvalue": "PA",
+								"idvalue": "784990000000118329",
+								"isclosed": "false",
+								"uservalue": "Panama"
+							},
+							{
+								"systemvalue": "PL",
+								"idvalue": "784990000000118331",
+								"isclosed": "false",
+								"uservalue": "Poland"
+							},
+							{
+								"systemvalue": "PM",
+								"idvalue": "784990000000118333",
+								"isclosed": "false",
+								"uservalue": "Saint Pierre and Miquelon"
+							},
+							{
+								"systemvalue": "PN",
+								"idvalue": "784990000000118335",
+								"isclosed": "false",
+								"uservalue": "Pitcairn"
+							},
+							{
+								"systemvalue": "PH",
+								"idvalue": "784990000000118337",
+								"isclosed": "false",
+								"uservalue": "Philippines"
+							},
+							{
+								"systemvalue": "PK",
+								"idvalue": "784990000000118339",
+								"isclosed": "false",
+								"uservalue": "Pakistan"
+							},
+							{
+								"systemvalue": "LS",
+								"idvalue": "784990000000118341",
+								"isclosed": "false",
+								"uservalue": "Lesotho"
+							},
+							{
+								"systemvalue": "LR",
+								"idvalue": "784990000000118343",
+								"isclosed": "false",
+								"uservalue": "Liberia"
+							},
+							{
+								"systemvalue": "LV",
+								"idvalue": "784990000000118345",
+								"isclosed": "false",
+								"uservalue": "Latvia"
+							},
+							{
+								"systemvalue": "LU",
+								"idvalue": "784990000000118347",
+								"isclosed": "false",
+								"uservalue": "Luxembourg"
+							},
+							{
+								"systemvalue": "LT",
+								"idvalue": "784990000000118349",
+								"isclosed": "false",
+								"uservalue": "Lithuania"
+							},
+							{
+								"systemvalue": "LY",
+								"idvalue": "784990000000118351",
+								"isclosed": "false",
+								"uservalue": "Libya"
+							},
+							{
+								"systemvalue": "MC",
+								"idvalue": "784990000000118353",
+								"isclosed": "false",
+								"uservalue": "Monaco"
+							},
+							{
+								"systemvalue": "MD",
+								"idvalue": "784990000000118355",
+								"isclosed": "false",
+								"uservalue": "Moldova"
+							},
+							{
+								"systemvalue": "MA",
+								"idvalue": "784990000000118357",
+								"isclosed": "false",
+								"uservalue": "Morocco"
+							},
+							{
+								"systemvalue": "MG",
+								"idvalue": "784990000000118359",
+								"isclosed": "false",
+								"uservalue": "Madagascar"
+							},
+							{
+								"systemvalue": "MH",
+								"idvalue": "784990000000118361",
+								"isclosed": "false",
+								"uservalue": "Marshall Islands"
+							},
+							{
+								"systemvalue": "MK",
+								"idvalue": "784990000000118363",
+								"isclosed": "false",
+								"uservalue": "Macedonia"
+							},
+							{
+								"systemvalue": "ML",
+								"idvalue": "784990000000118365",
+								"isclosed": "false",
+								"uservalue": "Mali"
+							},
+							{
+								"systemvalue": "MN",
+								"idvalue": "784990000000118367",
+								"isclosed": "false",
+								"uservalue": "Mongolia"
+							},
+							{
+								"systemvalue": "MM",
+								"idvalue": "784990000000118369",
+								"isclosed": "false",
+								"uservalue": "Myanmar"
+							},
+							{
+								"systemvalue": "MP",
+								"idvalue": "784990000000118371",
+								"isclosed": "false",
+								"uservalue": "Northern Mariana Islands"
+							},
+							{
+								"systemvalue": "MO",
+								"idvalue": "784990000000118373",
+								"isclosed": "false",
+								"uservalue": "Macao"
+							},
+							{
+								"systemvalue": "MR",
+								"idvalue": "784990000000118375",
+								"isclosed": "false",
+								"uservalue": "Mauritania"
+							},
+							{
+								"systemvalue": "MQ",
+								"idvalue": "784990000000118377",
+								"isclosed": "false",
+								"uservalue": "Martinique"
+							},
+							{
+								"systemvalue": "MT",
+								"idvalue": "784990000000118379",
+								"isclosed": "false",
+								"uservalue": "Malta"
+							},
+							{
+								"systemvalue": "MS",
+								"idvalue": "784990000000118381",
+								"isclosed": "false",
+								"uservalue": "Montserrat"
+							},
+							{
+								"systemvalue": "MV",
+								"idvalue": "784990000000118383",
+								"isclosed": "false",
+								"uservalue": "Maldives"
+							},
+							{
+								"systemvalue": "MU",
+								"idvalue": "784990000000118385",
+								"isclosed": "false",
+								"uservalue": "Mauritius"
+							},
+							{
+								"systemvalue": "MX",
+								"idvalue": "784990000000118387",
+								"isclosed": "false",
+								"uservalue": "Mexico"
+							},
+							{
+								"systemvalue": "MW",
+								"idvalue": "784990000000118389",
+								"isclosed": "false",
+								"uservalue": "Malawi"
+							},
+							{
+								"systemvalue": "MZ",
+								"idvalue": "784990000000118391",
+								"isclosed": "false",
+								"uservalue": "Mozambique"
+							},
+							{
+								"systemvalue": "MY",
+								"idvalue": "784990000000118393",
+								"isclosed": "false",
+								"uservalue": "Malaysia"
+							},
+							{
+								"systemvalue": "NA",
+								"idvalue": "784990000000118395",
+								"isclosed": "false",
+								"uservalue": "Namibia"
+							},
+							{
+								"systemvalue": "NC",
+								"idvalue": "784990000000118397",
+								"isclosed": "false",
+								"uservalue": "New Caledonia"
+							},
+							{
+								"systemvalue": "NE",
+								"idvalue": "784990000000118399",
+								"isclosed": "false",
+								"uservalue": "Niger"
+							},
+							{
+								"systemvalue": "NF",
+								"idvalue": "784990000000118401",
+								"isclosed": "false",
+								"uservalue": "Norfolk Island"
+							},
+							{
+								"systemvalue": "NG",
+								"idvalue": "784990000000118403",
+								"isclosed": "false",
+								"uservalue": "Nigeria"
+							},
+							{
+								"systemvalue": "NI",
+								"idvalue": "784990000000118405",
+								"isclosed": "false",
+								"uservalue": "Nicaragua"
+							},
+							{
+								"systemvalue": "NL",
+								"idvalue": "784990000000118407",
+								"isclosed": "false",
+								"uservalue": "Netherlands"
+							},
+							{
+								"systemvalue": "JP",
+								"idvalue": "784990000000118409",
+								"isclosed": "false",
+								"uservalue": "Japan"
+							},
+							{
+								"systemvalue": "JO",
+								"idvalue": "784990000000118411",
+								"isclosed": "false",
+								"uservalue": "Jordan"
+							},
+							{
+								"systemvalue": "JM",
+								"idvalue": "784990000000118413",
+								"isclosed": "false",
+								"uservalue": "Jamaica"
+							},
+							{
+								"systemvalue": "KI",
+								"idvalue": "784990000000118415",
+								"isclosed": "false",
+								"uservalue": "Kiribati"
+							},
+							{
+								"systemvalue": "KH",
+								"idvalue": "784990000000118417",
+								"isclosed": "false",
+								"uservalue": "Cambodia"
+							},
+							{
+								"systemvalue": "KG",
+								"idvalue": "784990000000118419",
+								"isclosed": "false",
+								"uservalue": "Kyrgyzstan"
+							},
+							{
+								"systemvalue": "KE",
+								"idvalue": "784990000000118421",
+								"isclosed": "false",
+								"uservalue": "Kenya"
+							},
+							{
+								"systemvalue": "KW",
+								"idvalue": "784990000000118423",
+								"isclosed": "false",
+								"uservalue": "Kuwait"
+							},
+							{
+								"systemvalue": "KY",
+								"idvalue": "784990000000118425",
+								"isclosed": "false",
+								"uservalue": "Cayman Islands"
+							},
+							{
+								"systemvalue": "KZ",
+								"idvalue": "784990000000118427",
+								"isclosed": "false",
+								"uservalue": "Kazakhstan"
+							},
+							{
+								"systemvalue": "KP",
+								"idvalue": "784990000000118429",
+								"isclosed": "false",
+								"uservalue": "Korea (North)"
+							},
+							{
+								"systemvalue": "KR",
+								"idvalue": "784990000000118431",
+								"isclosed": "false",
+								"uservalue": "Korea"
+							},
+							{
+								"systemvalue": "KM",
+								"idvalue": "784990000000118433",
+								"isclosed": "false",
+								"uservalue": "Comoros"
+							},
+							{
+								"systemvalue": "KN",
+								"idvalue": "784990000000118435",
+								"isclosed": "false",
+								"uservalue": "Saint Kitts and Nevis"
+							},
+							{
+								"systemvalue": "LI",
+								"idvalue": "784990000000118437",
+								"isclosed": "false",
+								"uservalue": "Liechtenstein"
+							},
+							{
+								"systemvalue": "LK",
+								"idvalue": "784990000000118439",
+								"isclosed": "false",
+								"uservalue": "Sri Lanka"
+							},
+							{
+								"systemvalue": "LA",
+								"idvalue": "784990000000118441",
+								"isclosed": "false",
+								"uservalue": "Laos"
+							},
+							{
+								"systemvalue": "LC",
+								"idvalue": "784990000000118443",
+								"isclosed": "false",
+								"uservalue": "Saint Lucia"
+							},
+							{
+								"systemvalue": "LB",
+								"idvalue": "784990000000118445",
+								"isclosed": "false",
+								"uservalue": "Lebanon"
+							},
+							{
+								"systemvalue": "HR",
+								"idvalue": "784990000000118447",
+								"isclosed": "false",
+								"uservalue": "Croatia"
+							},
+							{
+								"systemvalue": "HT",
+								"idvalue": "784990000000118449",
+								"isclosed": "false",
+								"uservalue": "Haiti"
+							},
+							{
+								"systemvalue": "HU",
+								"idvalue": "784990000000118451",
+								"isclosed": "false",
+								"uservalue": "Hungary"
+							},
+							{
+								"systemvalue": "HK",
+								"idvalue": "784990000000118453",
+								"isclosed": "false",
+								"uservalue": "Hong Kong"
+							},
+							{
+								"systemvalue": "ZA",
+								"idvalue": "784990000000118455",
+								"isclosed": "false",
+								"uservalue": "South Africa"
+							},
+							{
+								"systemvalue": "HN",
+								"idvalue": "784990000000118457",
+								"isclosed": "false",
+								"uservalue": "Honduras"
+							},
+							{
+								"systemvalue": "HM",
+								"idvalue": "784990000000118459",
+								"isclosed": "false",
+								"uservalue": "Heard Island and McDonald Islands"
+							},
+							{
+								"systemvalue": "ZW",
+								"idvalue": "784990000000118461",
+								"isclosed": "false",
+								"uservalue": "Zimbabwe"
+							},
+							{
+								"systemvalue": "ID",
+								"idvalue": "784990000000118463",
+								"isclosed": "false",
+								"uservalue": "Indonesia"
+							},
+							{
+								"systemvalue": "IE",
+								"idvalue": "784990000000118465",
+								"isclosed": "false",
+								"uservalue": "Ireland"
+							},
+							{
+								"systemvalue": "ZM",
+								"idvalue": "784990000000118467",
+								"isclosed": "false",
+								"uservalue": "Zambia"
+							},
+							{
+								"systemvalue": "IQ",
+								"idvalue": "784990000000118469",
+								"isclosed": "false",
+								"uservalue": "Iraq"
+							},
+							{
+								"systemvalue": "IR",
+								"idvalue": "784990000000118471",
+								"isclosed": "false",
+								"uservalue": "Iran"
+							},
+							{
+								"systemvalue": "YE",
+								"idvalue": "784990000000118473",
+								"isclosed": "false",
+								"uservalue": "Yemen"
+							},
+							{
+								"systemvalue": "IS",
+								"idvalue": "784990000000118475",
+								"isclosed": "false",
+								"uservalue": "Iceland"
+							},
+							{
+								"systemvalue": "IT",
+								"idvalue": "784990000000118477",
+								"isclosed": "false",
+								"uservalue": "Italy"
+							},
+							{
+								"systemvalue": "IL",
+								"idvalue": "784990000000118479",
+								"isclosed": "false",
+								"uservalue": "Israel"
+							},
+							{
+								"systemvalue": "IN",
+								"idvalue": "784990000000118481",
+								"isclosed": "false",
+								"uservalue": "India"
+							},
+							{
+								"systemvalue": "IO",
+								"idvalue": "784990000000118483",
+								"isclosed": "false",
+								"uservalue": "British Indian Ocean Territory"
+							},
+							{
+								"systemvalue": "YU",
+								"idvalue": "784990000000118485",
+								"isclosed": "false",
+								"uservalue": "Yugoslavia"
+							},
+							{
+								"systemvalue": "YT",
+								"idvalue": "784990000000118487",
+								"isclosed": "false",
+								"uservalue": "Mayotte"
+							},
+							{
+								"systemvalue": "RS",
+								"idvalue": "784990000000121005",
+								"isclosed": "false",
+								"uservalue": "Serbia"
+							},
+							{
+								"systemvalue": "SS",
+								"idvalue": "784990000000340001",
+								"isclosed": "false",
+								"uservalue": "South Sudan"
+							},
+							{
+								"systemvalue": "ME",
+								"idvalue": "784990000000121007",
+								"isclosed": "false",
+								"uservalue": "Montenegro"
+							}
+						],
+						"displaylabel": "Country",
+						"decimalLength": "2",
+						"defaultvalue": "Viet Nam",
+						"showtype": "7",
+						"uitype": "2",
+						"label": "Country",
+						"type": "Picklist",
+						"colname": "COUNTRY",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000063506"
+					},
+					{
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "30",
+						"displaylabel": "Postal Code",
+						"decimalLength": "2",
+						"defaultvalue": "",
+						"showtype": "7",
+						"uitype": "1",
+						"label": "Zip Code",
+						"type": "Text",
+						"colname": "ZIPCODE",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000169001"
+					},
+					"",
+					{
+						"isterms": "false",
+						"isUniqueField": "false",
+						"mandate": "false",
+						"customfield": "false",
+						"maxlength": "10",
+						"displaylabel": "Remote Job",
+						"decimalLength": "2",
+						"defaultvalue": "false",
+						"showtype": "7",
+						"uitype": "301",
+						"label": "Remote Job",
+						"type": "Boolean",
+						"colname": "ISREMOTE",
+						"readonly": "false",
+						"isQcreate": "false",
+						"isSystemMandate": "false",
+						"isEncField": "false",
+						"isReferred": "0",
+						"istabular": "false",
+						"fieldid": "784990000000310007"
+					}
+				],
+				"displaylabel": "Address Information",
+				"name": "Address Information",
+				"sectionid": "5"
+			},
+			{
+				"layout": "1",
+				"gentype": "1",
+				"FL": {
+					"isUniqueField": "false",
+					"mandate": "false",
+					"customfield": "false",
+					"maxlength": "32000",
+					"enabledNewUI": "true",
+					"displaylabel": "Job Description",
+					"decimalLength": "2",
+					"defaultvalue": "<span id=\"spandesc\"><div>Job desctiption<br /></div></span><br /><span id=\"spanreq\"><h3>Requirements</h3><div>Job requirement<br /></div></span><br /><span id=\"spanben\"><h3>Benefits</h3><div>Benefit<br /></div></span><br />",
+					"showtype": "7",
+					"uitype": "5501",
+					"label": "Job Description",
+					"type": "RichText",
+					"colname": "DESCRIPTION",
+					"readonly": "false",
+					"isQcreate": "true",
+					"isSystemMandate": "false",
+					"isEncField": "false",
+					"isReferred": "0",
+					"istabular": "false",
+					"fieldid": "784990000000063536"
+				},
+				"displaylabel": "Description Information",
+				"name": "Description Information",
+				"sectionid": "3"
+			},
+			{
+				"layout": "1",
+				"FL": [
+					{
+						"mandate": "false",
+						"i18nName": "Job Summary",
+						"isDelete": "true",
+						"displaylabel": "Job Summary",
+						"count": "1",
+						"defaultvalue": {},
+						"uitype": "attachment",
+						"isPublish": "false",
+						"attachTypeId": "784990000000072333",
+						"isSystem": "false ",
+						"isDefault": "false",
+						"colname": "attachment",
+						"systemName": "JOBDESCRIPTION",
+						"name": "Job Summary",
+						"isAuto": "false",
+						"isBulk": "false",
+						"operation": "EDIT"
+					},
+					{
+						"mandate": "false",
+						"i18nName": "Others",
+						"isDelete": "true",
+						"displaylabel": "Others",
+						"count": "1",
+						"defaultvalue": {},
+						"uitype": "attachment",
+						"isPublish": "false",
+						"attachTypeId": "784990000000072335",
+						"isSystem": "true ",
+						"isDefault": "true",
+						"colname": "attachment",
+						"systemName": "OTHERS",
+						"name": "Others",
+						"isAuto": "false",
+						"isBulk": "true",
+						"operation": "EDIT"
+					}
+				],
+				"displaylabel": "Attachment Information",
+				"name": "Attachment Information"
+			}
+		],
+		"entityid": "784990000000500799",
+		"fieldValues": "{\"STATUS\":[\"Cancelled\",\"Declined\",\"Filled\",\"In-progress\",\"Inactive\",\"On-Hold\",\"Waiting for approval\"],\"WORK_EXP\":[\"-None-\",\"0-1 year\",\"1-3 years\",\"4-5 years\",\"5+ years\",\"Fresher\"],\"COUNTRY\":[\"-None-\",\"Afghanistan\",\"Aland Islands\",\"Albania\",\"Algeria\",\"American Samoa\",\"Andorra\",\"Angola\",\"Anguilla\",\"Antarctica\",\"Antigua and Barbuda\",\"Argentina\",\"Armenia\",\"Aruba\",\"Australia\",\"Austria\",\"Azerbaijan\",\"Bahamas\",\"Bahrain\",\"Bangladesh\",\"Barbados\",\"Belarus\",\"Belgium\",\"Belize\",\"Benin\",\"Bermuda\",\"Bhutan\",\"Bolivia\",\"Bosnia and Herzegovina\",\"Botswana\",\"Bouvet Island\",\"Brazil\",\"British Indian Ocean Territory\",\"Brunei Darussalam\",\"Bulgaria\",\"Burkina Faso\",\"Burundi\",\"Cambodia\",\"Cameroon\",\"Canada\",\"Cape Verde\",\"Caribbean Nations\",\"Cayman Islands\",\"Central African Republic\",\"Chad\",\"Chile\",\"China\",\"Christmas Island\",\"Cocos (Keeling) Islands\",\"Colombia\",\"Comoros\",\"Congo\",\"Cook Islands\",\"Costa Rica\",\"Cote D'Ivoire (Ivory Coast)\",\"Croatia\",\"Cuba\",\"Cyprus\",\"Czech Republic\",\"Democratic Republic of the Congo\",\"Denmark\",\"Djibouti\",\"Dominica\",\"Dominican Republic\",\"East Timor\",\"Ecuador\",\"Egypt\",\"El Salvador\",\"Equatorial Guinea\",\"Eritrea\",\"Estonia\",\"Ethiopia\",\"Falkland Islands\",\"Faroe Islands\",\"Federated States of Micronesia\",\"Fiji\",\"Finland\",\"France\",\"France, Metropolitan\",\"French Guiana\",\"French Polynesia\",\"French Southern Territories\",\"Gabon\",\"Gambia\",\"Georgia\",\"Germany\",\"Ghana\",\"Gibraltar\",\"Greece\",\"Greenland\",\"Grenada\",\"Guadeloupe\",\"Guam\",\"Guatemala\",\"Guinea\",\"Guinea-Bissau\",\"Guyana\",\"Haiti\",\"Heard Island and McDonald Islands\",\"Honduras\",\"Hong Kong\",\"Hungary\",\"Iceland\",\"India\",\"Indonesia\",\"Iran\",\"Iraq\",\"Ireland\",\"Israel\",\"Italy\",\"Jamaica\",\"Japan\",\"Jordan\",\"Kazakhstan\",\"Kenya\",\"Kiribati\",\"Korea\",\"Korea (North)\",\"Kuwait\",\"Kyrgyzstan\",\"Laos\",\"Latvia\",\"Lebanon\",\"Lesotho\",\"Liberia\",\"Libya\",\"Liechtenstein\",\"Lithuania\",\"Luxembourg\",\"Macao\",\"Macedonia\",\"Madagascar\",\"Malawi\",\"Malaysia\",\"Maldives\",\"Mali\",\"Malta\",\"Marshall Islands\",\"Martinique\",\"Mauritania\",\"Mauritius\",\"Mayotte\",\"Mexico\",\"Moldova\",\"Monaco\",\"Mongolia\",\"Montenegro\",\"Montserrat\",\"Morocco\",\"Mozambique\",\"Myanmar\",\"Namibia\",\"Nauru\",\"Nepal\",\"Netherlands\",\"Netherlands Antilles\",\"New Caledonia\",\"New Zealand\",\"Nicaragua\",\"Niger\",\"Nigeria\",\"Niue\",\"Norfolk Island\",\"Northern Mariana Islands\",\"Norway\",\"Pakistan\",\"Palau\",\"Palestinian Territory\",\"Panama\",\"Papua New Guinea\",\"Paraguay\",\"Peru\",\"Philippines\",\"Pitcairn\",\"Poland\",\"Portugal\",\"Puerto Rico\",\"Qatar\",\"Reunion\",\"Romania\",\"Russian Federation\",\"Rwanda\",\"S. Georgia and S. Sandwich Islands\",\"Saint Helena\",\"Saint Kitts and Nevis\",\"Saint Lucia\",\"Saint Pierre and Miquelon\",\"Saint Vincent and the Grenadines\",\"Samoa\",\"San Marino\",\"Sao Tome and Principe\",\"Saudi Arabia\",\"Senegal\",\"Serbia\",\"Seychelles\",\"Sierra Leone\",\"Singapore\",\"Slovak Republic\",\"Slovenia\",\"Solomon Islands\",\"Somalia\",\"South Africa\",\"South Sudan\",\"Spain\",\"Sri Lanka\",\"Sudan\",\"Sultanate of Oman\",\"Suriname\",\"Svalbard and Jan Mayen\",\"Swaziland\",\"Sweden\",\"Switzerland\",\"Syria\",\"Taiwan\",\"Tajikistan\",\"Tanzania\",\"Thailand\",\"Timor-Leste\",\"Togo\",\"Tokelau\",\"Tonga\",\"Trinidad and Tobago\",\"Tunisia\",\"Turkey\",\"Turkmenistan\",\"Turks and Caicos Islands\",\"Tuvalu\",\"Uganda\",\"Ukraine\",\"United Arab Emirates\",\"United Kingdom\",\"United States\",\"Uruguay\",\"Uzbekistan\",\"Vanuatu\",\"Vatican City State (Holy See)\",\"Venezuela\",\"Viet Nam\",\"Virgin Islands (British)\",\"Virgin Islands (U.S.)\",\"Wallis and Futuna\",\"Western Sahara\",\"Yemen\",\"Yugoslavia\",\"Zambia\",\"Zimbabwe\"],\"INDUSTRY\":[\"-None-\",\"Accounting\",\"Administration\",\"Advertising\",\"Agriculture\",\"Airline - Aviation\",\"Architecture & Construction\",\"Arts & Graphics\",\"Automotive\",\"Banking\",\"Biotechnology\",\"Broadcasting\",\"Business Management\",\"Catering\",\"Charity\",\"Chemicals\",\"Communications\",\"Computer\",\"Construction\",\"Consulting\",\"Consumer\",\"Cosmetics\",\"Customer Service\",\"Defence\",\"Design\",\"Education\",\"Electronics\",\"Employment - Recruiting - Staffing\",\"Energy and Utilities\",\"Engineering\",\"Entertainment\",\"Environmental\",\"Exercise - Fitness\",\"Export/Import\",\"FMCG/Foods/Beverage\",\"Fashion\",\"Fertilizers/Pesticides\",\"Financial Services\",\"Furniture\",\"Gas\",\"Gems & Jewellery\",\"Government & Public Sector\",\"Government/Military\",\"Grocery\",\"HVAC\",\"Hardware\",\"Health Care\",\"Hospitality\",\"Hotels and Lodging\",\"Human Resources\",\"IT Services\",\"Import - Export\",\"Industrial\",\"Installation\",\"Insurance\",\"Internet Services\",\"Landscaping\",\"Legal\",\"Leisure and Sport\",\"Library Science\",\"Logistics\",\"Management\",\"Manufacturing\",\"Marine\",\"Maritime\",\"Marketing\",\"Media\",\"Medical\",\"Merchandising\",\"Metals\",\"Mining\",\"Mortgage\",\"NGO/Social Services\",\"Newspaper\",\"Nonprofit Charitable Organizations\",\"Oil & Gas\",\"Other\",\"Other/Not Classified\",\"Paper\",\"Personal and Household Services\",\"Pet Store\",\"Pharma\",\"Pharma/Biotech/Clinical Research\",\"Polymer / Plastic / Rubber\",\"Printing/Packaging/Publishing\",\"Property & Real Estate\",\"Public Relations\",\"Public Sector and Government\",\"Real Estate\",\"Real Estate and Property\",\"Real Estate/Property Management\",\"Recreation\",\"Recruitment/Employment Firm\",\"Rental Services\",\"Repair / Maintenance Services\",\"Research & Development\",\"Restaurant/Food Services\",\"Retail\",\"Retail & Wholesale\",\"Sales - Marketing\",\"Science & Technology\",\"Security and Surveillance\",\"Security/Law Enforcement\",\"Semiconductor\",\"Services - Corporate B2B\",\"Shipping/Marine\",\"Social Services\",\"Sports Leisure & Lifestyle\",\"Sports and Physical Recreation\",\"Staffing/Employment Agencies\",\"Technology\",\"Telecommunications\",\"Textiles/Garments/Accessories\",\"Trade and Services\",\"Training\",\"Transportation\",\"Travel\",\"Travel and Tourism\",\"Tyres\",\"Utilities\",\"Waste Management\",\"Wholesale Trade/Import-Export\",\"Wireless\",\"Wood / Fibre / Paper\"],\"JO_DESIGNATION\":[\"-None-\",\"Developer\",\"Product Lead\",\"Product Manager\",\"Technical Manager\",\"Web Designer\"],\"POTENTIALTYPE\":[\"-None-\",\"Any\",\"Contract\",\"Freelance\",\"Full time\",\"Part time\",\"Permanent\",\"Seasonal\",\"Temporary\",\"Training\",\"Volunteer\"],\"TAGS\":[]}",
+		"isOutboundAllowed": false
+	},
+	"associatedTagsDetail": [],
+	"TransitionDetails": {
+		"Transitions": [],
+		"isOnStatusField": "false",
+		"Module": "Potentials"
+	},
+	"isHideSS": false,
+	"currencyDetails": {},
+	"changeOwnerPermission": true,
+	"jobTemplatesArr": [
+		{
+			"isTemplateAvail": "true",
+			"systemdefined": "true",
+			"jobTemplates": [
+				{
+					"createdinfo": {},
+					"skillSet": "[{\"level\":\"20\",\"name\":\"Management\"},{\"level\":\"80\",\"name\":\"Microsoft Excel\"},{\"level\":\"20\",\"name\":\"Accounting\"},{\"level\":\"80\",\"name\":\"Investments\"},{\"level\":\"20\",\"name\":\"Bookkeeping\"},{\"level\":\"20\",\"name\":\"Data Entry\"},{\"level\":\"20\",\"name\":\"General Ledger\"},{\"level\":\"20\",\"name\":\"Bank Reconciliation\"},{\"level\":\"80\",\"name\":\"Microsoft Office\"},{\"level\":\"80\",\"name\":\"Auditing\"}]",
+					"templateName": "Accountant",
+					"clientName": "-None-",
+					"modifiedinfo": {},
+					"industry": "Accounting",
+					"workExp": "-None-",
+					"skillSetName": "Accounting",
+					"templateID": "784990000000205004",
+					"systemtemplate": "true"
+				},
+				{
+					"createdinfo": {},
+					"skillSet": "[{\"level\":\"20\",\"name\":\"Communication\"},{\"level\":\"80\",\"name\":\"Clinical care\"},{\"level\":\"20\",\"name\":\"Long term care\"},{\"level\":\"80\",\"name\":\"CPR\"},{\"level\":\"80\",\"name\":\"Patient Analysis\"},{\"level\":\"80\",\"name\":\"Medical Procedures\"},{\"level\":\"80\",\"name\":\"Clinical Trails\"},{\"level\":\"20\",\"name\":\"Collaboration\"},{\"level\":\"20\",\"name\":\"Monitoring\"},{\"level\":\"20\",\"name\":\"First Aid\"}]",
+					"templateName": "Registered Nurse",
+					"clientName": "-None-",
+					"modifiedinfo": {},
+					"industry": "Health Care",
+					"workExp": "-None-",
+					"skillSetName": "Nursing",
+					"templateID": "784990000000205006",
+					"systemtemplate": "true"
+				},
+				{
+					"createdinfo": {},
+					"skillSet": "[{\"level\":\"20\",\"name\":\"Cooking\"},{\"level\":\"80\",\"name\":\"Driving\"},{\"level\":\"20\",\"name\":\"First Aid\"},{\"level\":\"20\",\"name\":\"Baby Care\"},{\"level\":\"20\",\"name\":\"CPR\"},{\"level\":\"20\",\"name\":\"Hygiene\"}]",
+					"templateName": "Nanny",
+					"clientName": "-None-",
+					"modifiedinfo": {},
+					"industry": "Medical",
+					"workExp": "-None-",
+					"skillSetName": "Child Care",
+					"templateID": "784990000000205008",
+					"systemtemplate": "true"
+				},
+				{
+					"createdinfo": {},
+					"skillSet": "[{\"level\":\"80\",\"name\":\"SEO\"},{\"level\":\"80\",\"name\":\"Communication\"},{\"level\":\"20\",\"name\":\"Leadership\"},{\"level\":\"20\",\"name\":\"MS Office\"},{\"level\":\"20\",\"name\":\"Customer Lifecycle\"},{\"level\":\"20\",\"name\":\"Sales process\"},{\"level\":\"80\",\"name\":\"Google Analytics\"},{\"level\":\"80\",\"name\":\"Digital Marketing\"},{\"level\":\"20\",\"name\":\"Consulting\"},{\"level\":\"20\",\"name\":\"Business Development\"}]",
+					"templateName": "Sales Executive",
+					"clientName": "-None-",
+					"modifiedinfo": {},
+					"industry": "Sales - Marketing",
+					"workExp": "-None-",
+					"skillSetName": "Sales Execution",
+					"templateID": "784990000000205010",
+					"systemtemplate": "true"
+				},
+				{
+					"createdinfo": {},
+					"skillSet": "[{\"level\":\"20\",\"name\":\"Management\"},{\"level\":\"20\",\"name\":\"Content Writing\"},{\"level\":\"20\",\"name\":\"Communication\"},{\"level\":\"20\",\"name\":\"Customer Lifecycle\"},{\"level\":\"80\",\"name\":\"Advertising\"},{\"level\":\"80\",\"name\":\"Online Marketing\"},{\"level\":\"80\",\"name\":\"Social Media Marketing\"},{\"level\":\"80\",\"name\":\"Marketing Automation\"},{\"level\":\"80\",\"name\":\"Campaigns\"},{\"level\":\"20\",\"name\":\"Marketing Funnel\"}]",
+					"templateName": "Marketing Executive",
+					"clientName": "-None-",
+					"modifiedinfo": {},
+					"industry": "Marketing",
+					"workExp": "-None-",
+					"skillSetName": "Marketing",
+					"templateID": "784990000000205012",
+					"systemtemplate": "true"
+				},
+				{
+					"createdinfo": {},
+					"skillSet": "[]",
+					"templateName": "Software Engineer",
+					"clientName": "-None-",
+					"modifiedinfo": {},
+					"industry": "Computer",
+					"workExp": "-None-",
+					"skillSetName": "-None-",
+					"templateID": "784990000000205014",
+					"systemtemplate": "true"
+				}
+			],
+			"folderName": "Public Job Templates",
+			"folderId": "784990000000205001",
+			"STAFFINGTYPE": 1,
+			"folderDeleteRestriction": "true"
+		}
+	],
+	"isLayoutAccessible": true,
+	"DatePattern": "MM/dd/yyyy"
+}

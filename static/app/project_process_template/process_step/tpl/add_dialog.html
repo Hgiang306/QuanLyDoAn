@@ -1,0 +1,130 @@
+<div class="row" style="margin-left: 1rem;">
+    <div class="col-md-12">
+        <div class="row d-flex justify-content-center mt-1">
+            <div class="col-md-9 col-sm-12 mt-3">
+                <!-- <div class="card-box" style="margin-bottom:100px ;"> -->
+                <div class="form-group row">
+                    <label class="col-md-4 col-form-label">
+                        Tên bước tiến hành<span class="text-danger">*</span>
+                        <!-- <span class="text-danger">*</span> -->
+                    </label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" id="name" value="" data-bind="value:name"
+                            placeholder="Tên bước tiến hành">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-md-4 col-form-label" for="assignee_id">
+                        Người thực hiện
+                    </label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" id="assignee_id">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-md-4 col-form-label" for="verifier_id">
+                        Người nghiệm thu
+                    </label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" id="verifier_id">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-md-4 col-form-label">
+                        Thời gian thực hiện
+                        <!-- <span class="text-danger">*</span> -->
+                    </label>
+                    <div class="col-md-4">
+                        <input type="text" class="form-control" id="start_time">
+                    </div>
+                    <div class="col-md-4">
+                        <input type="text" class="form-control" id="end_time">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-md-4">
+                        Bước chính:
+                    </label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" placeholder="Bước chính" id="parent_process_step_id"
+                            data-bind="value:parent_process_step_id">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-12 col-form-label" for="description">
+                        Mô tả
+                    </label>
+                    <div class="col-12">
+                        <textarea type="text" class="form-control" id="description" data-bind="value:description"
+                            cols="30" rows="2"></textarea>
+                        <!-- <input type="text" class="form-control" id="description" data-bind="value:description"> -->
+                    </div>
+                </div>
+
+                <!-- </div> -->
+            </div>
+            <div class="col-md-3 col-sm-12 mt-3">
+                <div class="form-group row">
+                    <!-- <label class="col-md-4">
+                    Mã công việc/Ưu tiên<span class="text-danger">*</span>
+                </label> -->
+                    <div class="col-md-12 col-sm-6">
+                        <input type="text" class="form-control" id="code" placeholder="Mã bước tiến hành"
+                            data-bind="value:code">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-md-12 col-sm-6 col-form-label" for="status">
+                        Trạng thái công việc
+                    </label>
+                    <div class="col-md-12 col-sm-6">
+                        <input type="text" class="form-control" id="status" value="" data-bind="value:status">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-md-12 col-sm-6 col-form-label">
+                        Loại công việc
+                    </label>
+                    <div class="col-md-12 col-sm-6">
+                        <input type="text" class="form-control" placeholder="Loại nhiệm vụ" id="task_type"
+                            data-bind="value:type">
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label class="col-md-12 col-sm-6 col-form-label" for="status">
+                        Mức độ ưu tiên
+                    </label>
+                    <div class="col-md-12 col-sm-6">
+                        <input type="text" class="form-control" placeholder="Mức độ ưu tiên" id="priority"
+                            data-bind="value:priority">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="document_table"></div>
+    <div id="process_step_comments">
+
+    </div>
+
+</div>
+
+<div class="row mt-2">
+    <div class="col-12 mb-12 center-item-div">
+
+        <button type="button" id="btn_close" class="btn btn-default btn-sm waves-effect waves-light"><i
+                class="fas fa-chevron-left mr-1"></i>Đóng</button>
+        <button type="button" id="btn_save" class="btn btn-success btn-sm waves-effect waves-light"><i
+                class="far fa-save mr-1"></i>Lưu</button>
+        <button type="button" id="btn_delete" class="btn btn-danger btn-sm waves-effect waves-light"><i
+                class="fas fa-times mr-1"></i> Delete</button>
+
+    </div>
+
+</div>
+
+<!-- <script>
+    function uploadFile(target) {
+        document.getElementById("file-name").innerHTML = target.files[0].name;
+    }
+</script> -->

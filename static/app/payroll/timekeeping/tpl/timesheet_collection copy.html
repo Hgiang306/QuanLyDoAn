@@ -1,0 +1,101 @@
+<div class="card-collection">
+    <div class="header d-flex justify-content-center">
+        <h4 class="page-title text-uppercase text-center text-title" id="title_collection">Category</h4>
+    </div>
+    <div class="container-fluid" id="organization-container">
+        <div class="fade-in">
+            <div class="row">
+                <div class="col col-12">
+                    <div class="nav-tabs-boxed">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="assets" role="tabpanel">
+                                <div class="box box-primary">
+                                    <div class="row">
+                                        <div class="col-md-3 text-right">
+                                            <div class="form-check form-switch form-switch-lg">
+                                                <label class="form-check-label fw-semibold small"
+                                                    for="table_khu_vuc_id">Khu vực</label>
+                                                <input class="form-check-input me-0" id="table_khu_vuc_id"
+                                                    type="checkbox">
+                                            </div>
+                                            <input type="text" class="form-control" id="khu_vuc_id">
+                                        </div>
+                                        <div class="col-md-3 text-right">
+                                            <div class="form-check form-switch form-switch-lg">
+                                                <label class="form-check-label fw-semibold small"
+                                                    for="table_don_vi_id">Đơn vị</label>
+                                                <input class="form-check-input me-0" id="table_don_vi_id"
+                                                    type="checkbox">
+                                            </div>
+                                            <input type="text" class="form-control" id="don_vi_id">
+                                        </div>
+                                        <div class="col-md-3 text-right">
+                                            <div class="form-check form-switch form-switch-lg">
+                                                <label class="form-check-label fw-semibold small"
+                                                    for="table_khoi_ban_id">Khối ban</label>
+                                                <input class="form-check-input me-0" id="table_khoi_ban_id"
+                                                    type="checkbox" checked>
+                                            </div>
+                                            <input type="text" class="form-control" id="khoi_ban_id">
+                                        </div>
+                                        <div class="col-md-3">
+                                            <label for="sheet_year" style="margin-top: 2px;">Năm</label>
+                                            <input type="number" id="sheet_year" class="form-control">
+                                        </div>
+                                        <div class="col-md-3">
+                                            <label for="sheet_month">Tháng</label>
+                                            <input type="number" id="sheet_month" class="form-control">
+                                        </div>
+                                        <div class="col-md">
+                                            <label for="grid_search">Tìm kiếm</label>
+                                            <input type="text" id="grid_search" class="form-control">
+                                        </div>
+                                        <div class="col-md-10 mt-2">
+                                            <!-- <button class="btn btn-sm btn_add" data-toggle="tooltip"
+                                                data-placement="bottom" title="Create" type="button" id="create">
+                                                <span class="las la-plus"></span>
+                                                Add
+                                            </button> -->
+                                            <button class="btn btn-sm btn_add" data-toggle="tooltip"
+                                                data-placement="bottom" title="Export Excel" type="button"
+                                                id="investor_export_excel">
+                                                <i class="las la-print"></i>
+                                                Export Excel
+                                            </button>
+                                            <button class="btn btn-sm btn_add" data-toggle="tooltip"
+                                                data-placement="bottom" title="Refresh" type="button"
+                                                id="refresh_filter">
+                                                <i class="las la-redo-alt"></i>
+                                                Refresh
+                                            </button>
+                                            <button class="btn btn-sm btn_add" data-toggle="tooltip"
+                                                data-placement="bottom" title="Create" type="button" id="clear_filter">
+                                                <i class="las la-sync"></i>
+                                                Clear
+                                            </button>
+                                        </div>
+                                        <div class="col d-flex justify-content-end align-items-end">
+                                            <div class="num_results"></div>
+                                            <div class="col-md-6 nums_per_page" style="margin-left: 1rem;">
+                                                <input type="text" class="form-control" id="nums_per_page">
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12 mb-1">
+                    <div class="container-custom" id="timesheet_container"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 mt-3 mb-12">
+                    <div id="pagination"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

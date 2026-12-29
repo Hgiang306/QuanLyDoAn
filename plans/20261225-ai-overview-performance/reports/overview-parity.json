@@ -1,0 +1,197 @@
+[
+  {
+    "role": "admin",
+    "term": "",
+    "equal": true,
+    "before": {
+      "queries": 660,
+      "ms": 1317.03
+    },
+    "after": {
+      "queries": 3,
+      "ms": 188.14
+    }
+  },
+  {
+    "role": "admin",
+    "term": "term_892c59d2a7",
+    "equal": true,
+    "before": {
+      "queries": 472,
+      "ms": 1165.39
+    },
+    "after": {
+      "queries": 3,
+      "ms": 221.28
+    }
+  },
+  {
+    "role": "admin",
+    "term": "term_579fe5a909",
+    "equal": true,
+    "before": {
+      "queries": 377,
+      "ms": 785.74
+    },
+    "after": {
+      "queries": 3,
+      "ms": 121.0
+    }
+  },
+  {
+    "role": "admin",
+    "term": "term_eebe7b008c",
+    "equal": true,
+    "before": {
+      "queries": 176,
+      "ms": 432.69
+    },
+    "after": {
+      "queries": 3,
+      "ms": 105.89
+    }
+  },
+  {
+    "role": "admin",
+    "term": "term_ad0b455fdc",
+    "equal": true,
+    "before": {
+      "queries": 186,
+      "ms": 384.48
+    },
+    "after": {
+      "queries": 3,
+      "ms": 110.38
+    }
+  },
+  {
+    "role": "lecturer",
+    "term": "",
+    "equal": true,
+    "before": {
+      "queries": 7,
+      "ms": 72.46
+    },
+    "after": {
+      "queries": 3,
+      "ms": 112.76
+    }
+  },
+  {
+    "role": "lecturer",
+    "term": "term_892c59d2a7",
+    "equal": true,
+    "before": {
+      "queries": 7,
+      "ms": 76.31
+    },
+    "after": {
+      "queries": 3,
+      "ms": 78.23
+    }
+  },
+  {
+    "role": "lecturer",
+    "term": "term_579fe5a909",
+    "equal": true,
+    "before": {
+      "queries": 7,
+      "ms": 77.46
+    },
+    "after": {
+      "queries": 3,
+      "ms": 83.25
+    }
+  },
+  {
+    "role": "lecturer",
+    "term": "term_eebe7b008c",
+    "equal": true,
+    "before": {
+      "queries": 6,
+      "ms": 111.62
+    },
+    "after": {
+      "queries": 3,
+      "ms": 74.05
+    }
+  },
+  {
+    "role": "lecturer",
+    "term": "term_ad0b455fdc",
+    "equal": true,
+    "before": {
+      "queries": 7,
+      "ms": 70.1
+    },
+    "after": {
+      "queries": 3,
+      "ms": 82.24
+    }
+  },
+  {
+    "role": "student",
+    "term": "",
+    "equal": true,
+    "before": {
+      "queries": 375,
+      "ms": 716.82
+    },
+    "after": {
+      "queries": 3,
+      "ms": 115.69
+    }
+  },
+  {
+    "role": "student",
+    "term": "term_892c59d2a7",
+    "equal": true,
+    "before": {
+      "queries": 470,
+      "ms": 905.38
+    },
+    "after": {
+      "queries": 3,
+      "ms": 108.38
+    }
+  },
+  {
+    "role": "student",
+    "term": "term_579fe5a909",
+    "equal": true,
+    "before": {
+      "queries": 375,
+      "ms": 722.46
+    },
+    "after": {
+      "queries": 3,
+      "ms": 113.79
+    }
+  },
+  {
+    "role": "student",
+    "term": "term_eebe7b008c",
+    "equal": true,
+    "before": {
+      "queries": 174,
+      "ms": 382.49
+    },
+    "after": {
+      "queries": 3,
+      "ms": 101.64
+    }
+  },
+  {
+    "role": "student",
+    "term": "term_ad0b455fdc",
+    "equal": true,
+    "before": {
+      "queries": 184,
+      "ms": 421.08
+    },
+    "after": {
+      "queries": 3,
+      "ms": 101.31
+    }
+  }
+]

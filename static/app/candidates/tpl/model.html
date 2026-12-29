@@ -1,0 +1,286 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Candidates</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#candidates/collection">List Candidates</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-12">
+    <div class="white-box form-horizontal form-material">
+      <h3 class="float-right">
+        <div block-bind="toolbar"></div>
+      </h3>
+      <div class="row">
+        <div class="col-lg-12">
+          <h4>Basic Info</h4>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Email
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:email"
+                />
+              </div>
+
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Website</div>
+                <input
+                  for="job_title"
+                  type="text"
+                  class="form-control form-control-line"
+                  id="job_title"
+                  data-bind="value:website"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Secondary Email</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:email2"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Name
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:name"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Phone</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:phone"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Fax</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:fax"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-12">
+            <h4>Address Information</h4>
+            <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+              <div class="row mb-4">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Address</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:address"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Country</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    id="country_id"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+              <div class="row mb-4">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Province</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:province"
+                  />
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                  <div class="text-gray">Postal Code</div>
+                  <input
+                    type="text"
+                    class="form-control form-control-line"
+                    data-bind="value:postal_code"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <h4>Professional Details</h4>
+              <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+                <div class="row mb-4">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Experience in Years</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:experience"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Current Job Title</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      id="current_job"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Expected Salary</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:expected_salary"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Skill Set</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:skill_set"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Skype ID</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:skype_id"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+                <div class="row mb-4">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Highest Qualification Held</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:qualification"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Current Employer</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      id="current_employer"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Current Salary</div>
+                    <input
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:current_salary"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-gray">Additional Info</div>
+                    <textarea
+                      type="text"
+                      class="form-control form-control-line"
+                      data-bind="value:additional_info"
+                      rows="3"
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <h4>Education Details</h4>
+              <div id="education-detail-add">Add</div>
+
+              <table>
+                <thead>
+                  <tr>
+                    <th>Institute / School</th>
+                    <th>Major / Department</th>
+                    <th>Degree</th>
+                    <th>Duration</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody
+                  id="education-detail-container"
+                  data-bind="list:education_details"
+                ></tbody>
+              </table>
+            </div>
+            <div class="col-lg-12">
+              <h4>Experience Details</h4>
+              <div id="experience-detail-add">Add</div>
+
+              <table>
+                <thead>
+                  <tr>
+                    <th>Occupation / Title</th>
+                    <th>Company</th>
+                    <th>Summary</th>
+                    <th>Work Duration</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody
+                  id="experience-detail-container"
+                  data-bind="list:experience_details"
+                ></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+    }
+    button {
+        display: block;
+        margin: 20px auto;
+      }
+
+    th,
+    td {
+        padding: 8px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #f2f2f2;
+    }
+  </style>
+</div>

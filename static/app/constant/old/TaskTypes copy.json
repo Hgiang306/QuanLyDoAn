@@ -1,0 +1,15 @@
+[
+    {
+        "value":1,
+        "text":"Yêu cầu",
+        "elem":"Story"
+    },{
+        "value":2,
+        "text":"Vấn đề",
+        "elem": "Issue"
+    },{
+        "value":3,
+        "text":"Lỗi",
+        "elem":"Bug"
+    }
+]

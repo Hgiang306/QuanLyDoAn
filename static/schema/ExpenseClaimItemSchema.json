@@ -1,0 +1,46 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "claim_id": {
+        "type": "string"
+    },
+    "project_id": {
+        "type": "string"
+    },
+    "item_name": {
+        "type": "string"
+    },
+    "amount": {
+        "type": "number"
+    },
+    "currency_id": {
+        "type": "string"
+    },
+    "currency_no": {
+        "type": "string"
+    },
+    "description": {
+        "type": "string"
+    },
+    "action_time": {
+        "type": "number"
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "display_name": {
+        "type": "string",
+        "length": 255
+    },
+    "phone": {
+        "type": "string",
+        "length": 50
+    },
+    "email": {
+        "type": "string",
+        "length": 100
+    },
+    "role": {
+        "type": "string"
+    },
+    "birthday": {
+        "type": "datetime"
+    },
+    "gender": {
+        "type": "string",
+        "length": 20
+    },
+    "avatar_url": {
+        "type": "string",
+        "length": 255
+    },
+    "department": {
+        "type": "string",
+        "length": 50
+    },
+    "signature": {
+        "type": "string"
+    },
+    "address_street": {
+        "type": "string",
+        "length": 150
+    },
+    "address_city": {
+        "type": "string",
+        "length": 100
+    },
+    "address_state": {
+        "type": "string",
+        "length": 100
+    },
+    "address_country": {
+        "type": "string",
+        "length": 25
+    },
+    "address_postalcode": {
+        "type": "string",
+        "length": 10
+    },
+    "tz": {
+        "type": "string",
+        "length": 30
+    },
+    "theme": {
+        "type": "string",
+        "length": 100
+    },
+    "language": {
+        "type": "string",
+        "length": 36
+    },
+    "time_zone": {
+        "type": "string",
+        "length": 200
+    },
+    "config_data": {
+        "type": "json"
+    },
+    "currency_id": {
+        "type": "string"
+    },
+    "currency": {
+        "type": "dict"
+    },
+    "user_groups": {
+        "type": "list"
+    }
+}

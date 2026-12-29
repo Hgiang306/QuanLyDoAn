@@ -1,0 +1,60 @@
+{
+  "measured_at": "2026-12-23T01:05:05+07:00",
+  "fixture_version": "k15-authored-v1",
+  "label_status": "assistant_authored_not_teacher_reviewed",
+  "policy": {
+    "version": "tfidf-v2-concepts-review-only-35-60",
+    "yellow_min_pct": 35,
+    "red_min_pct": 60,
+    "calibration_status": "provisional",
+    "score_kind": "text_similarity_not_probability",
+    "score_precision_decimals": 2
+  },
+  "corpus_size": 8,
+  "business_families": 5,
+  "scope": "K15 only; five business families, eight frozen source topics including two demo distractors",
+  "adjudicated_acceptance": false,
+  "partition_note": "Challenge added after algorithm frozen; earlier validation was inspected during development. All labels remain assistant-authored and correlated by family, not independent teacher adjudication.",
+  "fingerprint": "66c87ab91f4dc30a94b5bbd68481027ff0ff682d70c36b17e6e5c399a390e130",
+  "results": {
+    "calibration": {
+      "cases": 16,
+      "duplicate_cases": 10,
+      "different_cases": 6,
+      "overlap_cases": 0,
+      "retrieval_at_3_pct": 100.0,
+      "target_warning_at_3_count": 10,
+      "target_warning_at_3_pct": 100.0,
+      "false_warnings_count": 0,
+      "false_warning_rate_pct": 0.0,
+      "precision_strict_synthetic_pct": 100.0,
+      "overlap_target_reviewed_at_3_count": 0
+    },
+    "validation": {
+      "cases": 34,
+      "duplicate_cases": 20,
+      "different_cases": 10,
+      "overlap_cases": 4,
+      "retrieval_at_3_pct": 100.0,
+      "target_warning_at_3_count": 20,
+      "target_warning_at_3_pct": 100.0,
+      "false_warnings_count": 0,
+      "false_warning_rate_pct": 0.0,
+      "precision_strict_synthetic_pct": 100.0,
+      "overlap_target_reviewed_at_3_count": 2
+    },
+    "challenge": {
+      "cases": 20,
+      "duplicate_cases": 10,
+      "different_cases": 10,
+      "overlap_cases": 0,
+      "retrieval_at_3_pct": 100.0,
+      "target_warning_at_3_count": 9,
+      "target_warning_at_3_pct": 90.0,
+      "false_warnings_count": 0,
+      "false_warning_rate_pct": 0.0,
+      "precision_strict_synthetic_pct": 100.0,
+      "overlap_target_reviewed_at_3_count": 0
+    }
+  }
+}

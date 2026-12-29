@@ -1,0 +1,51 @@
+{
+  "scope": "Historical single-target development set, not teacher-adjudicated",
+  "positive_cases": 24,
+  "target_hits_at_3": 23,
+  "target_warning_at_3": 22,
+  "target_warning_at_3_pct": 91.67,
+  "negative_cases": 5,
+  "negative_warnings": 1,
+  "negative_scores": [
+    [
+      "Ứng dụng thực tế ảo tăng cường AR tham q",
+      22.27
+    ],
+    [
+      "Phần mềm quản lý sân cầu lông và đặt lịc",
+      30.5
+    ],
+    [
+      "Hệ thống mô phỏng phản ứng hóa học 3D ch",
+      20.17
+    ],
+    [
+      "Website quản lý phòng khám nha khoa và đ",
+      36.65
+    ],
+    [
+      "Xây dựng ứng dụng Web quản lý cửa hàng t",
+      25.8
+    ]
+  ],
+  "remaining_misses": [
+    [
+      "DATN-011",
+      3,
+      23.19
+    ],
+    [
+      "DATN-K15-01",
+      4,
+      19.26
+    ]
+  ],
+  "policy": {
+    "version": "tfidf-v2-concepts-review-only-35-60",
+    "yellow_min_pct": 35,
+    "red_min_pct": 60,
+    "calibration_status": "provisional",
+    "score_kind": "text_similarity_not_probability",
+    "score_precision_decimals": 2
+  }
+}

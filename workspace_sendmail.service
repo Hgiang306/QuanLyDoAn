@@ -1,0 +1,20 @@
+[Unit]
+Description=Upgo Workspace Services Daemon
+After=network.target
+
+[Service]
+PIDFile=/var/run/upgo-workspace.pid
+EnvironmentFile=/opt/deploy/upgo-workspace/liveenv
+User=ubuntu
+Group=ubuntu
+RuntimeDirectory=upgoworkspace
+WorkingDirectory=/opt/deploy/upgo-workspace/repo/
+ExecStart=/opt/deploy/upgo-workspace/bin/python manage.py send_mail_message
+ExecReload=/bin/kill -s HUP $MAINPID
+ExecStop=/bin/kill -s TERM $MAINPID
+PrivateTmp=true
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+#place in to /etc/systemd/system

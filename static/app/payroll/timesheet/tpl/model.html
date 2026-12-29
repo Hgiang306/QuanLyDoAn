@@ -1,0 +1,177 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title" data-translate="Timesheet">Timesheet</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#timesheet/collection"><span data-translate="Add">Add</span>
+          <span data-translate="Timesheet">Timesheet</span></a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="top-sticky-container">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+      <div class="bg- text-left">
+        <div class="btn-group toolbar-group">
+          <button type="button" btn-name="back" class="btn btn-default btn-sm waves-effect waves-light">
+            <i class="fas fa-chevron-left mr-1"></i><span data-translate="Back">Back</span></button>
+          <button type="button" btn-name="save" class="btn btn-success btn-sm waves-effect waves-light"><i
+              class="far fa-save mr-1"></i><span data-translate="Save">Save</span></button>
+          <button type="button" btn-name="approve" class="btn btn-info btn-sm waves-effect waves-light"><i
+              class="fas fa-check-double mr-1"></i><span data-translate="Approve">Approve</span></button>
+          <button type="button" btn-name="delete" class="btn btn-danger btn-sm waves-effect waves-light"><i
+              class="fas fa-times mr-1"></i> <span data-translate="Delete">Delete</span></button>
+        </div>
+        <button class="btn btn-dark btn-sm ms-2 custom_dialog_container" id="btn_extention">
+          <i class="fas fa-sliders mr-2"></i> <span data-translate="Extension">Extension</span>
+          <div class="custom_dialog">
+            <div class="custom_dialog_item" btn-name="generate_details">
+              <i class="fas fa-solid fa-wand-magic-sparkles text-primary mr-2"></i>
+              <span data-translate="Generate_Details">Generate Details</span>
+            </div>
+            <div class="custom_dialog_item" btn-name="btn_import_excel">
+              <i class="fas fa-cloud-upload text-primary mr-2"></i>
+              <span data-translate="Import_excel">Import excel</span>
+            </div>
+            <div class="custom_dialog_item" btn-name="btn_export_excel">
+              <i class="fas fa-cloud-download text-primary mr-2"></i>
+              <span data-translate="Export_excel">Export excel</span>
+            </div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bootstrap-css model-view-body">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="white-box form-horizontal form-material">
+        <div class="row">
+          <div class="col-12 text-left">
+            <div class="label-timesheet">
+              <label class="arrow-toggle" for="infomation" data-translate="Infomation">Infomation</label>
+            </div>
+          </div>
+        </div>
+        <div class="row pb-5 mb-5" data-container="infomation_container">
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 mx-auto">
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Department">Department</span> <span
+                    class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" id="department_id" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Employee">Employee</span> <span
+                    class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" id="employee_id" />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Code">Code</span> <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" data-bind="value:code" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Year">Year</span></div>
+                <input type="number" class="form-control form-control-line" data-bind="value:sheet_year"
+                  id="sheet_year" />
+              </div>
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Month">Month</span></div>
+                <input type="number" class="form-control form-control-line" data-bind="value:sheet_month"
+                  id="sheet_month" />
+              </div>
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Day">Day</span></div>
+                <input type="number" class="form-control form-control-line" data-bind="value:sheet_start_day_of_month"
+                  id="sheet_start_day_of_month" min="1" max="31" />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Start_time">Start time</span></div>
+                <input type="text" class="form-control form-control-line" id="start_time" />
+                <i class="fas fa-calendar-alt datetime-icon"></i>
+              </div>
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="End_time">End time</span></div>
+                <input type="text" class="form-control form-control-line" id="end_time" />
+                <i class="fas fa-calendar-alt datetime-icon"></i>
+              </div>
+            </div>
+
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Note">Note</span></div>
+                <textarea name="note" id="note" cols="30" rows="3" data-bind="value:note"></textarea>
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Status">Status</span></div>
+                <input type="text" class="form-control form-control-line" readonly data-bind="value:status" />
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="row" data-key="label">
+          <div class="col-12 text-left">
+            <div class="label-timesheet">
+              <label class="arrow-toggle" for="timesheet"><span data-translate="Timesheet">Timesheet</span>
+                <span data-translate="Details">Details</span></label>
+            </div>
+          </div>
+          <div class="col-lg-11 col-md-11 col-12 mx-auto" data-key="container">
+            <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+              <div class="text-gray"><span data-translate="Workdays">Workdays</span></div>
+              <div type="text" class="form-control form-control-line" data-bind="text:workdays"></div>
+            </div>
+            <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+              <div class="text-gray"><span data-translate="Total_Workdays">Total Workdays</span></div>
+              <div type="text" class="form-control form-control-line" data-bind="text:total_workdays"></div>
+            </div>
+            <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+              <div class="text-gray"><span data-translate="Standard_Workdays">Standard Workdays</span></div>
+              <div type="text" class="form-control form-control-line" data-bind="text:standard_workdays"></div>
+            </div>
+            <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+              <div class="text-gray"><span data-translate="Paid_Leave_Days">Paid Leave Days</span></div>
+              <div type="text" class="form-control form-control-line" data-bind="text:paid_leave_days"></div>
+            </div>
+          </div>
+        </div>
+        <div class="row pb-2 mb-2 expandable_selectize_cont" data-container="details_container">
+          <div class="col-lg-11 col-md-11 col-sm-12 col-xs-12 mx-auto">
+            <div id="details_container" class="container-custom px-0"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bootstrap-css bottom-sticky-container">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 px-5">
+      <div class="row">
+        <div class="col-lg-11 col-md-11 col-sm-12 col-xs-12 mx-auto">
+          <div class="bottom-scrollbar" id="bottom_scrollbar">
+            <div id="bottom_scrollbar_inner"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

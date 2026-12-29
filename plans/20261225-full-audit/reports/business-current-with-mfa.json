@@ -1,0 +1,19 @@
+{
+  "measured_at": "2026-12-25T06:58:09+00:00",
+  "rubric": "current_copy",
+  "tests_run": 8,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 26.43,
+  "workers": 2,
+  "smtp_enabled": false,
+  "original_settings_unchanged": true,
+  "fixture_remaining": {
+    "employees": 0,
+    "projects": 0,
+    "posts": 0,
+    "councils": 0
+  },
+  "test_source_sha256": "cd25b4d1598c184601837d27997d4b66a1596b621c53c2b9b9c0e572ae165196"
+}

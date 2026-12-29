@@ -1,0 +1,591 @@
+
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Employee</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#employee/collection">List Employee</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-12">
+    <div class="white-box form-horizontal form-material">
+      <h3 class="box-title">
+        <div block-bind="toolbar"></div>
+      </h3>
+      <h4 class="box-title"></h4>
+      <div class="row">
+        <h4>Basic Information</h4>
+        <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+          <div class="row mb-4">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">
+                Name
+                <span class="text-danger">*</span>
+              </div>
+              <input
+                type="text"
+                class="form-control form-control-line text-right"
+                data-bind="value:name"
+              />
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">
+                Personal Email
+                <span class="text-danger">*</span>
+              </div>
+              <input
+                type="text"
+                class="form-control form-control-line text-right"
+                data-bind="value:email"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12">
+          <div class="row mb-4">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">
+                Mobile_Number
+                <span class="text-danger">*</span>
+              </div>
+              <input
+                type="text"
+                class="form-control form-control-line text-right"
+                data-bind="value:mobile_phone_number"
+              />
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+              <div class="text-gray">
+                Giới tính
+                <span class="text-danger">*</span>
+              </div>
+              <div class="form-check form-check-inline">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="gender"
+                  id="genderMale"
+                  value="1"
+                  
+                />
+                <label class="form-check-label" for="genderMale">Male</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="gender"
+                  id="genderFemale"
+                  value="2"
+                  
+                />
+                <label class="form-check-label" for="genderFemale"
+                  >Female</label
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <h4>Work Information</h4>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Employee ID
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:employee_no"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Official Email
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:other_email"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Location
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:location_id"
+                />
+              </div>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Department
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:department_id"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Designation
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:designation_id"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Reporting To
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:report_to"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value=""
+                    id="managerReport"
+                    data-bind="checked:managerReport"
+                  />
+                  Is a Reporting Manager
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Employee Type
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:employee_type_id"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Employee Level
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:role_id"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <label class="title">Date of Joining</label>
+                <div class="datetime-group">
+                  <input
+                    id="date_of_joining"
+                    type="text"
+                    class="form-control form-control-line"
+                    aria-label=""
+                  />
+                  <i class="fas fa-calendar-alt datetime-icon"></i>
+                </div>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  CTC
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:ctc"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Seat Location
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:seat_location"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Extension
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:work_phone_extension"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Work Experience
+                  <span class="text-danger">*</span>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="work_experience"
+                    id="fresher"
+                    value="fresher"
+                    data-bind="checked:experience"
+                  />
+                  <label class="form-check-label" for="fresher">Fresher</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="work_experience"
+                    id="experienced"
+                    value="experienced"
+                    data-bind="checked:experience"
+                  />
+                  <label class="form-check-label" for="experienced"
+                    >Experienced</label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Thông tin cá nhân -->
+        <div class="row">
+          <h4>Personal Information</h4>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Date of Birth
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:date_of_birth"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Present Address
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:present_address"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value=""
+                    id="present_address"
+                    data-bind="checked:present_address"
+                  />
+                  Permanent Address same as Present Address
+                </div>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Father's Name
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:father_name"
+                />
+              </div>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Mother's Name
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:mother_name"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Hobbies
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:hobbies"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Tình trạng nhân viên
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:gender"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Marital Status
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:marital_status_id"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Permanent Address
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:permanent_address"
+                />
+              </div>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Blood Group
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:blood_id"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Emergency Contact Person
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:emergency_contact_person"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Relationship
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:relationship"
+                />
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Contact Number
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line text-right"
+                  data-bind="value:gender"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <h4>Education</h4>
+        <div class="container">
+          <table id="myTable1">
+            <thead>
+              <tr>
+                <th>Course</th>
+                <th>Institution Name</th>
+                <th>Marks Scored(in %)</th>
+                <th>Year of Completion</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="text" id="course" /></td>
+                <td><input type="text" id="institution_name" /></td>
+                <td><input type="text" id="marks_score" /></td>
+                <td><input type="text" id="year_of_completion" /></td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <button onclick="addRow1()">Add</button>
+        <h4>Experience</h4>
+        <div class="container">
+          <table id="myTable">
+            <thead>
+              <tr>
+                <th>Previous Company Name</th>
+                <th>Designation</th>
+                <th>From</th>
+                <th>To</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="text" id="previous_company_name" /></td>
+                <td><input type="text" id="designation" /></td>
+                <td><input type="text" id="from" /></td>
+                <td><input type="text" id="to" /></td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <button onclick="addRow()">Add</button>
+        <h4>Assets</h4>
+        <div class="container">
+          <table id="myTable2">
+            <thead>
+              <tr>
+                <th>Asset Type</th>
+                <th>Asset Name</th>
+                <th>Serial no</th>
+                <th>Status</th>
+                <th>Give on</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="text" id="asset_type" /></td>
+                <td><input type="text" id="asset_name" /></td>
+                <td><input type="text" id="serial_no" /></td>
+                <td><input type="text" id="status" /></td>
+                <td><input type="text" id="give_on" /></td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <button onclick="addRow2()">Add</button>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+  }
+
+  .container {
+      display: flex;
+      justify-content: center;
+  }
+  button {
+      display: block;
+      margin: 20px auto;
+    }
+
+  th,
+  td {
+      padding: 8px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+  }
+
+  th {
+      background-color: #f2f2f2;
+  }
+</style>

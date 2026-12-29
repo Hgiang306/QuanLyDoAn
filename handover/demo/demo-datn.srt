@@ -1,0 +1,71 @@
+1
+00:00:02,930 --> 00:00:09,500
+Admin cấu hình ngày mở và hạn G1–G3 theo đợt
+
+2
+00:00:09,500 --> 00:00:13,600
+Sinh viên: G2/G3 chưa được nộp khi mốc trước chưa đạt
+
+3
+00:00:13,600 --> 00:00:17,387
+Sinh viên nộp G1 · phiên bản 1
+
+4
+00:00:17,387 --> 00:00:22,333
+GVHD yêu cầu bổ sung G1
+
+5
+00:00:22,333 --> 00:00:24,521
+Sinh viên nộp G1 · phiên bản 2
+
+6
+00:00:24,521 --> 00:00:29,962
+Nộp lại giữ nguyên tài liệu và nhận xét phiên bản cũ
+
+7
+00:00:29,962 --> 00:00:34,572
+GVHD duyệt đạt G1
+
+8
+00:00:34,572 --> 00:00:38,017
+Sinh viên nộp G2 · phiên bản 1
+
+9
+00:00:38,017 --> 00:00:42,081
+GVHD duyệt đạt G2
+
+10
+00:00:42,081 --> 00:00:46,229
+Sinh viên nộp G3 · phiên bản 1
+
+11
+00:00:46,229 --> 00:00:48,472
+GVHD duyệt đạt G3
+
+12
+00:00:48,472 --> 00:00:53,891
+GVHD: đủ G1/G2/G3; tiếp tục xét hồ sơ bảo vệ
+
+13
+00:00:53,891 --> 00:01:04,320
+Sinh viên nộp hồ sơ cuối kỳ; tài liệu có lịch sử phiên bản
+
+14
+00:01:04,320 --> 00:01:20,744
+Admin phân công phản biện và ba thành viên Hội đồng (qua API nghiệp vụ)
+
+15
+00:01:20,744 --> 00:01:29,110
+Hội đồng: mỗi người chấm phiếu riêng, không xem điểm người khác
+
+16
+00:01:29,110 --> 00:01:35,776
+Admin: đủ mọi phiếu mới tổng hợp; bảng điểm giữ snapshot Rubric
+
+17
+00:01:35,776 --> 00:01:42,171
+Công bố đồng thời khóa điểm; có chức năng xuất Excel và PDF
+
+18
+00:01:42,171 --> 00:01:48,352
+Sinh viên xem điểm sau công bố · Kết thúc demo dữ liệu tổng hợp

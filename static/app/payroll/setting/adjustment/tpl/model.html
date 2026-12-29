@@ -1,0 +1,76 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Adjustment Details</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#Adjustment/collection">Add Adjustment</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 float-left">
+    <div block-bind="toolbar"></div>
+  </div>
+</div>
+
+<div class="bootstrap-css">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="white-box form-horizontal form-material">
+        <h4 class="box-title"></h4>
+        <div class="row">
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 mx-auto">
+            <div class="row mb-3">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Salary <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" id="salary_id" />
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Code">Code</span> <span class="text-danger">*</span></div>
+                <input type="text" class="form-control form-control-line" data-bind="value:code" />
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Name">Name</span> <span  class="text-danger">*</span> </div>
+                <input type="text" class="form-control form-control-line" data-bind="value:name" />
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"> Value <span class="text-danger">*</span> </div>
+                <input type="number" class="form-control form-control-line" data-bind="value:value" />
+              </div>
+            </div>
+
+            <div class="row mb-3">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"> Adjustment Type <span class="text-danger">*</span> </div>
+                <input type="number" class="form-control form-control-line" data-bind="value:type" />
+              </div>
+            </div>
+
+            <div class="row mb-3">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray"><span data-translate="Note">Note</span></div>
+                <textarea data-bind="value:note" cols="30" rows="3"></textarea>
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Status</div>
+                <input type="text" class="form-control form-control-line" data-bind="value:active" id="active" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

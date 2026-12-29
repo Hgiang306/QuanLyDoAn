@@ -1,0 +1,33 @@
+<section class="v3-mfa-dialog" role="dialog" aria-modal="true" aria-labelledby="mfa-title" id="account-mfa-dialog">
+  <header><div><span class="v3-mfa-eyebrow">BẢO MẬT TÀI KHOẢN</span><h2 id="mfa-title">Bảo mật hai lớp</h2></div><button type="button" data-mfa-close aria-label="Đóng">×</button></header>
+  <p>Liên kết Google Authenticator hoặc Microsoft Authenticator để xác nhận mỗi lần đăng nhập. Bạn có thể tự bật hoặc tắt.</p>
+  <p id="mfa-state" class="v3-mfa-state" role="status">Đang tải…</p>
+  <p id="mfa-remaining"></p>
+  <form id="mfa-form">
+    <label for="mfa-password">Mật khẩu hiện tại</label>
+    <input id="mfa-password" type="password" required autocomplete="current-password">
+    <div id="mfa-setup" hidden>
+      <p>Mở ứng dụng Authenticator → Thêm tài khoản → Quét mã QR này. QR có hiệu lực 10 phút.</p>
+      <img id="mfa-qr" alt="Mã QR liên kết Authenticator">
+      <details><summary>Không quét được? Nhập khóa thủ công</summary><code id="mfa-secret"></code></details>
+    </div>
+    <div id="mfa-factor" hidden>
+      <label for="mfa-code">Mã Authenticator 6 số hoặc mã dự phòng</label>
+      <input id="mfa-code" type="text" maxlength="40" autocomplete="one-time-code" autocapitalize="off" spellcheck="false">
+      <p>Mỗi mã chỉ dùng một lần. Nếu vừa xác nhận, chờ mã mới trong ứng dụng.</p>
+    </div>
+    <div class="v3-mfa-actions">
+      <button id="mfa-start" type="submit" disabled>Bật bảo mật hai lớp</button>
+      <button id="mfa-enable" type="submit" hidden>Xác nhận và bật</button>
+      <button id="mfa-regenerate" type="button" hidden>Tạo mã dự phòng mới</button>
+      <button id="mfa-disable" class="v3-mfa-danger" type="button" hidden>Tắt bảo mật hai lớp</button>
+    </div>
+  </form>
+  <section id="mfa-recovery" hidden>
+    <h3>Lưu mã dự phòng của bạn</h3>
+    <p>Các mã này chỉ hiển thị lần này. Cất ở nơi an toàn, tách khỏi điện thoại. Mỗi mã dùng được một lần thay OTP; vẫn cần mật khẩu.</p>
+    <pre id="mfa-recovery-codes"></pre>
+    <div class="v3-mfa-actions"><button id="mfa-download" type="button">Tải mã dự phòng TXT</button><button type="button" data-mfa-close>Đã lưu, đóng</button></div>
+  </section>
+  <p id="mfa-message" role="status" aria-live="polite"></p>
+</section>

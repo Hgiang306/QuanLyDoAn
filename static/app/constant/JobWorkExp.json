@@ -1,0 +1,27 @@
+[
+  {
+    "value": "Fresher",
+    "text": "Fresher",
+    "elem": "Fresher"
+  },
+  {
+    "value": "0-1 year",
+    "text": "0-1 year",
+    "elem": "0-1 year"
+  },
+  {
+    "value": "1-2 years",
+    "text": "1-2 years",
+    "elem": "1-2 years"
+  },
+  {
+    "value": "4-5 years",
+    "text": "4-5 years",
+    "elem": "4-5 years"
+  },
+  {
+    "value": "5+ years",
+    "text": "5+ years",
+    "elem": "5+ years"
+  }
+]

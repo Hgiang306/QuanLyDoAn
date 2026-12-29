@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#376692"/></marker></defs>
+<rect width="1600" height="930" fill="#f5f8fd"/>
+<g font-family="Arial,DejaVu Sans,sans-serif">
+<text x="65" y="55" font-size="30" font-weight="700" fill="#10365b">Luồng mốc và bảo vệ</text>
+<text x="65" y="88" font-size="19" fill="#536b83">Bắt buộc đủ ba mốc · Không có bỏ qua mốc cho Admin · Mọi gia hạn có lý do</text>
+<path d="M325 280 L450 280" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="350" y="262" font-size="17" fill="#334e68">đã đạt</text>
+<path d="M720 280 L845 280" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="747" y="262" font-size="17" fill="#334e68">đã đạt</text>
+<path d="M1115 280 L1240 280" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="1130" y="262" font-size="17" fill="#334e68">đủ 3 mốc</text>
+<path d="M1390 390 L1390 480 L880 480 L880 570" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="1020" y="464" font-size="17" fill="#334e68">đủ điều kiện</text>
+<path d="M1110 660 L1240 660" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="1130" y="643" font-size="17" fill="#334e68">đủ phiếu</text>
+<path d="M285 390 L285 570" fill="none" stroke="#376692" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="305" y="510" font-size="17" fill="#334e68">yêu cầu bổ sung / gia hạn</text>
+<rect x="55" y="180" width="270" height="210" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="55" y="180" width="270" height="47" rx="12" fill="#123f69"/>
+<text x="73" y="211" fill="white" font-size="22" font-weight="700">G1 · Đề cương</text>
+<text x="73" y="260" fill="#243e56" font-size="19">SV nộp file hoặc link</text>
+<text x="73" y="289" fill="#243e56" font-size="19">GVHD nhận xét/duyệt</text>
+<text x="73" y="318" fill="#243e56" font-size="19">Bản cũ + review giữ lại</text>
+<rect x="450" y="180" width="270" height="210" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="450" y="180" width="270" height="47" rx="12" fill="#123f69"/>
+<text x="468" y="211" fill="white" font-size="22" font-weight="700">G2 · Giữa kỳ</text>
+<text x="468" y="260" fill="#243e56" font-size="19">Chỉ nộp khi G1 đạt</text>
+<text x="468" y="289" fill="#243e56" font-size="19">Kiểm tra kết quả kỹ thuật</text>
+<text x="468" y="318" fill="#243e56" font-size="19">Duyệt hoặc yêu cầu sửa</text>
+<rect x="845" y="180" width="270" height="210" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="845" y="180" width="270" height="47" rx="12" fill="#123f69"/>
+<text x="863" y="211" fill="white" font-size="22" font-weight="700">G3 · Nộp quyển</text>
+<text x="863" y="260" fill="#243e56" font-size="19">Chỉ nộp khi G2 đạt</text>
+<text x="863" y="289" fill="#243e56" font-size="19">Tài liệu kiểm soát chất lượng</text>
+<text x="863" y="318" fill="#243e56" font-size="19">Duyệt hoặc yêu cầu sửa</text>
+<rect x="1240" y="180" width="300" height="210" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="1240" y="180" width="300" height="47" rx="12" fill="#123f69"/>
+<text x="1258" y="211" fill="white" font-size="22" font-weight="700">Hồ sơ bảo vệ</text>
+<text x="1258" y="260" fill="#243e56" font-size="19">Đủ G1/G2/G3 mới xét đạt</text>
+<text x="1258" y="289" fill="#243e56" font-size="19">Hồ sơ có lịch sử phiên bản</text>
+<text x="1258" y="318" fill="#243e56" font-size="19">GVHD xác nhận điều kiện</text>
+<rect x="55" y="570" width="460" height="190" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="55" y="570" width="460" height="47" rx="12" fill="#123f69"/>
+<text x="73" y="601" fill="white" font-size="22" font-weight="700">Chu trình mỗi mốc</text>
+<text x="73" y="650" fill="#243e56" font-size="19">Chưa nộp → Chờ duyệt → Đã đạt</text>
+<text x="73" y="679" fill="#243e56" font-size="19">Cần bổ sung → nộp revision mới</text>
+<text x="73" y="708" fill="#243e56" font-size="19">Hạn theo đợt + gia hạn theo đề tài</text>
+<rect x="650" y="570" width="460" height="190" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="650" y="570" width="460" height="47" rx="12" fill="#123f69"/>
+<text x="668" y="601" fill="white" font-size="22" font-weight="700">G4 · Hội đồng</text>
+<text x="668" y="650" fill="#243e56" font-size="19">Phản biện khác GVHD · lịch HĐ</text>
+<text x="668" y="679" fill="#243e56" font-size="19">Mỗi thành viên chấm phiếu riêng</text>
+<text x="668" y="708" fill="#243e56" font-size="19">Đủ phiếu → tổng hợp → công bố</text>
+<rect x="1240" y="570" width="300" height="190" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="1240" y="570" width="300" height="47" rx="12" fill="#123f69"/>
+<text x="1258" y="601" fill="white" font-size="22" font-weight="700">Chốt kết quả</text>
+<text x="1258" y="650" fill="#243e56" font-size="19">Công bố đồng thời khóa</text>
+<text x="1258" y="679" fill="#243e56" font-size="19">Mở khóa cần lý do</text>
+<text x="1258" y="708" fill="#243e56" font-size="19">Xuất Excel / PDF</text>
+</g></svg>

@@ -1,0 +1,74 @@
+<div class="v3-catalog-page">
+  <!-- KPI Strip -->
+  <div class="v3-edu-kpi-grid" id="catalog-kpi-strip">
+    <div class="v3-edu-kpi-card">
+      <div class="v3-edu-kpi-icon is-blue"><i class="fa-solid fa-building-columns"></i></div>
+      <div class="v3-edu-kpi-body">
+        <div class="v3-edu-kpi-label">Khoa / Viện</div>
+        <div class="v3-edu-kpi-val" id="cat-kpi-faculties">0</div>
+        <div class="v3-edu-kpi-sub">Đơn vị đào tạo</div>
+      </div>
+    </div>
+    <div class="v3-edu-kpi-card">
+      <div class="v3-edu-kpi-icon is-indigo"><i class="fa-solid fa-sitemap"></i></div>
+      <div class="v3-edu-kpi-body">
+        <div class="v3-edu-kpi-label">Bộ môn</div>
+        <div class="v3-edu-kpi-val" id="cat-kpi-departments">0</div>
+        <div class="v3-edu-kpi-sub">Đơn vị chuyên môn</div>
+      </div>
+    </div>
+    <div class="v3-edu-kpi-card">
+      <div class="v3-edu-kpi-icon is-green"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="v3-edu-kpi-body">
+        <div class="v3-edu-kpi-label">Ngành đào tạo</div>
+        <div class="v3-edu-kpi-val" id="cat-kpi-majors">0</div>
+        <div class="v3-edu-kpi-sub">Chuyên ngành cấp bằng</div>
+      </div>
+    </div>
+    <div class="v3-edu-kpi-card is-clickable" id="cat-kpi-eligibility-card" title="Bấm để cấu hình điều kiện GPA & tín chỉ làm ĐATN">
+      <div class="v3-edu-kpi-icon is-amber"><i class="fa-solid fa-shield-halved"></i></div>
+      <div class="v3-edu-kpi-body">
+        <div class="v3-edu-kpi-label">Điều kiện ĐATN</div>
+        <div class="v3-edu-kpi-val v3-edu-kpi-val-sm" id="cat-kpi-eligibility">GPA ≥ 2.0 • ≥ 100 TC</div>
+        <div class="v3-edu-kpi-sub" id="cat-kpi-eligibility-mode">Cảnh báo mềm (không chặn)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tabs + Primary Actions -->
+  <div class="v3-underline-tabs-bar">
+    <div class="v3-underline-tabs" id="catalog-tabs">
+      <button type="button" class="v3-underline-tab active" data-tab="faculties">
+        Khoa / Viện <span class="tab-count" id="tab-cnt-faculties">0</span>
+      </button>
+      <button type="button" class="v3-underline-tab" data-tab="departments">
+        Bộ môn <span class="tab-count" id="tab-cnt-departments">0</span>
+      </button>
+      <button type="button" class="v3-underline-tab" data-tab="majors">
+        Ngành đào tạo <span class="tab-count" id="tab-cnt-majors">0</span>
+      </button>
+    </div>
+
+    <div class="v3-flex v3-gap-8 v3-align-center">
+      <button type="button" class="v3-btn v3-btn-outline" id="btn-catalog-eligibility">
+        <i class="fa-solid fa-sliders"></i> Điều kiện ĐATN
+      </button>
+      <button type="button" class="v3-btn v3-btn-primary" id="btn-catalog-add">
+        <i class="fa-solid fa-plus"></i> <span id="btn-catalog-add-label">Thêm Khoa mới</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Filter Bar -->
+  <div class="v3-edu-filter-bar" id="catalog-filter-bar">
+    <div class="v3-edu-filter-search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="cat-search-input" placeholder="Tìm theo mã hoặc tên...">
+    </div>
+    <div class="v3-edu-filter-selects" id="cat-filter-selects"></div>
+  </div>
+
+  <!-- Table Content Area -->
+  <div id="catalog-content-area"></div>
+</div>
+

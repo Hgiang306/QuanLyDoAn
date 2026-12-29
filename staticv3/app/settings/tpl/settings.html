@@ -1,0 +1,216 @@
+<!-- Actions -->
+<div class="v3-toolbar">
+  <div class="toolbar-right">
+    <span class="v3-badge badge-todo" id="settings-weeks-badge">0 đợt ĐATN</span>
+    <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-toggle-all-settings">
+      <i class="fa-solid fa-expand"></i> Mở tất cả
+    </button>
+    <button type="button" class="v3-btn v3-btn-primary" id="btn-save-settings-page">
+      <i class="fa-solid fa-floppy-disk"></i> Lưu tất cả thiết lập
+    </button>
+  </div>
+</div>
+
+<div class="v3-settings-page-grid">
+  <!-- Card 1: Quản lý các Đợt ĐATN theo Khóa & Năm học -->
+  <div class="v3-card v3-settings-card is-collapsed" data-section="terms">
+    <div class="v3-profile-box-title v3-justify-between v3-flex-wrap v3-gap-10 v3-settings-card-head">
+      <button type="button" class="v3-settings-collapse-trigger" data-target-section="terms" aria-expanded="false" title="Ẩn / hiện mục Quản lý các Đợt ĐATN">
+        <i class="fa-solid fa-chevron-down v3-settings-chevron"></i>
+        <span><i class="fa-regular fa-calendar-days v3-text-primary"></i> Quản lý các Đợt ĐATN theo Năm học &amp; Khóa</span>
+      </button>
+      <div class="v3-settings-head-actions">
+        <button type="button" class="v3-btn v3-btn-sm v3-btn-primary" id="btn-add-new-term">
+          <i class="fa-solid fa-plus"></i> Tạo Đợt ĐATN mới
+        </button>
+      </div>
+    </div>
+    <div class="v3-settings-card-body">
+      <div class="v3-table-container v3-mt-12">
+        <div class="v3-table-scroll">
+          <table class="v3-table-projects">
+            <thead>
+              <tr>
+                <th class="v3-col-stt">#</th>
+                <th>Năm học</th>
+                <th>Khóa</th>
+                <th>Tên đợt</th>
+                <th>Mốc thời gian</th>
+                <th>Số đề tài</th>
+                <th class="v3-col-actions-md">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="settings-terms-tbody"></tbody>
+          </table>
+        </div>
+        <div id="settings-terms-pagination-footer"></div>
+      </div>
+      <div class="v3-term-weeks-preview v3-mt-12" id="cfg-weeks-preview"></div>
+    </div>
+  </div>
+
+  <div class="v3-card v3-settings-card is-collapsed" data-section="milestones">
+    <div class="v3-profile-box-title v3-justify-between v3-flex-wrap v3-gap-10 v3-settings-card-head">
+      <div class="v3-flex v3-gap-8 v3-align-center v3-flex-wrap">
+        <button type="button" class="v3-settings-collapse-trigger" data-target-section="milestones" aria-expanded="false">
+          <i class="fa-solid fa-chevron-down v3-settings-chevron"></i>
+          <span><i class="fa-solid fa-flag-checkered v3-text-primary"></i> Lịch mốc G1–G3 theo đợt</span>
+        </button>
+        <span class="v3-badge v3-badge-cohort" id="settings-active-term-badge-milestones">Chưa chọn đợt</span>
+      </div>
+      <button type="button" class="v3-btn v3-btn-outline v3-btn-sm" id="btn-reload-milestones">Tải lại lịch mốc</button>
+    </div>
+    <div class="v3-settings-card-body">
+      <p class="v3-text-muted v3-text-12">Chọn đợt ở bảng trên hoặc menu bên trái. Lịch áp dụng cho toàn bộ đề tài trong đợt; cần nhập đủ ngày mở và hạn nộp của cả ba mốc.</p>
+      <form id="settings-milestone-form">
+        <fieldset id="settings-ms-editor" class="v3-settings-ms-editor" disabled>
+          <div class="v3-grid-form-3col v3-mt-14" id="settings-ms-fields"></div>
+          <div class="form-group v3-mt-14"><label for="cfg-ms-reason">Lý do thiết lập / thay đổi</label><input class="v3-input" id="cfg-ms-reason" type="text" maxlength="1000" required></div>
+          <button type="submit" class="v3-btn v3-btn-primary" id="btn-save-milestones"><i class="fa-solid fa-floppy-disk"></i> Lưu lịch mốc</button>
+        </fieldset>
+      </form>
+      <p id="settings-ms-status" class="v3-text-12 v3-mt-12" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Card 2: Hạn mức mặc định của đợt đang chọn -->
+  <div class="v3-card v3-settings-card is-collapsed" data-section="limits">
+    <div class="v3-profile-box-title v3-justify-between v3-flex-wrap v3-gap-10 v3-settings-card-head">
+      <div class="v3-flex v3-gap-8 v3-align-center v3-flex-wrap">
+        <button type="button" class="v3-settings-collapse-trigger" data-target-section="limits" aria-expanded="false" title="Ẩn / hiện mục Quy định Hạn mức">
+          <i class="fa-solid fa-chevron-down v3-settings-chevron"></i>
+          <span><i class="fa-solid fa-scale-balanced v3-text-primary"></i> Quy định Hạn mức Mặc định của Đợt</span>
+        </button>
+        <span class="v3-badge v3-badge-cohort" id="settings-active-term-badge-limits">Mặc định chung</span>
+      </div>
+      <span class="v3-text-muted v3-text-11 v3-settings-head-actions">Áp dụng riêng cho đợt đang chọn ở bảng trên</span>
+    </div>
+    <div class="v3-settings-card-body">
+      <div class="v3-grid-form-3col">
+        <div class="form-group">
+          <label for="cfg-max-topics"><i class="fa-solid fa-folder-tree v3-text-primary"></i> Max đề tài mặc định / GVHD *</label>
+          <input type="number" min="1" max="50" id="cfg-max-topics" class="v3-input" value="5">
+          <div class="v3-field-hint">Mức mặc định khi GVHD chưa có chỉ tiêu riêng</div>
+        </div>
+        <div class="form-group">
+          <label for="cfg-max-students-topic"><i class="fa-solid fa-user-group v3-text-success"></i> Max SV / đề tài nhóm *</label>
+          <input type="number" min="1" max="10" id="cfg-max-students-topic" class="v3-input" value="2">
+          <div class="v3-field-hint">Đề tài cá nhân mặc định tối đa 1 SV</div>
+        </div>
+        <div class="form-group">
+          <label for="cfg-max-students-gvhd"><i class="fa-solid fa-users-line v3-text-purple"></i> Tổng SV mặc định / GVHD *</label>
+          <input type="number" min="1" max="100" id="cfg-max-students-gvhd" class="v3-input" value="8">
+          <div class="v3-field-hint">Mức mặc định khi GVHD chưa có chỉ tiêu riêng</div>
+        </div>
+      </div>
+      <div class="v3-settings-lock-row">
+        <label class="v3-settings-lock-toggle" for="cfg-lock-weekly-deadline">
+          <input type="checkbox" id="cfg-lock-weekly-deadline" checked>
+          <span class="v3-settings-lock-text">
+            <strong><i class="fa-solid fa-lock v3-text-warning"></i> Tự động khóa cổng nộp báo cáo tuần sau hạn (23:59 ngày cuối tuần)</strong>
+            <small class="v3-field-hint">Dùng giờ máy chủ (GMT+7) để chặn sinh viên nộp/sửa sau hạn tuần, trừ khi được GVHD hoặc Quản trị viên gia hạn có lưu vết.</small>
+          </span>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3: Thiết lập & Phân bổ chỉ tiêu từng Giảng viên -->
+  <div class="v3-card v3-settings-card is-collapsed" data-section="quotas">
+    <div class="v3-profile-box-title v3-justify-between v3-flex-wrap v3-gap-10 v3-settings-card-head">
+      <div class="v3-flex v3-gap-8 v3-align-center v3-flex-wrap">
+        <button type="button" class="v3-settings-collapse-trigger" data-target-section="quotas" aria-expanded="false" title="Ẩn / hiện mục Phân bổ chỉ tiêu Giảng viên">
+          <i class="fa-solid fa-chevron-down v3-settings-chevron"></i>
+          <span><i class="fa-solid fa-user-gear v3-text-primary"></i> Thiết lập &amp; Phân bổ chỉ tiêu từng Giảng viên</span>
+        </button>
+        <span class="v3-badge v3-badge-cohort" id="settings-active-term-badge-quotas">Mặc định chung</span>
+      </div>
+      <div class="v3-flex v3-gap-8 v3-align-center v3-settings-head-actions">
+        <input type="text" id="settings-lec-search" class="v3-input v3-quota-search" placeholder="Tìm nhanh tên / mã GV...">
+        <button type="button" class="v3-btn v3-btn-sm v3-btn-primary" id="btn-save-lecturer-quotas">
+          <i class="fa-solid fa-check"></i> Lưu chỉ tiêu GVHD
+        </button>
+      </div>
+    </div>
+    <div class="v3-settings-card-body">
+      <div class="v3-table-container v3-mt-12">
+        <div class="v3-table-scroll">
+          <table class="v3-table-projects">
+            <thead>
+              <tr>
+                <th class="v3-col-stt">#</th>
+                <th>Giảng viên</th>
+                <th>Bộ môn / Khoa</th>
+                <th>Số đề tài tối đa</th>
+                <th>Số SV tối đa</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody id="settings-lecturer-stats-tbody"></tbody>
+          </table>
+        </div>
+        <div id="settings-quotas-pagination-footer"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 4: Cấu hình Trọng số & Rubric Chuẩn đầu ra Bảo vệ ĐATN (OBE) -->
+  <div class="v3-card v3-settings-card is-collapsed" data-section="rubric">
+    <div class="v3-profile-box-title v3-justify-between v3-flex-wrap v3-gap-10 v3-settings-card-head">
+      <div class="v3-flex v3-gap-8 v3-align-center v3-flex-wrap">
+        <button type="button" class="v3-settings-collapse-trigger" data-target-section="rubric" aria-expanded="false" title="Ẩn / hiện mục Cấu hình Rubric OBE">
+          <i class="fa-solid fa-chevron-down v3-settings-chevron"></i>
+          <span><i class="fa-solid fa-award v3-text-primary"></i> Cấu hình Trọng số &amp; Rubric Chuẩn đầu ra Bảo vệ ĐATN (OBE)</span>
+        </button>
+        <span class="v3-badge v3-badge-blue" id="cfg-defense-weights-badge">GVHD 30% • GVPB 30% • HĐ 40%</span>
+      </div>
+      <div class="v3-flex v3-gap-8 v3-align-center v3-settings-head-actions">
+        <button type="button" class="v3-btn v3-btn-sm v3-btn-outline" id="btn-cfg-add-clo">
+          <i class="fa-solid fa-plus"></i> Thêm CLO
+        </button>
+        <button type="button" class="v3-btn v3-btn-sm v3-btn-primary" id="btn-save-defense-config">
+          <i class="fa-solid fa-check"></i> Lưu Rubric OBE
+        </button>
+      </div>
+    </div>
+
+    <div class="v3-settings-card-body">
+      <p class="v3-text-muted v3-text-12">Phiên bản hiện tại: <strong id="cfg-defense-version-label">Chưa tải phiên bản</strong>. Rubric mới áp dụng cho đề tài chưa chấm. Bảng điểm đã bắt đầu chấm giữ nguyên tiêu chí, trọng số và phiên bản đã lưu, kể cả khi mở khóa.</p>
+      <div class="v3-grid-form-4col v3-mt-12">
+        <div class="form-group">
+          <label for="cfg-def-wg">Trọng số GVHD (%)</label>
+          <input type="number" min="0" max="100" id="cfg-def-wg" class="v3-input" value="30">
+        </div>
+        <div class="form-group">
+          <label for="cfg-def-wp">Trọng số GV Phản biện (%)</label>
+          <input type="number" min="0" max="100" id="cfg-def-wp" class="v3-input" value="30">
+        </div>
+        <div class="form-group">
+          <label for="cfg-def-wh">Trọng số Hội đồng (%)</label>
+          <input type="number" min="0" max="100" id="cfg-def-wh" class="v3-input" value="40">
+        </div>
+        <div class="form-group">
+          <label for="cfg-def-thresh">Ngưỡng cảnh báo lệch điểm</label>
+          <input type="number" min="0.5" max="10" step="0.5" id="cfg-def-thresh" class="v3-input" value="2">
+        </div>
+      </div>
+
+      <div class="v3-table-container v3-mt-12">
+        <div class="v3-table-scroll">
+          <table class="v3-table-projects">
+            <thead>
+              <tr>
+                <th class="v3-col-stt">#</th>
+                <th class="v3-w-120">Mã CLO</th>
+                <th>Tên tiêu chí đánh giá chuẩn đầu ra (OBE)</th>
+                <th class="v3-w-130">Trọng số (%)</th>
+                <th class="v3-w-70">Xóa</th>
+              </tr>
+            </thead>
+            <tbody id="cfg-def-clo-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

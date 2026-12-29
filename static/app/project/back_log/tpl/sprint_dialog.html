@@ -1,0 +1,72 @@
+<div class="row" id="task_work_log">
+    <div class="col-md-12 text-info text-bold text-center">PROJECT SPRINT</div>
+    <br>
+    <br>
+    <br>
+    <div class="col-md-12">
+        <label class="col-form-label">
+            Project: <span class="text-info" id="project_name"></span>
+        </label>
+    </div>
+    <div class="col-md-12">
+        <div class="form-group">
+            <label class="col-form-label" for="name">
+                Name
+            </label>
+            <input type="text" class="form-control" id="name" sprint-bind="value:name">
+        </div>
+    </div>
+    <div class="col-md-12">
+        <div class="form-group">
+            <label class="col-form-label" for="type">
+                Type
+            </label>
+            <input type="text" class="form-control" id="type">
+        </div>
+    </div>
+
+    <div class="col-md-12">
+        <div class="form-group">
+            <label class="col-form-label" for="start_time">
+                Start time
+            </label>
+            <input type="text" class="form-control" id="start_time">
+            <i class="fas fa-calendar-alt datetime-icon"></i>
+        </div>
+    </div>
+    <div class="col-md-12">
+        <div class="form-group">
+            <label class="col-form-label" for="end_time">
+                End time
+            </label>
+            <input type="text" class="form-control" id="end_time" data-id="sprint-end-time">
+            <div class="form-control bg-light" id="end_time_disable" style="display: none;" data-id="sprint-end-time">
+            </div>
+            <i class="fas fa-calendar-alt datetime-icon"></i>
+        </div>
+    </div>
+    <div class="col-md-12">
+        <div class="form-group">
+            <label class="col-form-label" for="goal">
+                Goal
+            </label>
+            <textarea name="goal" id="goal" cols="30" rows="3" sprint-bind="value:goal"></textarea>
+        </div>
+    </div>
+</div>
+<div class="row mt-2">
+    <div class="col-xs-12 mb-12 center-item-div">
+        <button type="button" data-dialog="project_sprint" data-id="btn_close"
+            class="btn btn-default btn-sm waves-effect waves-light">
+            <i class="fas fa-chevron-left mr-1"></i>Close</button>
+        <button type="button" data-dialog="project_sprint" data-id="btn_apply"
+            class="btn btn-success btn-sm waves-effect waves-light">
+            <i class="far fa-save mr-1"></i>Apply</button>
+        <button type="button" data-dialog="project_sprint" data-id="btn_start"
+            class="btn btn-info btn-sm waves-effect waves-light">
+            <i class="fas fa-crosshairs mr-1"></i>Start</button>
+        <button type="button" data-dialog="project_sprint" data-id="btn_delete"
+            class="btn btn-danger btn-sm waves-effect waves-light">
+            <i class="fas fa-crosshairs mr-1"></i>Delete</button>
+    </div>
+</div>

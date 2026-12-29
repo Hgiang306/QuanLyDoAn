@@ -1,0 +1,35 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "workflow_name": {
+        "type": "string"
+    },
+    "workflow_no": {
+        "type": "string"
+    },
+    "active": {
+        "type": "boolean",
+        "default": true
+    },
+    "auto_trigger_conditions": {
+        "type": "json"
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

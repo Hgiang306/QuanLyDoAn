@@ -1,0 +1,70 @@
+{
+  "id": {
+    "type": "string",
+    "primary": true
+  },
+  "created_at": {
+    "type": "number"
+  },
+  "updated_at": {
+    "type": "number"
+  },
+  "deleted": {
+    "type": "boolean",
+    "default": false
+  },
+  "deleted_at": {
+    "type": "number"
+  },
+  "name": {
+    "type": "string"
+  },
+  "priority": {
+    "type": "number"
+  },
+  "multi_user_assignment": {
+    "type": "string"
+  },
+  "create_by": {
+    "type": "number"
+  },
+  "full_name": {
+    "type": "string"
+  },
+  "request_for": {
+    "type": "string"
+  },
+  "preferred_user_id": {
+    "type": "string"
+  },
+  "effective_date_of_change": {
+    "type": "number"
+  },
+  "description": {
+    "type": "string"
+  },
+  "email": {
+    "type": "string"
+  },
+  "phone": {
+    "type": "string"
+  },
+  "data_access": {
+    "type": "string"
+  },
+  "declaration": {
+    "type": "string"
+  },
+  "contact_name": {
+    "type": "string"
+  },
+  "date_of_approval": {
+    "type": "number"
+  },
+  "approval_status": {
+    "type": "string"
+  },
+  "ticket_status": {
+    "type": "string"
+  }
+}

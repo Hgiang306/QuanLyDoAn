@@ -1,0 +1,125 @@
+<div class="row bg-title">
+  <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+    <h4 class="page-title" id="page_title">Interviews</h4>
+  </div>
+  <div class="col-lg-8 col-sm-8 col-md-8 col-xs-12">
+    <ol class="breadcrumb">
+      <li><a href="#index" data-translate="Dashboard">Dashboard</a></li>
+      <li><a href="#job_opening/collection">List Interview</a></li>
+      <li class="active" data-translate="Detail">Detail</li>
+    </ol>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-12">
+    <div class="white-box form-horizontal form-material">
+      <h3 class="float-right">
+        <div block-bind="toolbar"></div>
+      </h3>
+      <div class="row">
+        <div class="col-lg-12">
+          <h4>Interview Information</h4>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="row mb-4">
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">
+                  Interview Name
+                  <span class="text-danger">*</span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:name"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Client Name</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:client_name"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">From</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  id="start_date"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">To</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  id="to_date"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Interviewer(s)</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  id="interview_id"
+                />
+              </div>
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-gray">Location</div>
+                <input
+                  type="text"
+                  class="form-control form-control-line"
+                  data-bind="value:location"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-8 col-xs-12 ">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">Candidate Name</div>
+              <input
+                type="text"
+                class="form-control form-control-line"
+                id="cadidate_id"
+              />
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">Posting Title</div>
+              <input
+                type="text"
+                class="form-control form-control-line"
+                id="posting_title_id"
+              />
+            </div>
+
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">Interview Owner</div>
+              <input
+                type="text"
+                class="form-control form-control-line"
+                id="interview_owner_id"
+              />
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">Schedule Comments</div>
+              <input
+                type="text"
+                class="form-control form-control-line"
+                data-bind="value:schedule"
+              />
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="text-gray">Assessment Name</div>
+              <input
+                type="text"
+                class="form-control form-control-line"
+                id="assessment_name"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

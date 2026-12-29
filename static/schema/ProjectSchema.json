@@ -1,0 +1,117 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "author_id": {
+        "type": "string"
+    },
+    "project_level": {
+        "type": "number"
+    },
+    "project_level_id": {
+        "type": "string"
+    },
+    "comment_enabled": {
+        "type": "number",
+        "default": 1
+    },
+    "client_id": {
+        "type": "string"
+    },
+    "client_no": {
+        "type": "string"
+    },
+    "client_name": {
+        "type": "string"
+    },
+    "client_type": {
+        "type": "string"
+    },
+    "code": {
+        "type": "string"
+    },
+    "name": {
+        "type": "string",
+        "required": true
+    },
+    "name_for_search": {
+        "type": "string"
+    },
+    "description": {
+        "type": "string"
+    },
+    "project_type_id": {
+        "type": "string"
+    },
+    "status": {
+        "type": "number",
+        "default": 1
+    },
+    "start_date": {
+        "type": "number"
+    },
+    "end_date": {
+        "type": "number"
+    },
+    "product_type": {
+        "type": "number"
+    },
+    "product_name": {
+        "type": "string"
+    },
+    "manager": {
+        "type": "string"
+    },
+    "location": {
+        "type": "string"
+    },
+    "rating_point": {
+        "type": "number",
+        "default": 5
+    },
+    "project_category_id": {
+        "type": "string"
+    },
+    "group_project_id": {
+        "type": "string"
+    },
+    "error_message": {
+        "type": "string"
+    },
+    "is_archive": {
+        "type": "boolean",
+        "default": false
+    },
+    "archive_time": {
+        "type": "number"
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "members": {
+        "type": "list"
+    },
+    "project_type": {
+        "type": "dict"
+    },
+    "project_category": {
+        "type": "dict"
+    },
+    "group_project": {
+        "type": "dict"
+    }
+}

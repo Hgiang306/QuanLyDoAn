@@ -1,0 +1,51 @@
+{
+  "max_topics_per_gvhd": 6,
+  "max_students_per_topic": 3,
+  "max_students_per_gvhd": 8,
+  "term_name": "ĐATN K17",
+  "term_start_date": "2026-12-06",
+  "term_end_date": "2027-02-27",
+  "terms": [
+    {
+      "id": "term_892c59d2a7",
+      "academic_year": "2026-2027",
+      "cohort": "K17",
+      "batch": "Đợt 1",
+      "start_date": "2026-12-06",
+      "end_date": "2027-02-27",
+      "max_topics_per_gvhd": 6,
+      "max_students_per_topic": 3,
+      "max_students_per_gvhd": 8
+    },
+    {
+      "id": "term_579fe5a909",
+      "academic_year": "2026-2027",
+      "cohort": "K17",
+      "batch": "Đợt 2",
+      "start_date": "2026-12-06",
+      "end_date": "2027-02-27"
+    },
+    {
+      "id": "term_eebe7b008c",
+      "academic_year": "2026-2027",
+      "cohort": "K16",
+      "batch": "đợt demo",
+      "start_date": "2026-11-22",
+      "end_date": "2027-02-13",
+      "max_topics_per_gvhd": 6,
+      "max_students_per_topic": 3,
+      "max_students_per_gvhd": 8
+    },
+    {
+      "id": "term_ad0b455fdc",
+      "academic_year": "2025-2026",
+      "cohort": "K15",
+      "batch": "đợt 1",
+      "start_date": "2026-06-01",
+      "end_date": "2026-08-23",
+      "max_topics_per_gvhd": 6,
+      "max_students_per_topic": 3,
+      "max_students_per_gvhd": 8
+    }
+  ]
+}

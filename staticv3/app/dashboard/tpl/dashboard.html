@@ -1,0 +1,151 @@
+<!-- Charts Row 1: Primary Distribution + Stage Donut -->
+<div class="v3-dash-row-main">
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div>
+        <div class="v3-dash-card-title"><i class="fa-solid fa-chart-column v3-text-primary"></i> <span id="dashboard-bar-title">Top Giảng viên Hướng dẫn</span></div>
+        <div class="v3-dash-card-sub" id="dashboard-bar-sub">8 Giảng viên phụ trách nhiều đề tài nhất</div>
+      </div>
+      <div class="v3-flex v3-gap-8 v3-align-center">
+        <select class="v3-select" id="dashboard-chart-groupby" title="Chọn cách nhóm biểu đồ">
+          <option value="top_gvhd">Theo GVHD</option>
+          <option value="batch">Theo Đợt ĐATN</option>
+          <option value="cohort">Theo Khóa SV</option>
+          <option value="stage">Theo Giai đoạn</option>
+        </select>
+        <span class="v3-badge v3-dash-badge-warm" id="progress-rate-badge">TB: 0%</span>
+      </div>
+    </div>
+    <div class="v3-dash-chart-box v3-dash-chart-h260">
+      <canvas id="progressLineChart"></canvas>
+    </div>
+  </div>
+
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div>
+        <div class="v3-dash-card-title"><i class="fa-solid fa-chart-pie v3-text-primary"></i> Trạng thái Đề tài</div>
+        <div class="v3-dash-card-sub" id="dashboard-donut-sub">Phân bố theo giai đoạn hiện tại</div>
+      </div>
+      <span class="v3-badge v3-dash-badge-warm" id="donut-total-badge">0 đề tài</span>
+    </div>
+    <div class="v3-dash-donut-stage">
+      <canvas id="taskStatusDonut"></canvas>
+      <div class="v3-dash-donut-center">
+        <div class="v3-dash-donut-num" id="donut-center-num">0</div>
+        <div class="v3-dash-donut-lbl">đề tài</div>
+      </div>
+    </div>
+    <div class="v3-dash-legend-grid">
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-green"></span><span>Hoàn thành</span><strong id="donut-completed">0</strong></div>
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-tangerine"></span><span>Đang làm</span><strong id="donut-in-progress">0</strong></div>
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-coral"></span><span>Chưa BĐ / Mở</span><strong id="donut-open">0</strong></div>
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-amber"></span><span>Chờ duyệt</span><strong id="donut-pending">0</strong></div>
+      <div class="v3-dash-legend-item v3-hidden" id="donut-rejected-item"><span class="v3-dash-dot dot-red"></span><span>Từ chối</span><strong id="donut-rejected">0</strong></div>
+    </div>
+  </div>
+</div>
+
+<!-- Charts Row 2: Class Distribution + GVHD Workload vs Quota -->
+<div class="v3-dash-row-2">
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div>
+        <div class="v3-dash-card-title"><i class="fa-solid fa-users-rectangle v3-text-primary"></i> <span id="dash-class-title">Phân bố Sinh viên theo Lớp</span></div>
+        <div class="v3-dash-card-sub" id="dash-class-sub">Top 8 lớp có nhiều sinh viên làm ĐATN nhất</div>
+      </div>
+      <span class="v3-badge v3-dash-badge-warm" id="dash-class-badge">0 lớp</span>
+    </div>
+    <div class="v3-dash-chart-box v3-dash-chart-h240">
+      <canvas id="classDistChart"></canvas>
+    </div>
+  </div>
+
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div>
+        <div class="v3-dash-card-title"><i class="fa-solid fa-scale-balanced v3-text-primary"></i> <span id="dash-workload-title">Tải hướng dẫn vs Hạn mức GVHD</span></div>
+        <div class="v3-dash-card-sub" id="dash-workload-sub">So sánh số Đề tài, Sinh viên và Chỉ tiêu tối đa</div>
+      </div>
+      <span class="v3-badge v3-dash-badge-warm" id="dash-workload-badge">Hạn mức</span>
+    </div>
+    <div class="v3-dash-chart-box v3-dash-chart-h240">
+      <canvas id="quotaUtilChart"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- Charts Row 3: 3-Column Portfolio Breakdown -->
+<div class="v3-dash-row-3">
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div>
+        <div class="v3-dash-card-title"><i class="fa-solid fa-layer-group v3-text-primary"></i> Cơ cấu Loại Đề tài</div>
+        <div class="v3-dash-card-sub">Tỷ lệ đề tài Cá nhân &amp; Theo nhóm</div>
+      </div>
+    </div>
+    <div class="v3-dash-donut-sm">
+      <canvas id="topicTypeChart"></canvas>
+      <div class="v3-dash-donut-center">
+        <div class="v3-dash-donut-num" id="type-center-pct">0%</div>
+        <div class="v3-dash-donut-lbl">cá nhân</div>
+      </div>
+    </div>
+    <div class="v3-dash-mini-legend">
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-coral"></span><span>Cá nhân</span><strong id="type-ind-cnt">0</strong></div>
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-peach"></span><span>Theo nhóm</span><strong id="type-grp-cnt">0</strong></div>
+    </div>
+  </div>
+
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div>
+        <div class="v3-dash-card-title"><i class="fa-solid fa-chart-line v3-text-primary"></i> Quy mô các Đợt ĐATN</div>
+        <div class="v3-dash-card-sub">So sánh số Đề tài &amp; SV giữa các đợt</div>
+      </div>
+      <span class="v3-badge v3-dash-badge-warm" id="term-compare-badge">0 đợt</span>
+    </div>
+    <div class="v3-dash-chart-box v3-dash-chart-h210">
+      <canvas id="termCompareChart"></canvas>
+    </div>
+  </div>
+
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div>
+        <div class="v3-dash-card-title"><i class="fa-solid fa-user-check v3-text-primary"></i> <span id="dash-coverage-title">Tỷ lệ Gắn Sinh viên</span></div>
+        <div class="v3-dash-card-sub" id="dash-coverage-sub">Tình trạng phân bổ SV vào đề tài</div>
+      </div>
+    </div>
+    <div class="v3-dash-donut-sm">
+      <canvas id="coverageChart"></canvas>
+      <div class="v3-dash-donut-center">
+        <div class="v3-dash-donut-num" id="cov-center-pct">0%</div>
+        <div class="v3-dash-donut-lbl" id="cov-center-lbl">đã gắn SV</div>
+      </div>
+    </div>
+    <div class="v3-dash-mini-legend" id="cov-legend-wrap">
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-coral"></span><span>Đã gắn SV</span><strong id="cov-assigned-cnt">0</strong></div>
+      <div class="v3-dash-legend-item"><span class="v3-dash-dot dot-slate"></span><span>Chưa gắn SV</span><strong id="cov-unassigned-cnt">0</strong></div>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Compact Row: Latest Announcements & Open Tickets -->
+<div class="v3-dash-row-2">
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div class="v3-dash-card-title"><i class="fa-solid fa-bullhorn v3-text-primary"></i> Thông báo mới nhất</div>
+      <a href="#pinboard" class="v3-btn v3-btn-outline v3-btn-sm">Xem tất cả</a>
+    </div>
+    <div id="dashboard-posts-container" class="v3-flex-col v3-gap-10"></div>
+  </div>
+
+  <div class="v3-dash-card">
+    <div class="v3-dash-card-head">
+      <div class="v3-dash-card-title"><i class="fa-solid fa-circle-question v3-text-primary"></i> Câu hỏi &amp; Thắc mắc chờ giải đáp</div>
+      <a href="#tickets" class="v3-btn v3-btn-outline v3-btn-sm">Xem tất cả</a>
+    </div>
+    <div id="dashboard-tickets-container" class="v3-flex-col v3-gap-10"></div>
+  </div>
+</div>

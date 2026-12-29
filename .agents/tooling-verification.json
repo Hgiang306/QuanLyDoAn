@@ -1,0 +1,31 @@
+{
+  "verified_on": "2026-12-24",
+  "scope": "Tool installation and isolated functional smoke checks, not application acceptance testing",
+  "checks": [
+    {"name": "skill-frontmatter", "status": "passed", "count": 74, "yaml_valid": true, "names_match_directories": true, "duplicate_names": 0},
+    {"name": "agent-skills-documents", "status": "passed", "pages": 9},
+    {"name": "playwright-cli-version", "status": "passed", "version": "0.1.27"},
+    {"name": "playwright-browser", "status": "passed", "details": "Fresh named headless browser opened about:blank, rendered a synthetic button, clicked it and verified button count=1; session closed."},
+    {"name": "graphify-version", "status": "passed", "version": "0.9.132", "command": "graphify.cmd --version"},
+    {"name": "graphify-extraction-query", "status": "passed", "code_files": 2, "nodes": 5, "edges": 7, "query_matches": 5, "external_llm_used": false},
+    {"name": "graphify-mcp", "status": "passed", "transport": "stdio", "initialize_succeeded": true, "tools_listed": 13, "configured_in_ide": false},
+    {"name": "omniroute-version", "status": "passed", "version": "3.8.55"},
+    {"name": "omniroute-server", "status": "passed", "host": "127.0.0.1", "temporary_port": 20129, "endpoint": "/api/health", "http_status": 200, "isolated_temporary_data": true, "stopped_after_check": true, "no_listener_after_cleanup": true},
+    {"name": "omniroute-provider-inference", "status": "not_configured", "details": "No AI provider or router API key was configured; the application's existing Groq configuration was not changed."},
+    {"name": "windows-graphify-launcher", "status": "resolved_with_module_entrypoint", "details": "Windows Application Control blocks uv's graphify.exe launcher. graphify.cmd uses the installed tool Python with -m graphify; verified functional without changing OS policy."}
+  ],
+  "runtime_locations": {
+    "npm_tools": "%APPDATA%/npm",
+    "graphify_python": "%APPDATA%/uv/tools/graphifyy/Scripts/python.exe",
+    "uv": "%USERPROFILE%/.local/bin/uv.exe",
+    "skills": "D:/QuanLyDoAn/repo/.agents/skills",
+    "installation_helpers_and_synthetic_results": "D:/QuanLyDoAn/.agent-tools"
+  },
+  "limitations": [
+    "Skills become discoverable from the next turn or a new IDE session if the client caches its catalog.",
+    "Skill-specific scripts may require their documented dependencies; installing a skill does not configure external services.",
+    "agentskills.io provides a standard and documentation, not an exhaustive installable community skill collection.",
+    "Ponytail installed through its documented standalone-skill method; Codex lifecycle hooks not installed.",
+    "Project application files and application dependencies were not modified for this tooling installation."
+  ]
+}

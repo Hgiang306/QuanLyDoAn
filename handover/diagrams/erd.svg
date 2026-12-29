@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#376692"/></marker></defs>
+<rect width="1600" height="930" fill="#f5f8fd"/>
+<g font-family="Arial,DejaVu Sans,sans-serif">
+<text x="65" y="55" font-size="30" font-weight="700" fill="#10365b">ERD lõi — khóa ngoại vật lý và tham chiếu nghiệp vụ</text>
+<text x="65" y="88" font-size="19" fill="#536b83">Nét liền: FK có trong ORM · Nét đứt: tham chiếu ứng dụng · Rút gọn schema CRM kế thừa</text>
+<path d="M455 240 L580 240" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="467" y="225" font-size="17" fill="#334e68">author_id</text>
+<path d="M985 240 L1110 240" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="995" y="225" font-size="17" fill="#334e68">project_id</text>
+<path d="M250 150 L250 120 L1320 120 L1320 150" fill="none" stroke="#376692" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="650" y="113" font-size="17" fill="#334e68">employee_id</text>
+<path d="M310 545 L310 455 L780 455 L780 380" fill="none" stroke="#376692" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="370" y="442" font-size="17" fill="#334e68">project_id trong tags</text>
+<path d="M120 545 L120 380" fill="none" stroke="#376692" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="130" y="490" font-size="17" fill="#334e68">grader / author ID</text>
+<path d="M835 545 L835 380" fill="none" stroke="#376692" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="850" y="510" font-size="17" fill="#334e68">ID logic</text>
+<path d="M1300 805 L1300 890 L310 890 L310 865" fill="none" stroke="#376692" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="610" y="920" font-size="17" fill="#334e68">term_id / snapshot cấu hình trong JSONB</text>
+<rect x="55" y="150" width="400" height="230" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="55" y="150" width="400" height="47" rx="12" fill="#123f69"/>
+<text x="73" y="181" fill="white" font-size="22" font-weight="700">employee</text>
+<text x="73" y="230" fill="#243e56" font-size="19">PK id : UUID</text>
+<text x="73" y="259" fill="#243e56" font-size="19">employee_no · nick_name</text>
+<text x="73" y="288" fill="#243e56" font-size="19">tags : JSONB</text>
+<text x="73" y="317" fill="#243e56" font-size="19">Tài khoản SV/GV/Admin</text>
+<rect x="580" y="150" width="405" height="230" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="580" y="150" width="405" height="47" rx="12" fill="#123f69"/>
+<text x="598" y="181" fill="white" font-size="22" font-weight="700">project</text>
+<text x="598" y="230" fill="#243e56" font-size="19">PK id : UUID</text>
+<text x="598" y="259" fill="#243e56" font-size="19">FK author_id → employee.id</text>
+<text x="598" y="288" fill="#243e56" font-size="19">code · client_name · client_no</text>
+<text x="598" y="317" fill="#243e56" font-size="19">status</text>
+<rect x="1110" y="150" width="435" height="230" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="1110" y="150" width="435" height="47" rx="12" fill="#123f69"/>
+<text x="1128" y="181" fill="white" font-size="22" font-weight="700">projects_employees</text>
+<text x="1128" y="230" fill="#243e56" font-size="19">PK id : UUID</text>
+<text x="1128" y="259" fill="#243e56" font-size="19">FK project_id → project.id</text>
+<text x="1128" y="288" fill="#243e56" font-size="19">FK employee_id → employee.id</text>
+<text x="1128" y="317" fill="#243e56" font-size="19">role_code</text>
+<rect x="55" y="545" width="520" height="320" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="55" y="545" width="520" height="47" rx="12" fill="#123f69"/>
+<text x="73" y="576" fill="white" font-size="22" font-weight="700">post</text>
+<text x="73" y="625" fill="#243e56" font-size="19">PK id · category_name · tags JSONB</text>
+<text x="73" y="654" fill="#243e56" font-size="19">tags.project_id → project (logic)</text>
+<text x="73" y="683" fill="#243e56" font-size="19">tags.grader_id → employee (logic)</text>
+<text x="73" y="712" fill="#243e56" font-size="19">tags.council_id → Post Hội đồng (logic)</text>
+<text x="73" y="741" fill="#243e56" font-size="19">Weekly / Milestone / Dossier / Grade</text>
+<text x="73" y="770" fill="#243e56" font-size="19">Chat thread / message</text>
+<rect x="650" y="545" width="365" height="230" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="650" y="545" width="365" height="47" rx="12" fill="#123f69"/>
+<text x="668" y="576" fill="white" font-size="22" font-weight="700">activity_log</text>
+<text x="668" y="625" fill="#243e56" font-size="19">PK id</text>
+<text x="668" y="654" fill="#243e56" font-size="19">project_id · user_id (logic)</text>
+<text x="668" y="683" fill="#243e56" font-size="19">action · content_changed</text>
+<text x="668" y="712" fill="#243e56" font-size="19">Không có FK ORM tương ứng</text>
+<rect x="1090" y="545" width="455" height="260" rx="15" fill="white" stroke="#c9d7e8" stroke-width="2"/>
+<rect x="1090" y="545" width="455" height="47" rx="12" fill="#123f69"/>
+<text x="1108" y="576" fill="white" font-size="22" font-weight="700">system_settings.json</text>
+<text x="1108" y="625" fill="#243e56" font-size="19">Tệp cấu hình, không phải bảng DB</text>
+<text x="1108" y="654" fill="#243e56" font-size="19">terms[id, cohort, batch, dates]</text>
+<text x="1108" y="683" fill="#243e56" font-size="19">defense_config mặc định</text>
+<text x="1108" y="712" fill="#243e56" font-size="19">Lịch mốc: Post theo term_id</text>
+<text x="1108" y="741" fill="#243e56" font-size="19">Snapshot Rubric: Post theo đề tài</text>
+</g></svg>

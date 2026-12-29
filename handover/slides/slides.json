@@ -1,0 +1,154 @@
+[
+  {
+    "title": "Quản lý toàn trình đồ án tốt nghiệp",
+    "tag": "ĐỒ ÁN TỐT NGHIỆP · CNTT",
+    "body": [
+      "Nguyễn Hương Giang · 1771020234 · CNTT 17-09",
+      "GVHD: ThS. Lê Thái Bảo",
+      "Đại học Đại Nam · 2026"
+    ],
+    "note": "Giới thiệu tên đề tài và phạm vi cấp Khoa. Báo cáo trình bày triển khai và bằng chứng hiện có, không thay thế biên bản nghiệm thu."
+  },
+  {
+    "title": "Bốn điểm nghẽn cần giải quyết",
+    "tag": "BÀI TOÁN",
+    "body": [
+      "Đề tài trùng tên hoặc giao thoa phạm vi khó rà soát",
+      "Tiến độ thiếu minh chứng, khó phát hiện người chậm",
+      "Phiên bản tài liệu và nhận xét phân tán",
+      "Tổng hợp điểm Rubric và công bố dễ sai sót"
+    ],
+    "note": "Các điểm nghẽn xuất phát từ đề cương gốc, không trình bày như kết quả khảo sát phỏng vấn đã được thực hiện."
+  },
+  {
+    "title": "Bốn nhóm người dùng, một vòng đời",
+    "tag": "PHẠM VI",
+    "body": [
+      "Giáo vụ: đợt, danh mục, phân công và công bố",
+      "GVHD/GVPB: hướng dẫn, duyệt, phản biện",
+      "Hội đồng: phiếu cá nhân theo Rubric",
+      "Sinh viên: nộp, nhận xét, trao đổi và theo dõi"
+    ],
+    "note": "Vai trò giảng viên còn được kiểm tra theo phân công từng đề tài. Không chỉ ẩn nút ở giao diện."
+  },
+  {
+    "title": "Kiến trúc triển khai",
+    "tag": "THIẾT KẾ",
+    "image": "../diagrams/architecture.png",
+    "body": [],
+    "note": "SPA staticv3 gọi backend Gatco/Sanic. PostgreSQL giữ dữ liệu, Redis giữ phiên; tệp upload cần sao lưu cùng DB. Groq là nhánh tùy chọn qua backend."
+  },
+  {
+    "title": "ERD: phân biệt FK thật và tham chiếu JSONB",
+    "tag": "DỮ LIỆU",
+    "image": "../diagrams/erd.png",
+    "body": [],
+    "note": "Post không có khóa ngoại ORM đến project; project_id trong tags là quan hệ logic. Đợt ở system_settings.json, không phải bảng term trong DB."
+  },
+  {
+    "title": "Cảnh báo trùng, không tự kết luận trùng",
+    "tag": "TF-IDF + COSINE",
+    "body": [
+      "NFC, chuẩn hóa khái niệm, word unigram + bigram",
+      "TF sublinear, IDF làm trơn, cosine và Top-K",
+      "Tiêu đề ×2; mô tả ×1; xếp hạng trước làm tròn",
+      "Giữ ngưỡng vàng 35%, đỏ 60%; người duyệt quyết định"
+    ],
+    "note": "Giải thích điểm là tương đồng văn bản, không phải xác suất trùng. Kho thực tế bao gồm khóa trước."
+  },
+  {
+    "title": "Kết quả K15 phải đi cùng giới hạn",
+    "tag": "THỰC NGHIỆM",
+    "body": [
+      "70 ca tự soạn · 8 đề tài · 5 nhóm nghiệp vụ",
+      "10 ca trùng bổ sung: 9/10 đúng nhóm Top-3 và ≥35%",
+      "10 ca khác bổ sung: 0/10 cảnh báo nhầm",
+      "Nhãn chưa được GVHD xác nhận; chưa chứng minh ≥90% toàn bộ"
+    ],
+    "note": "Không gộp mẫu nhỏ thành kết luận tổng thể. Phần đã xem trong phát triển không phải holdout độc lập. Ca bỏ sót 34,46% vẫn giữ nguyên. Đã có phiếu độc lập 70 ca trên snapshot 424 đề tài, hiện 0 ca được GVHD duyệt."
+  },
+  {
+    "title": "Mốc là nộp–duyệt, không chỉ nhãn theo tuần",
+    "tag": "G1 → G2 → G3 → G4",
+    "image": "../diagrams/workflow.png",
+    "body": [],
+    "note": "G1 Đề cương, G2 Giữa kỳ, G3 Nộp quyển phải đạt trước xét đủ điều kiện bảo vệ. Không có bỏ qua mốc cho Admin; gia hạn cần lý do."
+  },
+  {
+    "title": "Lịch sử giúp truy vết quyết định",
+    "tag": "AUDIT TRAIL",
+    "body": [
+      "Báo cáo tuần giữ đầy đủ revisions",
+      "Mốc lưu từng lần nộp, review và sự kiện gia hạn",
+      "Hồ sơ cuối kỳ giữ quyển/slide/link cũ; đã thử 18 bản",
+      "Khóa giao dịch và revision chặn mất cập nhật/form cũ"
+    ],
+    "note": "Không thể phục hồi những phiên bản đã bị ghi đè trước khi triển khai lưu lịch sử. File đĩa phải được sao lưu cùng metadata."
+  },
+  {
+    "title": "Chấm độc lập và giữ nguyên Rubric gốc",
+    "tag": "HỘI ĐỒNG",
+    "body": [
+      "Mỗi thành viên có một phiếu đầy đủ tiêu chí",
+      "Chỉ tổng hợp HĐ khi đủ mọi người",
+      "Snapshot tiêu chí/trọng số theo bảng điểm",
+      "Chấm kín; công bố kèm khóa; mở khóa có lý do"
+    ],
+    "note": "Thay cấu hình mặc định không tính lại bảng điểm cũ. Đã kiểm tra hai người ghi đồng thời và giả ID không sửa phiếu người khác."
+  },
+  {
+    "title": "Chat và AI hỗ trợ quá trình hướng dẫn",
+    "tag": "MỞ RỘNG",
+    "body": [
+      "Chat riêng/nhóm, ảnh/tệp/link, tìm tin và thu nhỏ",
+      "/ai hỏi ngay tại cuộc trao đổi đang mở; Groq async",
+      "Authenticator tự bật, trang OTP riêng và mã dự phòng",
+      "Che dữ liệu theo mẫu; SMTP chỉ dùng cấu hình server"
+    ],
+    "note": "Không nhập dữ liệu nhạy cảm vào demo AI. Chat không thay quyết định duyệt hoặc điểm từ API nghiệp vụ."
+  },
+  {
+    "title": "Kiểm chứng nghiệp vụ có thể chạy lại",
+    "tag": "BẰNG CHỨNG",
+    "body": [
+      "7 ca lõi; bộ mở rộng local chat/concurrency đạt 9/9",
+      "Hai cấu hình Rubric, hai worker, tắt SMTP",
+      "Đối chiếu điểm Excel bằng Decimal; PDF hợp lệ",
+      "Fixture được dọn, checksum settings thật giữ nguyên"
+    ],
+    "note": "Trình bày tệp tests/results và mã hash test. PDF mới kiểm định định dạng và các ô Excel được đối chiếu; không khẳng định đã đọc mọi dòng PDF."
+  },
+  {
+    "title": "Hiệu năng: tách số đo mới và lịch sử",
+    "tag": "P95",
+    "body": [
+      "N=100 local: similarity p95 123,45 ms; báo cáo 89,42 ms",
+      "Tổng quan p95 175,49 ms; 660 → 3 truy vấn trong handler",
+      "Kho hiện có 426 đề tài chưa xóa; 0 lỗi HTTP",
+      "AI async, thả DB lúc chờ; chưa thử tải toàn hệ thống"
+    ],
+    "note": "Đo 25/12/2026; trước sửa N=20 tổng quan p95 1.302,23 ms. Số đo tuần tự local không phải SLA tải đồng thời. Tốc độ sinh câu trả lời thật phụ thuộc Groq."
+  },
+  {
+    "title": "Demo theo bốn nhóm vai trò",
+    "tag": "TRÌNH DIỄN",
+    "body": [
+      "Admin thiết lập lịch mốc cho đợt thử",
+      "Sinh viên nộp tài liệu, GVHD nhận xét và duyệt",
+      "Hoàn thành G1/G2/G3, xét hồ sơ bảo vệ",
+      "Hội đồng chấm phiếu riêng; Admin công bố và xuất"
+    ],
+    "note": "Mở video demo-datn.mp4 hoặc chạy hệ thống local. Toàn bộ dữ liệu trình diễn là tổng hợp, không hiển thị key hay thông tin người dùng thật."
+  },
+  {
+    "title": "Kết quả bàn giao và việc cần nghiệm thu",
+    "tag": "KẾT LUẬN",
+    "body": [
+      "Bộ bàn giao cập nhật 25/12: code, báo cáo, ERD, slide/video",
+      "Cổng mốc, phiên bản và phiếu HĐ có kiểm chứng",
+      "Phiếu GVHD 70 ca/424 đề tài đang chờ nhãn độc lập",
+      "Cần nghiệm thu tải đông người, import/export và phục hồi máy sạch"
+    ],
+    "note": "Kết luận theo phạm vi đã làm; đề nghị GVHD rà soát nhãn và biểu mẫu. Không tự khẳng định đã hoàn thành mọi tiêu chí nghiệm thu."
+  }
+]

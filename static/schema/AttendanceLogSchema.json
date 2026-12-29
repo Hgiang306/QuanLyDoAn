@@ -1,0 +1,56 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "device_id": {
+        "type": "string"
+    },
+    "log_id": {
+        "type": "string"
+    },
+    "employee_no": {
+        "type": "string"
+    },
+    "employee_phone": {
+        "type": "string"
+    },
+    "employee_email": {
+        "type": "string"
+    },
+    "employee_name": {
+        "type": "string"
+    },
+    "department_name": {
+        "type": "string"
+    },
+    "employee_id": {
+        "type": "string"
+    },
+    "processed": {
+        "type": "number",
+        "default": 0
+    },
+    "log_at": {
+        "type": "number"
+    },
+    "note": {
+        "type": "string"
+    },
+    "tenant_id": {
+        "type": "string"
+    }
+}

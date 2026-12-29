@@ -1,0 +1,47 @@
+[
+  {
+    "value": "Full Time",
+    "text": "Full Time",
+    "elem": "Full Time"
+  },
+  {
+    "value": "Part Time",
+    "text": "Part Time",
+    "elem": "Part Time"
+  },
+  {
+    "value": "Temporary",
+    "text": "Temporary",
+    "elem": "Temporary"
+  },
+  {
+    "value": "Contract",
+    "text": "Contract",
+    "elem": "Contract"
+  },
+  {
+    "value": "Any",
+    "text": "Any",
+    "elem": "Any"
+  },
+  {
+    "value": "Permanent",
+    "text": "Permanent",
+    "elem": "Permanent"
+  },
+  {
+    "value": "Volunteer",
+    "text": "Volunteer",
+    "elem": "Volunteer"
+  },
+  {
+    "value": "Seasonal",
+    "text": "Seasonal",
+    "elem": "Seasonal"
+  },
+  {
+    "value": "Freelance",
+    "text": "Freelance",
+    "elem": "Freelance"
+  }
+]

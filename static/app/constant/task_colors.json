@@ -1,0 +1,23 @@
+{
+    "class_status": [
+        "text-primary",
+        "text-info",
+        "text-info",
+        "text-info",
+        "text-warning",
+        "text-success",
+        "text-danger"
+    ],
+    "class_priority": [
+        "text-danger",
+        "text-danger",
+        "text-warning",
+        "text-primary",
+        "text-primary"
+    ],
+    "class_type": [
+        "text-danger",
+        "text-primary",
+        "text-success"
+    ]
+}

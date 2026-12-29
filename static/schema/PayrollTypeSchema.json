@@ -1,0 +1,69 @@
+{
+    "id": {
+        "type": "string",
+        "primary": true
+    },
+    "created_at": {
+        "type": "number"
+    },
+    "updated_at": {
+        "type": "number"
+    },
+    "deleted": {
+        "type": "boolean",
+        "default": false
+    },
+    "deleted_at": {
+        "type": "number"
+    },
+    "code": {
+        "type": "string",
+        "required": true
+    },
+    "name": {
+        "type": "string",
+        "required": true
+    },
+    "name_for_search": {
+        "type": "string",
+        "required": true
+    },
+    "keywords": {
+        "type": "string"
+    },
+    "sheet_day": {
+        "type": "number",
+        "default": 1
+    },
+    "wage_type": {
+        "type": "string"
+    },
+    "manager_id": {
+        "type": "string"
+    },
+    "observer_id": {
+        "type": "string"
+    },
+    "configure_columns": {
+        "type": "json"
+    },
+    "note": {
+        "type": "string"
+    },
+    "active": {
+        "type": "boolean",
+        "default": true
+    },
+    "tenant_id": {
+        "type": "string"
+    },
+    "manager": {
+        "type": "dict"
+    },
+    "observer": {
+        "type": "dict"
+    },
+    "departments": {
+        "type": "list"
+    }
+}

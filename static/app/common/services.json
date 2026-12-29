@@ -1,0 +1,65 @@
+[
+	{
+		"name": "UPGO WiFi Marketing",
+		"type": "wifi",
+		"description": "Sử dụng WiFi marketing thu thập thông tin về thói quen, tần suất khách hàng đến với cửa hàng",
+		"image_url": "https://upstart.vn/static/upload/accounts/052803984821573577707760.png",
+		"app_url": "https://wifi.upgo.vn/"
+	},
+	{
+		"name": "UPGO Facebook BOT",
+		"type": "chatbot",
+		"description": "Hỗ trợ chat tự động, comment tự động, quản lý tương tác với trang facebook. Kênh truyền thông, phát tán khuyến mãi",
+		"image_url": "https://upstart.vn/static/upload/accounts/586209980296021.png",
+		"app_url": "https://bot.upgo.vn/"
+	},
+	{
+		"name": "UPGO CRM",
+		"type": "crm",
+		"description": "Quản lý, phân nhóm, phân hạng & chăm sóc thành viên, Phát hành chương trình khuyến mại, voucher.",
+		"image_url": "https://upstart.vn/static/upload/accounts/536994186296108.png",
+		"app_url": "https://crm.upgo.vn/"
+	},
+	{
+		"name": "MeeUp - Web Easy",
+		"type": "meeup",
+		"description": "Cung cấp các mẫu website: Giới thiệu, bán hàng,...",
+		"image_url": "https://upstart.vn/static/upload/accounts/994210486101587200868870.png",
+		"app_url": "http:admin.meeup.io"
+	},
+	{
+		"name": "UPGO Instant Page",
+		"type": "instantpage",
+		"description": "Cung cấp nền tảng thiết kế Landing Page, gồm nhiều các mẫu có sẵn phục vụ Nhà hàng, Cafe,... tạo ra những trang Quảng cáo, Giới thiệu đưa thương hiệu đến khách hàng",
+		"image_url": "https://upstart.vn/static/upload/accounts/714969084051575600025737.png",
+		"app_url": "https://site.upgo.vn/"
+	},
+	{
+		"name": "UPGO Instant Game",
+		"type": "instantgame",
+		"description": "Giải pháp tăng tương tác, tạo hứng thú cho business của bạn bằng các mini game nhúng trực tiếp vào web, app,...",
+		"image_url": "https://upstart.vn/static/upload/accounts/207087259051575600175467.png",
+		"app_url": "https://game.upgo.vn/"
+	},
+	{
+		"name": "UPGO Booking",
+		"type": "booking",
+		"description": "Hỗ trợ đặt bàn, đặt món, đặt delivery,...",
+		"image_url": "https://upstart.vn/static/upload/accounts/753882722851579066927448.jpg",
+		"app_url": "https://booking.upgo.vn/"
+	},
+	{
+		"name": "UPGO Bán Hàng",
+		"type": "pos",
+		"description": "Bán hàng và quản lý bán hàng",
+		"image_url": "https://upstart.vn/static/upload/accounts/757322436824864.png",
+		"app_url": "https://banhang.upgo.vn/"
+	},
+	{
+		"name": "UPGO Inventory",
+		"type": "inventory",
+		"description": "Quản lý hàng hoá, theo dõi tồn kho, logistics",
+		"image_url": "https://upstart.vn/static/upload/accounts/678406482783457.png",
+		"app_url": "https://kho.upgo.vn/"
+	}
+]

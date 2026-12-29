@@ -1,0 +1,94 @@
+{
+  "synthetic_only": true,
+  "real_teacher_labels_created": 0,
+  "checks": [
+    {
+      "name": "independent manual confusion matrix and wrong-target warning",
+      "passed": true
+    },
+    {
+      "name": "no positives never produces fake recall",
+      "passed": true
+    },
+    {
+      "name": "legacy reviewed labels cannot be overwritten",
+      "passed": true
+    },
+    {
+      "name": "blank template blocked without metrics or label seal",
+      "passed": true
+    },
+    {
+      "name": "existing packet cannot be overwritten",
+      "passed": true
+    },
+    {
+      "name": "missing reviewer",
+      "passed": true
+    },
+    {
+      "name": "incomplete labels",
+      "passed": true
+    },
+    {
+      "name": "not independently authored",
+      "passed": true
+    },
+    {
+      "name": "unknown topic reference",
+      "passed": true
+    },
+    {
+      "name": "conflicting labels",
+      "passed": true
+    },
+    {
+      "name": "old development query",
+      "passed": true
+    },
+    {
+      "name": "copied corpus title",
+      "passed": true
+    },
+    {
+      "name": "invalid review date",
+      "passed": true
+    },
+    {
+      "name": "missing case cannot silently improve score",
+      "passed": true
+    },
+    {
+      "name": "duplicate case blocked",
+      "passed": true
+    },
+    {
+      "name": "labels from another packet blocked",
+      "passed": true
+    },
+    {
+      "name": "corpus fingerprint drift blocked",
+      "passed": true
+    },
+    {
+      "name": "algorithm_sha256 drift blocked",
+      "passed": true
+    },
+    {
+      "name": "evaluator_sha256 drift blocked",
+      "passed": true
+    },
+    {
+      "name": "numeric result cannot substitute for signed review",
+      "passed": true
+    },
+    {
+      "name": "relabel after seeing scores blocked",
+      "passed": true
+    },
+    {
+      "name": "evidence presence is not identity verification or faculty acceptance",
+      "passed": true
+    }
+  ]
+}

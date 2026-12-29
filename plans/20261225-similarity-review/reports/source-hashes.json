@@ -1,0 +1,22 @@
+[
+    {
+        "path":  "benchmarks/review_similarity.py",
+        "sha256":  "a302b5238e028bc8586d0750d5ff4067595c2e25b0b029648398a75bdb9f2a9f"
+    },
+    {
+        "path":  "benchmarks/bench_similarity_k15.py",
+        "sha256":  "230e9ebe9607fc14d42d8fdf73cf38a388055732dd61d4102bde9818e76d3d24"
+    },
+    {
+        "path":  "application/controllers/api_similarity.py",
+        "sha256":  "3fee2b2d0c16b72a0610b25a0fc69d54bc3517df1862bd785a8a14d0ae695aca"
+    },
+    {
+        "path":  "benchmarks/review_packets/20261225-gvhd/protocol.json",
+        "sha256":  "5ae6a016ee78d3b7ddab959a6b5aafbceb1bd377f405b51e41a80b43703ae410"
+    },
+    {
+        "path":  "benchmarks/review_packets/20261225-gvhd/corpus.json",
+        "sha256":  "fbd4dd20f2c141f795d0664e2bc7931ac40aac8bb4cf90d9f3f62dda47386c5c"
+    }
+]

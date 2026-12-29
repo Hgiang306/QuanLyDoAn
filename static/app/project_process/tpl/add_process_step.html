@@ -1,0 +1,56 @@
+<div class="container-fluid" id="medication-container">
+    <div class="fade-in">
+        <div class="box box-primary">
+            <div class="row d-flex justify-content-center mt-1">
+                <div class="col-md-12 mt-3">
+                    <div class="card-box" style="margin-bottom:100px ;">
+                        <h4 style="text-transform: uppercase;">Add planning from project process template</h4>
+
+                        <div class="form-group mb-2 row">
+                            <label class="col-xl-4 col-form-label" for="project_process_template_id">
+                                Choose project process template<span class="text-danger">*</span>
+                            </label>
+                            <div class="col-xl-8">
+                                <input type="text" class="form-control" id="project_process_template_id">
+                            </div>
+                        </div>
+                        <div class="hover-pointer preview_display" id="preview_display"
+                            style="color: #29b4f5; text-decoration: underline; display: none;">preview</div>
+                        <div id="process_collection" class="table_preview_display" style="display: none;">
+                            <div class="col-md-12 d-flex justify-content-between align-items-end">
+                                <div class="text-success ms-auto" style="padding-left: 20px;">
+                                    <span class="num_results"></span>
+                                </div>
+                            </div>
+                            <table class="table table-bordered">
+                                <thead>
+                                    <th>ORD</th>
+                                    <th>Work content</th>
+                                    <th>Start date</th>
+                                    <th>End date</th>
+                                    <th>Status</th>
+                                    <th>Product</th>
+                                </thead>
+                                <tbody id="plan-container"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="d-flex justify-content-center">
+                    <button class="btn btn-sm btn-info text-white" data-toggle="tooltip" data-placement="bottom"
+                        title="Back" type="button" id="close_mp">
+                        <span class="las la-caret-left"></span>
+                        Close
+                    </button>
+                    <button tabindex="20" class="btn btn-sm btn-info text-white" style="margin-left: .5rem;"
+                        title="Save" type="button" id="save_mp">
+                        <span class="las la-check"></span>
+                        Apply
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
